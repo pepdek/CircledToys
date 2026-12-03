@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { GRID, Card } from "@/components/Grid";
+import { GRID, Card } from "@/components/Card";
 import { useCircled } from "@/lib/circled";
 import { myShare, publish, shortLink } from "@/lib/share";
 import { track } from "@/lib/track";

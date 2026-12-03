@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { VerdictLabel } from "@/components/Verdict";
-import { GRID } from "@/components/Grid";
+import { GRID } from "@/components/Card";
 import { ageList, ageName, byAge } from "@/lib/age";
 import type { Verdict } from "@/lib/verdicts";
 type Item = { slug: string; name: string; year: number; ages: string; minAge: number; maxAge: number; v: Verdict; line: string };

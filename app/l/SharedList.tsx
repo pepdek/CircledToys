@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { GRID } from "@/components/Grid";
+import { GRID } from "@/components/Card";
 import { Stamp } from "@/components/Stamp";
 import { VerdictLabel } from "@/components/Verdict";
 import { load, setClaim, type Shared } from "@/lib/share";

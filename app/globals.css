@@ -16,3 +16,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 .vlabel-skip::before{background:rgb(255 255 255/.45)}
 .vlabel-sm{padding:.12rem .45rem;border-width:2px;font-size:.8rem;gap:.3rem;transform:rotate(-1deg)}
 .vlabel-sm::before{display:none}
+/* Aisle sign: two cords hold the plate up. */
+.aisle{position:relative;margin-top:2.75rem;margin-bottom:1rem}
+.aisle::before,.aisle::after{content:"";position:absolute;top:-1.75rem;width:4px;height:1.75rem;background:var(--color-ink)}
+.aisle::before{left:12%}.aisle::after{right:12%}

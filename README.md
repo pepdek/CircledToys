@@ -36,3 +36,6 @@ A published verdict with a missing source, unknown slug or bad field fails the b
 
 ## Age filter
 `lib/age.ts` is the one place that decides which toys fit an age: "right on target" is `minAge` from age-2 to age with `age <= maxAge`; "also works" is any other toy whose range fits. Pages `/ages/1`–`/ages/13` (13 = 13+); ages with fewer than 30 on-target toys are noindex. Old band URLs 301 to single ages in `netlify.toml`. Check: `node --no-warnings scripts/check-age.mjs`.
+
+## Home page
+One H1, then five H2s: age picker, Start here, Walk the aisles (12 aisle signs, 4 toys each, "See all"), Names you know, By era. No full catalog grid. After a build: `node scripts/check-home.mjs` checks the outline, the 12×4 aisles and a 30 KB compressed budget.
