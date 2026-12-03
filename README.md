@@ -1,6 +1,6 @@
-# AnalogToys
+# Circled Toys
 
-Curated pre-iPhone toys (1986–2006), Next.js App Router + TypeScript + Tailwind. Fully static.
+Toys from 1986–2006 for parents buying today, Next.js App Router + TypeScript + Tailwind. Fully static.
 
 ## Setup
 ```bash
@@ -12,6 +12,7 @@ npm run build && npm start
 `AMAZON_ASSOCIATES_TAG` is read at **build time** (pages are static), so set it in Vercel project env vars and redeploy to change it.
 
 ## Catalog
+- Video games, screen handhelds and virtual pets are excluded at build time (`SCREEN` in `scripts/build-catalog.mjs`).
 - Source: `data/src/*.txt`, one toy per line: `name|year or range|minAge-maxAge|cats|tags|score 1-10|blurb|link a/e (optional)|ASIN (optional)`
 - `npm run validate` (also runs before every build) enforces 1986–2006, known categories, unique slugs, 400–600 items, and writes `data/catalog.json`.
 - The 600-item cap keeps the highest scores; raise `MAX` in `scripts/build-catalog.mjs` to grow toward ~1,600.

@@ -1,19 +1,25 @@
 import { toys } from "@/lib/catalog";
 import { meta } from "@/lib/meta";
-export const metadata = meta("How We Choose", "Why AnalogToys only covers 1986–2006, and how every toy is picked.", "/how-we-choose");
+export const metadata = meta("How We Pick", "How Circled Toys picks toys, what we leave out and what to check before buying used.", "/how-we-choose");
 export default function About() {
   return (
-    <article className="prose max-w-2xl space-y-4">
-      <h1 className="text-3xl font-extrabold">How we choose</h1>
-      <p>AnalogToys is a hand-curated catalog of {toys.length} toys and games from 1986 to 2006. That is the stretch between the Nintendo Entertainment System taking over living rooms and the iPhone arriving in 2007.</p>
-      <h2 className="text-xl font-bold">The hard cutoff</h2>
-      <p>If a toy was born or became popular after 2006, it is out. No fidget spinners, no Hatchimals, no tablets-for-toddlers. Every entry carries a peak year, and our build script rejects anything outside 1986–2006.</p>
-      <h2 className="text-xl font-bold">What earns a spot</h2>
-      <p>Cultural impact, sales, and franchise depth. When a line mattered, we cover its supporting cast, not only the single most famous item, so you can browse the whole shelf: all the Turtles, a full wall of LEGO themes, a bin of Beanie Babies.</p>
-      <h2 className="text-xl font-bold">Prices, availability and links</h2>
-      <p>We never display prices. Every button says &ldquo;See current price on Amazon&rdquo; and takes you to a search or listing where the live price appears. Many 80s and 90s toys are out of production, so those link to an eBay search for originals. Availability changes constantly, so check the listing before you count on it.</p>
-      <h2 className="text-xl font-bold">Affiliate disclosure</h2>
-      <p>AnalogToys is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. It is how this site pays for itself, and it never changes which toys we include.</p>
+    <article className="max-w-2xl space-y-4 text-[17px] leading-relaxed">
+      <h1 className="text-4xl font-black">How we pick</h1>
+      <p>Circled Toys is a list of {toys.length} toys and games from 1986 to 2006, the ones many of today&apos;s parents grew up with, sorted so you can shop for the kid in front of you.</p>
+      <h2 className="text-2xl font-black">What gets in</h2>
+      <p>Toys that mattered at the time, including the supporting cast and not only the most famous item in a line.</p>
+      <h2 className="text-2xl font-black">What stays out</h2>
+      <p>Anything from outside 1986–2006. We also leave out video game consoles and games, handheld screen games and virtual pets. Some toys here still take batteries, talk or beep.</p>
+      <h2 className="text-2xl font-black">Ages</h2>
+      <p>Our age ranges are a starting point. The label on the actual product wins, especially for small parts and children under three.</p>
+      <h2 className="text-2xl font-black">Buying used</h2>
+      <p>Many of these are out of production, so we link to a used search on eBay. Old toys were made to older safety rules. Before a child plays with one, search the <a className="text-accent underline" href="https://www.cpsc.gov/Recalls">CPSC recall list</a>, look for loose or missing parts, cracked plastic, peeling paint and corroded batteries, and skip anything doubtful.</p>
+      <h2 className="text-2xl font-black">Prices and links</h2>
+      <p>We don&apos;t show prices. Links open a search or listing where you can see the current one. A search may turn up a newer edition or nothing close, so read the listing before you buy.</p>
+      <h2 className="text-2xl font-black">Privacy</h2>
+      <p>No accounts, and we never ask for a child&apos;s name or birthday. Your circled list is saved in your browser. When you send it, the toy names travel inside the link.</p>
+      <h2 className="text-2xl font-black">How we make money</h2>
+      <p>Circled Toys is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you.</p>
     </article>
   );
 }

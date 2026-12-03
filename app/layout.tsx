@@ -2,32 +2,39 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { Disclosure } from "@/components/Disclosure";
+import { HeaderList } from "@/components/HeaderList";
+import { Logo } from "@/components/Loop";
 import { SITE } from "@/lib/catalog";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "AnalogToys: Screen-Free Toys from 1986–2006", template: "%s | AnalogToys" },
-  description: "Curated analog toys and games from 1986–2006, all pre-iPhone. Browse by age, year and category.",
+  title: { default: "Circled Toys: Toys You Remember, Picked by Age", template: "%s | Circled Toys" },
+  description: "Toys and games from 1986–2006, sorted by your kid's age. Circle the ones you want and share the list with family.",
 };
 export default function Root({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Permanent+Marker&display=swap" />
+      </head>
       <body>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:bg-white focus:p-2">Skip to content</a>
-        <header className="border-b border-ink/10 bg-white">
+        <header className="border-b-[3px] border-ink bg-white">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-            <Link href="/" className="text-2xl font-black text-brand">AnalogToys</Link>
-            <nav aria-label="Main" className="flex flex-wrap gap-4 text-sm font-semibold">
-              <Link href="/browse">Browse</Link><Link href="/childhood">My childhood</Link><Link href="/how-we-choose">How we choose</Link>
+            <Link href="/" aria-label="Circled Toys home"><Logo /></Link>
+            <nav aria-label="Main" className="flex flex-wrap gap-4 font-extrabold">
+              <Link href="/browse">Shop by age</Link><Link href="/how-we-choose">How we pick</Link>
             </nav>
-            <form action="/search" role="search" className="ml-auto"><label className="sr-only" htmlFor="hq">Search toys</label><input id="hq" name="q" type="search" placeholder="Search toys…" className="rounded-lg border border-ink/30 px-3 py-1.5 text-sm" /></form>
+            <form action="/search" role="search" className="order-last w-full sm:order-none sm:ml-auto sm:w-auto"><label className="sr-only" htmlFor="hq">Search toys</label><input id="hq" name="q" type="search" placeholder="Search toys…" className="min-h-11 w-full rounded-md border-2 border-ink/30 px-3" /></form>
+            <HeaderList />
           </div>
         </header>
         <main id="main" className="mx-auto max-w-7xl px-4 py-6">{children}</main>
-        <footer className="mt-12 border-t border-ink/10 bg-white px-4 py-8 text-sm">
+        <footer className="mt-12 bg-ink px-4 py-8 text-sm text-white [&_p[role=note]]:text-white">
           <div className="mx-auto max-w-7xl space-y-2">
             <Disclosure />
-            <p>Toys from 1986–2006 only. Nothing popularised after the iPhone era. <Link href="/how-we-choose" className="underline">How we choose</Link> · <Link href="/browse" className="underline">All pages</Link></p>
-            <p className="text-ink/60">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; AnalogToys is not affiliated with them.</p>
+            <p>No accounts and no sign-ups. Your circled list is saved in your own browser. <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
+            <p className="text-white/70">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; Circled Toys is not affiliated with them.</p>
           </div>
         </footer>
       </body>

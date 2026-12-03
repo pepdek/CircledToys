@@ -1,29 +1,29 @@
 # name|peak|ages|cats|tags|score|blurb|link(a/e)|asin
 TMNT Leonardo Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Katana-wielding leader from the original Playmates line; chunky, bendy and built to survive the sandbox.
-TMNT Raphael Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Sai-spinning hothead of the half-shell crew, with that slightly-too-big head every kid remembers.
+TMNT Raphael Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Sai-spinning hothead of the half-shell crew, with a slightly-too-big head.
 TMNT Donatello Action Figure|1989|4-10|action-figures|tmnt,playmates|8|Bo-staff brainiac with a purple mask and the best accessory pegs in the set.
 TMNT Michelangelo Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Nunchuck-slinging party dude; the figure that made pizza a personality.
 TMNT Shredder Action Figure|1989|4-10|action-figures|tmnt,playmates|8|Spiked armor, claw gauntlets and a villain presence that held up on every bedroom floor.
 TMNT Krang Action Figure|1989|4-10|action-figures|tmnt,playmates|7|The brain-in-a-belly alien warlord, complete with android body stomach hatch.
 TMNT Bebop and Rocksteady Figures|1989|4-10|action-figures|tmnt,playmates|8|Mutant warthog and rhino henchmen; goofy, tough and eternally collectible.
-TMNT Party Wagon|1990|4-10|action-figures,vehicles|tmnt,playmates|9|The turtles' van with a pizza-launching cannon; the gold standard for 90s vehicle toys.
-TMNT Technodrome|1991|4-10|action-figures,vehicles|tmnt,playmates|8|Giant rolling fortress with its own eyeball and enough play space for a whole shelf.
+TMNT Party Wagon|1990|4-10|action-figures,vehicles|tmnt,playmates|9|The Turtles' van with a pizza-launching cannon.
+TMNT Technodrome|1991|4-10|action-figures,vehicles|tmnt,playmates|8|Giant rolling fortress with its own eyeball and lots of room to play.
 TMNT Sewer Playset|1990|4-10|action-figures|tmnt,playmates|7|Slimy lair with trap doors and a pizza-oven; storytelling in a single molded shell.
-TMNT Foot Soldier Figure|1989|4-10|action-figures|tmnt,playmates|6|The army-building Foot Clan ninja every collector bought in multiples.
+TMNT Foot Soldier Figure|1989|4-10|action-figures|tmnt,playmates|6|Foot Clan ninja; better in a group.
 TMNT Casey Jones Figure|1990|4-10|action-figures|tmnt,playmates|7|Hockey mask vigilante with a bag of sports gear to swing.
 TMNT April O'Neil Figure|1990|4-10|action-figures|tmnt,playmates|6|Yellow-jumpsuit reporter figure from the early Playmates wave.
 TMNT Movie Star Turtles|1991|4-10|action-figures|tmnt,playmates|7|Costumed Hollywood-set turtles from the Secret of the Ooze era.
-Power Rangers Red Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|9|8-inch Jason in full spandex; Mighty Morphin mania in a single toy.
+Power Rangers Red Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|9|8-inch Jason in a full red suit.
 Power Rangers Pink Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Kimberly with her power bow; sold out at Christmas 1994.
 Power Rangers Blue Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Billy's triceratops-powered suit and lance; a classroom favorite.
 Power Rangers Black Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Zack in Mastodon armor with a power axe and shuffling poses.
 Power Rangers Yellow Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Trini's saber-toothed tiger suit, sold in the first big Bandai wave.
 Power Rangers Green Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|9|Tommy's Dragonzord-controlling dagger and shield set made him the one to own.
 Power Rangers White Ranger Figure|1995|4-10|action-figures|power-rangers,bandai|8|Tigerzord-era upgrade with a sword that glowed in the playroom lights.
-Power Rangers Dragonzord Mega Figure|1994|4-10|action-figures|power-rangers,bandai|9|Missile-firing sea dragon and a truly sizable shelf piece.
-Power Rangers Megazord Deluxe|1994|4-10|action-figures,vehicles|power-rangers,bandai|9|Five zords snap into one tower of 90s plastic; click, click, finished.
+Power Rangers Dragonzord Mega Figure|1994|4-10|action-figures|power-rangers,bandai|9|A big missile-firing sea dragon.
+Power Rangers Megazord Deluxe|1994|4-10|action-figures,vehicles|power-rangers,bandai|9|Five zords snap into one giant robot; click, click, finished.
 Power Rangers Thunder Megazord|1995|4-10|action-figures,vehicles|power-rangers,bandai|8|Thunder zords combine with the chunky gear-and-lever action of the era.
-Power Rangers Lord Zedd Figure|1994|4-10|action-figures|power-rangers,bandai|7|Red-and-black villain with a staff that every kid wanted to swing.
+Power Rangers Lord Zedd Figure|1994|4-10|action-figures|power-rangers,bandai|7|Red-and-black villain with a staff to swing.
 Power Rangers Rita Repulsa Figure|1994|4-10|action-figures|power-rangers,bandai|7|The scepter-wielding queen of bad: shrill, shiny and unforgettable.
 Power Rangers Putty Patroller|1994|4-10|action-figures|power-rangers,bandai|6|Clay-gray fodder with a Z on the chest; built for being knocked down.
 Power Rangers Turbo Red Figure|1997|4-10|action-figures|power-rangers,bandai|6|Racing-themed rangers from a later season, still plenty of poseable fun.
@@ -44,13 +44,13 @@ Spider-Man Animated Series Figures|1994|4-10|action-figures|spider-man,toybiz|8|
 X-Men Wolverine Figure|1992|4-10|action-figures|x-men,toybiz|9|Toy Biz Wolverine with spring-loaded claws; the figure that launched the line.
 X-Men Cyclops Figure|1992|4-10|action-figures|x-men,toybiz|7|Optic-blast projectile launcher and a surprisingly detailed visor.
 X-Men Magneto Figure|1992|4-10|action-figures|x-men,toybiz|8|Helmeted master of magnetism with a cape of real fabric.
-X-Men Gambit Figure|1993|4-10|action-figures|x-men,toybiz|7|Trench coat, bo staff and a deck of cards; peak 90s cool.
-X-Men Sentinel Giant Figure|1994|4-10|action-figures|x-men,toybiz|8|Towering purple robot that dwarfed the whole shelf.
+X-Men Gambit Figure|1993|4-10|action-figures|x-men,toybiz|7|Trench coat, bo staff and a deck of cards.
+X-Men Sentinel Giant Figure|1994|4-10|action-figures|x-men,toybiz|8|Towering purple robot that dwarfs the other figures.
 Marvel Super Heroes Figures|1991|4-10|action-figures|marvel,toybiz|6|Early Toy Biz Marvel assortment with simple joints and big attitude.
 Fantastic Four Figures|1995|4-10|action-figures|marvel,toybiz|5|Rubbery Reed, Sue, Johnny and Ben from the 90s relaunch.
 Star Wars Power of the Force Luke Skywalker|1995|4-14|action-figures|star-wars,kenner|9|Re-sculpted muscular Luke that brought Star Wars toys back after a decade.
 Star Wars Power of the Force Han Solo|1995|4-14|action-figures|star-wars,kenner|8|Smuggler with blaster in a bodybuilder pose; peak mid-90s revival.
-Star Wars Darth Vader Power of the Force|1995|4-14|action-figures|star-wars,kenner|9|Black cape, chest panel and lightsaber that anchored every shelf.
+Star Wars Darth Vader Power of the Force|1995|4-14|action-figures|star-wars,kenner|9|Black cape, chest panel and lightsaber.
 Star Wars Boba Fett POTF|1995|4-14|action-figures|star-wars,kenner|9|The rocket-backed bounty hunter reissue, endlessly collectible.
 Star Wars Millennium Falcon POTF|1995|4-14|vehicles,action-figures|star-wars,kenner|8|Re-released cockpit with lights; hours of freight-ship play.
 Star Wars Episode I Figures|1999|4-14|action-figures|star-wars,hasbro|8|Hasbro's first prequel wave; Darth Maul and Queen Amidala everywhere.
@@ -62,7 +62,7 @@ Star Wars Micro Machines Sets|1994|5-14|vehicles,action-figures|star-wars,galoob
 Star Wars Shadows of the Empire Figures|1996|6-14|action-figures|star-wars,kenner|7|Dash Rendar, Xizor and other characters from the multimedia event.
 Star Wars Death Star Playset|1995|5-12|action-figures|star-wars,kenner|6|Trash compactor included; a playset that dominated bedroom floors.
 G.I. Joe Real American Hero Duke|1987|5-12|action-figures|gi-joe,hasbro|8|Swivel-arm battle grip hero; the 3 3/4-inch action figure standard.
-G.I. Joe Snake Eyes Figure|1988|5-12|action-figures|gi-joe,hasbro|9|Silent ninja with a visor and Uzi; the fan-favorite from the 80s line.
+G.I. Joe Snake Eyes Figure|1988|5-12|action-figures|gi-joe,hasbro|9|Silent ninja with a visor and gear.
 G.I. Joe Cobra Commander Figure|1987|5-12|action-figures|gi-joe,hasbro|8|The hooded villain whose hissing voice launched a million playground wars.
 G.I. Joe Destro Figure|1987|5-12|action-figures|gi-joe,hasbro|6|Arms dealer in a silver head and snug jacket.
 G.I. Joe Flint Figure|1986|5-12|action-figures|gi-joe,hasbro|6|Rifleman with a green beret and a loud personality.

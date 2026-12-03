@@ -2,7 +2,7 @@ import raw from "@/data/catalog.json";
 import { AGE_COPY, CAT_COPY, DECADE_COPY } from "./copy";
 export type Toy = { slug: string; name: string; year: number; yearEnd: number; minAge: number; maxAge: number; ageGroups: string[]; cats: string[]; tags: string[]; score: number; blurb: string; link: "amazon" | "ebay"; asin?: string };
 export const toys = raw as Toy[]; // sorted by curation score
-export const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://analogtoys.co";
+export const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://circledtoys.com";
 export const YEARS = Array.from({ length: 21 }, (_, i) => 1986 + i);
 export const AGES = Object.keys(AGE_COPY), CATS = Object.keys(CAT_COPY), DECADES = Object.keys(DECADE_COPY);
 export const bySlug = (s: string) => toys.find(t => t.slug === s);

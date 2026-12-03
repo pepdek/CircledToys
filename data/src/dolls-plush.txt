@@ -1,7 +1,7 @@
 Barbie Totally Hair|1992|3-9|dolls|barbie,mattel|10|Floor-length hair, glittery dress and a bottle of mousse; the best-selling Barbie of all time.
 Barbie Happy Holidays|1988|5-12|dolls|barbie,mattel|8|Annual holiday collector doll with a satin gown and a legend of its own.
 Barbie Dream House|1990|3-9|dolls|barbie,mattel|9|Pink multi-room mansion with a working elevator and a whole lot of furniture.
-Barbie Dreamtime|1990|3-9|dolls|barbie,mattel|6|Pajama-and-slumber outfits from the late-80s sleepover era.
+Barbie Dreamtime|1990|3-9|dolls|barbie,mattel|6|Pajama-and-slumber outfits for a doll sleepover.
 Barbie Hollywood Hair|1993|3-9|dolls|barbie,mattel|7|Glitter hair and sparkly gown from the long-hair Barbie cycle.
 Barbie Ice Capades|1990|3-9|dolls|barbie,mattel|5|Skating Barbie in a sequined outfit.
 Barbie Western Stampin' Barbie|1993|3-9|dolls|barbie,mattel|6|Cowgirl with a stamp-and-print doll accessory.
@@ -17,7 +17,7 @@ Barbie Fashion Fever|2005|3-9|dolls|barbie,mattel|4|Trend-heavy new doll in the 
 Barbie Princess and the Pauper|2004|3-9|dolls|barbie,mattel|5|DVD tie-in doll with elaborate gowns.
 Barbie Swan Lake|2003|3-9|dolls|barbie,mattel|5|Ballet-inspired doll from an early direct-to-DVD hit.
 Barbie Rapunzel|2002|3-9|dolls|barbie,mattel|5|Hair-brushing fantasy doll from the animated movie line.
-Cabbage Patch Kids Doll|1986|3-10|dolls|cabbage-patch,coleco|9|Adoptable soft-sculpture kids with birth certificates; the doll craze that closed stores.
+Cabbage Patch Kids Doll|1986|3-10|dolls|cabbage-patch,coleco|9|Soft-sculpture kids that come with a birth certificate to 'adopt' them.
 Cabbage Patch Kids Preemie|1987|3-10|dolls|cabbage-patch,coleco|6|A tiny premature version of the dolls.
 Cabbage Patch Kids Snacktime Kid|1996|3-10|dolls|cabbage-patch,mattel|7|Doll that 'ate' plastic food with a chewing mouth.
 Cabbage Patch Kids Babyland General Doll|1990|3-10|dolls|cabbage-patch,hasbro|5|Hospital-themed collectible to keep the adoption ritual alive.
@@ -140,7 +140,7 @@ Bratz Rock Angelz Dolls|2005|6-12|dolls|bratz,mga|6|Rock-and-roll Bratz with gui
 Groovy Girls Doll|1999|3-8|dolls|groovy-girls,manhattan-toy|6|Fabric dolls with fuzzy hair and a hip, inclusive set.
 Calico Critters Family Set|1998|3-10|dolls|calico-critters,epoch|8|Tiny flocked animal families with their own furniture; collect the whole village.
 Sylvanian Families Playsets|1989|3-10|dolls|sylvanian-families,epoch|7|Woodland animal families with extensive houses.
-Lite-Brite|1990|4-10|creative,electronics|lite-brite,hasbro|9|Pegboard light-up art that glowed on the dim side of the bedroom.
+Lite-Brite|1990|4-10|creative,electronics|lite-brite,hasbro|9|Push colored pegs into a light-up board and watch the picture glow.
 Easy-Bake Oven|1993|7-14|creative|easy-bake,kenner|9|Light-bulb baking dream with tiny cake mixes.
 Playmobil Pirate Ship|1994|4-10|building,action-figures|playmobil|8|Full-sail pirate ship with cannons, crew and a treasure chest; crow's nest included.
 Playmobil Victorian Mansion|1994|4-10|building,dolls|playmobil|8|A fully-furnished three-story dollhouse that opens like a book; every room has detail.

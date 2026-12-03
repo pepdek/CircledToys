@@ -87,7 +87,7 @@ Nintendo Game & Watch Mario Bros|1989|6-14|electronics|game-watch,nintendo|6|LCD
 Merlin Electronic Handheld Game|1990|6-14|electronics|merlin|5|Pocket game console.
 Simon Electronic Game|1990-1996|6-14|electronics,board-games|simon,milton-bradley|9|Colored lights, beeps and a memory test that gets cruel by round ten.
 Simon Swipe|2006|8-14|electronics|simon,hasbro|3|Updated Simon.
-Bop It|1996|6-99|electronics|bop-it,hasbro|9|Shout-and-twist handheld game that got faster until your hands gave up.
+Bop It|1996|6-99|electronics|bop-it,hasbro|9|Shout-and-twist handheld game that gets faster until your hands give up.|a
 Bop It Extreme|1998|6-99|electronics|bop-it,hasbro|8|A faster, more intense Bop It with new commands.
 Bop It Extreme 2|2001|6-99|electronics|bop-it,hasbro|7|The second Extreme with more actions.
 Twist-O-Rama Bop|2003|6-99|electronics|bop-it,hasbro|5|Quirky variation.

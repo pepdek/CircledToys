@@ -7,7 +7,7 @@ import { describe } from "@/lib/stats";
 export const generateStaticParams = () => CATS.map(category => ({ category }));
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }) {
   const c = (await params).category, x = CAT_COPY[c];
-  return meta(`${x?.label}: Retro Toys 1986–2006`, `${inCat(c).length} ${x?.label.toLowerCase()} from the pre-iPhone era. ${x?.intro.split(". ")[0]}.`, `/categories/${c}`);
+  return meta(`${x?.label} from 1986–2006`, `${inCat(c).length} ${x?.label.toLowerCase()} from 1986–2006. ${x?.intro.split(". ")[0]}.`, `/categories/${c}`);
 }
 export default async function Page({ params }: { params: Promise<{ category: string }> }) {
   const c = (await params).category;

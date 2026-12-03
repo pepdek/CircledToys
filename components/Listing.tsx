@@ -24,7 +24,7 @@ export function Listing({ h1, intro, items, crumbs, links = [] }: { h1: string; 
       {intro.map((p, i) => <p key={i} className="mt-3 max-w-3xl">{p}</p>)}
       <div className="my-4"><Disclosure short /></div>
       <Grid items={light(items)} />
-      {links.length > 0 && <nav aria-label="Related pages" className="mt-10"><h2 className="text-xl font-bold">Keep browsing</h2><ul className="mt-2 flex flex-wrap gap-2">{links.map(([n, p]) => <li key={p}><Link href={p} className="inline-block rounded-full bg-white px-3 py-1 text-sm underline">{n}</Link></li>)}</ul></nav>}
+      {links.length > 0 && <nav aria-label="Related pages" className="mt-10"><h2 className="text-xl font-bold">Keep looking</h2><ul className="mt-2 flex flex-wrap gap-2">{links.map(([n, p]) => <li key={p}><Link href={p} className="inline-block rounded-full bg-white px-3 py-1 text-sm underline">{n}</Link></li>)}</ul></nav>}
     </>
   );
 }

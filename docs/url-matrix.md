@@ -9,7 +9,7 @@
 | `/categories/[category]` | 12 | action-figures, dolls, building, board-games, outdoor, electronics, vehicles, plush, collectibles, creative, puzzles, preschool |
 | `/decades/[decade]` | 3 (`late-80s`, `90s`, `early-2000s`) | |
 | `/guides/[year]-toys-for-[age]` | ~65 | Only where year × age has ≥ 6 toys |
-| `/childhood` | 1 | Birth-year mapper |
+| `/circled` | 1 | Circled list and shared view (noindex) |
 | `/search` | 1 | `noindex`, disallowed in robots |
 | `/browse`, `/how-we-choose` | 2 | Hub + about |
 
