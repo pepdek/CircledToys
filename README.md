@@ -19,3 +19,6 @@ npm run build && npm start
 - Add an ASIN in field 9 to link a specific Amazon listing instead of a search.
 
 See `docs/niche-research.md` and `docs/url-matrix.md`.
+
+## Shared lists
+`netlify/functions/lists.mts` stores short links and claims in Netlify Blobs. Deploy through Git or `netlify deploy --build`; dragging the `out` folder into Netlify leaves the function behind. Short links only work on Netlify, not under `next dev`.

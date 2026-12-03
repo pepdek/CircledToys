@@ -17,7 +17,7 @@ export default function About() {
       <h2 className="text-2xl font-black">Prices and links</h2>
       <p>We don&apos;t show prices. Links open a search or listing where you can see the current one. A search may turn up a newer edition or nothing close, so read the listing before you buy.</p>
       <h2 className="text-2xl font-black">Privacy</h2>
-      <p>No accounts, and we never ask for a child&apos;s name or birthday. Your circled list is saved in your browser. When you send it, the toy names travel inside the link.</p>
+      <p>No accounts, and we never ask for a child&apos;s name or birthday. Your circled list is saved in your browser. If you make a short link, we store the toys on that list and which ones have been claimed, tied to random codes and not to anyone&apos;s name. Anyone with the link can open it.</p>
       <h2 className="text-2xl font-black">How we make money</h2>
       <p>Circled Toys is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you.</p>
     </article>

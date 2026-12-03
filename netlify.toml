@@ -2,6 +2,15 @@
   command = "npm run build"
   publish = "out"
 
+[functions]
+  node_bundler = "esbuild"
+
+# Every short link is served by one static page.
+[[redirects]]
+  from = "/l/*"
+  to = "/l.html"
+  status = 200
+
 [[redirects]]
   from = "/childhood"
   to = "/"

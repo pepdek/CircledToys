@@ -33,7 +33,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <footer className="mt-12 bg-ink px-4 py-8 text-sm text-white [&_p[role=note]]:text-white">
           <div className="mx-auto max-w-7xl space-y-2">
             <Disclosure />
-            <p>No accounts and no sign-ups. Your circled list is saved in your own browser. <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
+            <p>No accounts and no sign-ups. Your circled list stays in your browser until you make a link for it. <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
             <p className="text-white/70">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; Circled Toys is not affiliated with them.</p>
           </div>
         </footer>
