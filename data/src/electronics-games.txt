@@ -104,7 +104,7 @@ Electronic Boggle Handheld|1990|8-99|electronics,board-games|boggle|4|Letter gri
 Sesame Street Elmo's World Computer|2000|3-6|electronics,preschool|sesame-street,tiger|4|Preschool learning.
 Spin Master Sky Fighter|2005|6-12|electronics|spin-master|3|Ceiling flyer.
 Laser Tag Light Strike|1998|8-14|electronics,outdoor|laser-tag|6|Infrared laser tag.
-Lazer Tag Team Ops|1986|8-14|electronics,outdoor|lazer-tag,worlds-of-wonder|9|Infrared guns and sensor vests turned yards and basements into laser battlefields.
+Lazer Tag Team Ops|1986|8-14|electronics,outdoor|lazer-tag,worlds-of-wonder|9|Tag each other with light, not foam or water. Buy used sets that are tested, complete and free of battery corrosion.|e
 Photon Laser Tag|1986|8-14|electronics,outdoor|photon|5|Infrared tag system.
 Walkie Talkies Radio Shack|1992|6-14|electronics,outdoor|radio-shack|7|Two radios for talking across the backyard.
 Spy Gear Night Vision Goggles|2002|6-12|electronics|spy-gear,wild-planet|6|Spy goggles for backyard missions.
@@ -116,18 +116,18 @@ Fisher-Price Kid Tough Camera|2001|4-9|electronics,preschool|fisher-price|4|Rugg
 Fisher-Price Kid-Tough Cassette Player|1995|3-8|electronics,preschool|fisher-price|5|Rugged player.
 View-Master Reel Viewer|1990-1999|3-12|electronics|view-master|8|Click the lever to flip through stereoscopic cartoon scenes.
 Magic 8 Ball|1990-1999|5-99|collectibles|magic-8-ball,mattel|8|Ask a yes-or-no question, shake and read the answer in the window.
-Etch A Sketch|1990-1999|3-99|creative|etch-a-sketch,ohio-art|9|Two knobs, one screen and no way to draw a circle; shake it and start over.
+Etch A Sketch|1990-1999|3-99|creative|etch-a-sketch,ohio-art|9|Two knobs, one line, shake to erase. No batteries, no loose pieces, good for car rides.|a|B01N1ZVYDM
 Etch A Sketch Animator|1996|4-12|creative|etch-a-sketch,ohio-art|4|Digital version.
 Magna Doodle|1990-1999|3-8|creative|magna-doodle,tyco|8|Drag a magnetic pen across the screen, then slide the eraser to start fresh.
 Spirograph Set|1996|6-12|creative|spirograph,hasbro|8|Plastic gears and pens draw hypnotic geometric loops.
 Spirograph Original Set|1990-1999|6-12|creative|spirograph,kenner|8|Gears, pens and swirling pastel patterns.
 Sketch-a-Sketch|1992|4-12|creative|sketch|3|Drawing toy.
 Lite-Brite Flatscreen|2002|4-10|creative,electronics|lite-brite,hasbro|6|Updated Lite-Brite with a flat screen.
-Crayola Crayons 64 Box|1990-1999|3-12|creative|crayola|9|Sixty-four colors, built-in sharpener and the smell that instantly brings back elementary school.
+Crayola Crayons 64 Box|1990-1999|3-12|creative|crayola|9|Sixty-four colors and the sharpener in the box. This link is the Ultra-Clean washable set, for walls you'd like to keep.|a|B06Y5XMT7D
 Crayola Crayons Glow in the Dark|1998|3-12|creative|crayola|5|Glowing crayons.
 Crayola Magic Marker Set|1992|3-12|creative|crayola|6|Markers that change color.
 Crayola Color Wonder Kit|1999|2-6|creative,preschool|crayola|7|Markers that only color on special paper; no mess.
-Play-Doh Fun Factory|1990-1999|3-8|creative,preschool|play-doh,hasbro|9|Push the lever and watch spaghetti-shaped dough extrude into endless shapes.
+Play-Doh Fun Factory|1990-1999|3-8|creative,preschool|play-doh,hasbro|9|Load, press the lever, watch noodles come out. The linked deluxe set includes 31 tools and 6 cans.|a|B01BYBUY0Y
 Play-Doh Barber Shop Set|1992|3-8|creative,preschool|play-doh,hasbro|8|Squeeze Play-Doh through the head to grow hair, then cut it again.
 Play-Doh Mold n Play|1998|3-8|creative,preschool|play-doh,hasbro|5|Mold sets.
 Play-Doh Modeling Compound Set|1992|3-8|creative,preschool|play-doh,hasbro|6|Classic colors.
@@ -145,11 +145,11 @@ Mr. Bubble Bath Toy|1990|2-6|creative|bath|3|Bath toy.
 Mr. Rogers Neighborhood Trolley|1992|3-8|vehicles,preschool|mr-rogers|4|Neighborhood trolley.
 Pictionary Junior|1993|6-12|board-games|pictionary,mattel|6|Kid drawing game.
 Pictionary Original|1992|10-99|board-games|pictionary,mattel|8|Draw it, guess it and scream across the table when the sand timer runs out.
-Scattergories|1989-1996|12-99|board-games|scattergories,milton-bradley|9|Roll a letter, name a thing in each category and hope nobody else wrote the same answer.
+Scattergories|1989-1996|12-99|board-games|scattergories,milton-bradley|9|One letter, a list of categories, a ticking timer. Duplicate answers score nothing, so odd thinkers win.|a|B0BFG4JVC5
 Taboo|1989|13-99|board-games|taboo,hasbro|8|Make your team say the word without saying any of the forbidden words, or the buzzer sounds.
 Boggle|1990-1999|8-99|board-games|boggle,parker|8|Shake the letter grid, then find as many words as you can before the timer runs out.
 Catch Phrase|2000|13-99|board-games|catch-phrase,hasbro|8|Pass the beeping disc around and describe words before the timer ends.
-Cranium|1998|13-99|board-games|cranium|9|Act, sketch, hum and spell in a party game that rewarded every kind of talent.
+Cranium|1998|13-99|board-games|cranium|9|Sculpt, hum, draw and spell as a team, so every kid gets a moment. The link is the 25th Anniversary Edition.|a|B0BCXGJW9S
 Cranium Zigity|2002|13-99|board-games|cranium|6|Party variant.
 Trivial Pursuit Genus|1986-1996|13-99|board-games|trivial-pursuit,parker|7|The trivia classic with six-wedge pie pieces and a big box of cards.
 Trivial Pursuit 90s Edition|1999|13-99|board-games|trivial-pursuit,hasbro|5|Nostalgic trivia.
@@ -158,32 +158,32 @@ Balderdash|1990-1999|13-99|board-games|balderdash|7|Make up fake definitions to 
 Mall Madness|1988|8-14|board-games|mall-madness,milton-bradley|9|Electronic mall-shopping game with a robotic voice.
 Mall Madness Electronic 1989|1989|8-14|board-games|mall-madness,milton-bradley|8|Shop from store to store while the electronic voice announces sales; first to buy all the items wins.
 Pretty Pretty Princess|1990-1999|4-9|board-games|pretty-pretty,milton-bradley|7|Collect jewelry and don't pick the black ring.
-Candy Land|1990-1999|3-7|board-games,preschool|candy-land,milton-bradley|9|Peppermint forest, gumdrop mountains and zero reading; every toddler's first board game.
+Candy Land|1990-1999|3-7|board-games,preschool|candy-land,milton-bradley|9|Draw a color, move to it. No reading needed, which makes it a first board game that a three-year-old can finish.|a|B00000DMF5
 Chutes and Ladders|1990-1999|3-7|board-games,preschool|chutes-and-ladders,milton-bradley|9|Climb the ladder, slide down the chute, laugh and repeat until bedtime.
 Hi Ho Cherry-O|1990-1999|3-6|board-games,preschool|cherry-o,western|8|Spin and pick tiny red cherries from trees; counting practice for preschoolers.
 Don't Break the Ice|1992|3-8|board-games,preschool|ice,milton-bradley|7|Tap out ice blocks without knocking the little man into the water.
 Don't Wake Daddy|1992|4-8|board-games|milton-bradley|7|Sneak across the board without waking the snoring dad.
-Operation|1990-1996|6-12|board-games,electronics|operation,milton-bradley|10|Tweeze out the Adam's apple without touching the edge, or the patient's nose lights up and buzzes.
-Mouse Trap|1992|6-12|board-games|mouse-trap,milton-bradley|9|Build a plastic Rube Goldberg machine, then see if it ever actually works.
+Operation|1990-1996|6-12|board-games,electronics|operation,milton-bradley|10|Tweeze out the tiny parts without touching the metal edge or the buzzer goes off. Still sold new; great for steadying small hands.|a
+Mouse Trap|1992|6-12|board-games|mouse-trap,milton-bradley|9|Build the chain-reaction contraption piece by piece, then crank it and see if the cage drops.|a|B00000DMFD
 Twister|1992|6-99|board-games|twister,milton-bradley|9|Right hand red, left foot green, and a game of tangled limbs.
 Hungry Hungry Hippos|1990-1999|3-8|board-games,preschool|hungry-hippos,milton-bradley|9|Mash the lever, gobble the marbles and win by pure button-mashing.
-Connect 4|1990-1999|6-99|board-games|connect-4,milton-bradley|9|Drop checkers, block your opponent and shout when four in a row clicks into place.
-Battleship|1990-1999|7-99|board-games|battleship,milton-bradley|9|Call out grid coordinates and sink a fleet of tiny plastic ships; hit or miss.
-Guess Who?|1990-1999|6-99|board-games|guess-who,milton-bradley|9|Flip down faces by asking yes-or-no questions until your opponent's mystery person is revealed.
+Connect 4|1990-1999|6-99|board-games|connect-4,milton-bradley|9|Four in a row wins; blocking is half the game. The linked 2025 edition stores its discs in the unit.|a|B0FHKZ4BP1
+Battleship|1990-1999|7-99|board-games|battleship,milton-bradley|9|Call a coordinate, hear hit or miss, and narrow it down. Teaches grids without feeling like homework.|a|B09D4QRJ8Y
+Guess Who?|1990-1999|6-99|board-games|guess-who,milton-bradley|9|Ask yes-or-no questions and flip faces down until one is left. The linked version brings back the classic characters.|a|B00S732WJE
 Stratego|1990-1999|8-99|board-games|stratego|7|Hide your flag and bluff your way across the battlefield.
-Risk|1990-1999|10-99|board-games|risk,parker|9|Roll the dice and conquer the world one painful, hours-long turn at a time.
-Monopoly|1990-1999|8-99|board-games|monopoly,parker|10|Trade, scheme and bankrupt your sibling; the property game that outlasted every other board game.
+Risk|1990-1999|10-99|board-games|risk,parker|9|Roll dice, hold continents, break alliances. The link is Winning Moves' 1980s Edition; plan on a long game.|a|B0C5S3QWVN
+Monopoly|1990-1999|8-99|board-games|monopoly,parker|10|Buy, trade and collect rent. The current classic set adds a storage tray and larger tokens; block out an afternoon.|a|B0DN37BBGD
 Monopoly Junior|1990-1999|5-9|board-games|monopoly,parker|7|A smaller board and simpler rules for younger players.
 Monopoly Star Wars Edition|1997|8-99|board-games|monopoly,star-wars|5|Themed monopoly.
 Monopoly Pokémon Edition|1999|8-99|board-games|monopoly,pokemon|4|Themed monopoly.
-Clue|1990-1998|8-99|board-games|clue,parker|10|Colonel Mustard, the candlestick and the conservatory; a murder mystery you solve with deduction and bluffing.
+Clue|1990-1998|8-99|board-games|clue,parker|10|Six suspects, six weapons, one solution. This link is Hasbro's Retro 1986 Edition, so the box on your table looks like the one you remember.|a|B013TO5PDU
 Clue Master Detective|1988|10-99|board-games|clue,parker|7|A larger Clue with more rooms and suspects.
 Sorry!|1990-1999|6-99|board-games|sorry,parker|8|Draw a card, bump an opponent back to start and say 'Sorry!' with a smirk.
-Life Game of Life|1991|8-99|board-games|life,milton-bradley|9|Spin the wheel, pick a career and drive a plastic car around a hill of life choices.
+Life Game of Life|1991|8-99|board-games|life,milton-bradley|9|Spin, pick a career, fill your little car and see who retires richest. Still sold new.|a|B08BHHRSPK
 Payday|1990-1999|8-99|board-games|payday,parker|7|Roll the die and pay the bills in a month of money management.
 Yahtzee|1990-1999|8-99|board-games|yahtzee,milton-bradley|9|Shake the cup, roll five dice and chase the elusive 50-point Yahtzee.
-Scrabble|1990-1999|8-99|board-games|scrabble,hasbro|10|Wooden tiles, triple-word squares and the dictionary as a referee; a family-table classic.
-Uno|1990-1999|7-99|board-games,collectibles|uno,mattel|10|Draw four, reverse and a yelled 'Uno!'; a card game that ended more friendships than it should.
+Scrabble|1990-1999|8-99|board-games|scrabble,hasbro|10|Build words, claim the triple scores, argue about the dictionary. Still sold new and a good fit once spelling clicks.|a|B09D44JH4S
+Uno|1990-1999|7-99|board-games,collectibles|uno,mattel|10|Match the color or number, then hit your parent with a Draw Four. Quick to teach and small enough to pack anywhere.|a|B07P6MZPK3
 Skip-Bo|1990-1999|7-99|board-games|skip-bo,mattel|7|A sequence-matching card game with a stock pile.
 Phase 10|1990-1999|8-99|board-games|phase-10,mattel|8|Rummy-style card game where you complete ten increasingly tough phases.
 Old Maid Cards|1990|4-10|board-games|old-maid|4|Pairs and a loser.
@@ -202,7 +202,7 @@ Pop-O-Matic Trouble Game|1992|5-10|board-games|trouble|8|Pop the dice bubble and
 Elefun|1990-1999|3-8|board-games,preschool|elefun,hasbro|8|Elephant trunk blasts butterflies out of the air, and kids chase them with nets.
 Cootie Bug Game|1990-1999|3-8|board-games,preschool|cootie,schaper|7|Roll the die and assemble a plastic bug piece by piece.
 Lite Brite Game|1995|4-10|board-games,creative|lite-brite|3|Game tie-in.
-Pokémon Trading Card Game Base Set|1999|6-99|collectibles,board-games|pokemon,wizards|10|Holo Charizard and more; the cardboard craze.
+Pokémon Trading Card Game Base Set|1999|6-99|collectibles,board-games|pokemon,wizards|10|The first set, holo Charizard included. Sold secondhand at collector prices; for playing, a current starter deck makes more sense.|e
 Pokémon Trading Card Booster Pack|1999|6-99|collectibles,board-games|pokemon,wizards|9|Rip open a foil pack and hope for a holographic Charizard.
 Pokémon Trading Card Starter Deck|1999|6-99|collectibles,board-games|pokemon,wizards|8|A ready-to-play deck, rules and coin; the start of every trainer's journey.
 Pokémon Jungle Booster Pack|1999|6-99|collectibles|pokemon,wizards|8|The second set with Pikachu, Snorlax and the Jungle crew.
@@ -210,10 +210,10 @@ Pokémon Fossil Booster Pack|1999|6-99|collectibles|pokemon,wizards|8|Third Pok�
 Pokémon Team Rocket Booster Pack|2000|6-99|collectibles|pokemon,wizards|8|Dark Pokémon and the villainous trio join the Pokémon card game.
 Pokémon Neo Genesis Booster Pack|2000|6-99|collectibles|pokemon,wizards|8|The Johto era begins with Lugia and a new set of Pokémon cards.
 Pokémon EX Ruby & Sapphire Booster|2003|6-99|collectibles|pokemon,nintendo|6|Gen-3 cards.
-Yu-Gi-Oh! Legend of Blue Eyes Booster|2002|8-99|collectibles,board-games|yugioh,konami|9|The first English Yu-Gi-Oh! booster, packed with Blue-Eyes White Dragon dreams.
+Yu-Gi-Oh! Legend of Blue Eyes Booster|2002|8-99|collectibles,board-games|yugioh,konami|9|The first English booster set. Sealed packs are collector items and a counterfeit risk; to play, start with a current deck.|e
 Yu-Gi-Oh! Starter Deck Yugi|2002|8-99|collectibles,board-games|yugioh,konami|8|Yugi's deck with Dark Magician and beginner-friendly duels.
 Yu-Gi-Oh! Starter Deck Kaiba|2002|8-99|collectibles,board-games|yugioh,konami|8|Seto Kaiba's duelist deck with the Blue-Eyes White Dragon.
-Magic: The Gathering Revised Edition Booster|1994|12-99|collectibles,board-games|magic,wizards|9|The original fantasy trading card game, with land, creatures and spells to build your deck.
+Magic: The Gathering Revised Edition Booster|1994|12-99|collectibles,board-games|magic,wizards|9|Sealed Revised packs are costly collector items and easy to fake. Buy only from a seller with a strong record; to play, start with a current set.|e
 Magic: The Gathering Ice Age Booster|1995|12-99|collectibles|magic,wizards|7|A frosty expansion with snow-covered lands.
 Magic: The Gathering Mirage Booster|1996|12-99|collectibles|magic,wizards|6|Expansion.
 Magic: The Gathering Urza's Saga Booster|1998|12-99|collectibles|magic,wizards|7|The powerful set with artifacts and enchantments.
@@ -241,7 +241,7 @@ Garbage Pail Kids Series 2|1986|8-14|collectibles|gpk,topps|7|More sticker cards
 Hot Wheels Collector Series|1996|8-99|collectibles,vehicles|hot-wheels|7|Numbered Hot Wheels for adult collectors.
 Disney Pin Trading Starter|2000|6-99|collectibles|disney|6|Pin trading.
 Mighty Beanz|2003|4-10|collectibles|mighty-beanz,moose|6|Collectible jumping beans with patterns.
-Tech Deck Fingerboard|1999|8-14|collectibles,outdoor|tech-deck|9|Four-inch skateboard for your fingers; practice kickflips on the kitchen table.
+Tech Deck Fingerboard|1999|8-14|collectibles,outdoor|tech-deck|9|A skateboard for two fingers. The linked pack lets kids swap parts and practice tricks on any table.|a|B0CSYDF1GH
 Tech Deck Skate Park|2002|8-14|collectibles,outdoor|tech-deck|7|Mini ramps and rails for fingerboard tricks.
 Slap Bracelets|1990|6-14|collectibles|slap|6|Wrist bracelets that snap on.
 Mood Ring Classic|1990|8-14|collectibles|mood|4|Color-change jewelry.
@@ -255,7 +255,7 @@ Ant Farm Uncle Milton|1990-1999|5-12|creative|uncle-milton|7|A clear tunnel for 
 Sea Monkeys Kit|1990|6-14|creative|sea-monkeys|6|Brine shrimp pets.
 Chemistry Set Kit|1990|8-14|creative|chemistry|5|Kid science kit.
 Crystal Growing Kit|1995|8-14|creative|science|5|Grow crystals.
-Rubik's Cube|1990|8-99|puzzles|rubiks|10|Twisting color puzzle that resists a generation.
+Rubik's Cube|1990|8-99|puzzles|rubiks|10|The original 3x3. Easy to scramble, hard to solve, and quiet in the back seat.|a|B092W7D64G
 Rubik's Revenge|1990|10-99|puzzles|rubiks|6|4x4 cube.
 Rubik's Magic|1987|8-99|puzzles|rubiks|5|Tile puzzle.
 Rubik's Snake|1990|6-99|puzzles|rubiks|5|Twisty snake.

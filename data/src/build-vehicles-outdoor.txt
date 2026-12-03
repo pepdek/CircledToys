@@ -96,7 +96,7 @@ Erector Set Motorized|1995|8-14|building|erector|7|Metal beams and a motor to bu
 Construx Building Set|1990|8-14|building|construx|5|Gears and connectors.
 Capsela Motorized Set|1986|8-14|building|capsela|6|Waterproof capsules with motors you can snap together.
 Brio Wooden Railway Set|1990-1999|2-7|building,vehicles,preschool|brio|8|Beechwood track, magnetic couplers and bridges; the Swedish classic for toddler engineers.
-Thomas the Tank Engine Wooden Railway|1992|2-7|building,vehicles,preschool|thomas,learning-curve|10|Painted wooden Thomas that built a train empire.
+Thomas the Tank Engine Wooden Railway|1992|2-7|building,vehicles,preschool|thomas,learning-curve|10|Push-along wooden engines and track a preschooler can rebuild daily. Thomas wooden sets are still sold; check which pieces each includes.|a
 Thomas Wooden Railway Percy|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Cheeky green engine who delivers the mail; the friendliest Sodor friend.
 Thomas Wooden Railway James|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Red engine who is vain but loyal; the vibrant wooden classic.
 Thomas Wooden Railway Gordon|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Big blue express engine with a proud personality; the wooden engine that built an empire.
@@ -123,7 +123,7 @@ Matchbox 1-75 Series Cars|1990-1999|3-14|vehicles|matchbox|7|Little die-cast veh
 Matchbox Super Chargers Set|1991|4-10|vehicles|matchbox|5|Battery-powered speed.
 Matchbox Sky Busters Planes|1990|4-10|vehicles|matchbox|5|Diecast aircraft.
 Matchbox Action Systems|1992|4-10|vehicles|matchbox|5|Fold-out playsets.
-Micro Machines Super City Playset|1988|4-10|vehicles|micro-machines,galoob|9|Folding Micro Machines town with tiny roads, a harbor and a very small gas pump.
+Micro Machines Super City Playset|1988|4-10|vehicles|micro-machines,galoob|9|A whole town for thumb-sized cars. Secondhand only; ask which small pieces are missing.|e
 Micro Machines Travel City Playset|1989|4-10|vehicles|micro-machines,galoob|9|A whole city folded into a carrying case with tiny cars and buildings.
 Micro Machines Car Wash Set|1991|4-10|vehicles|micro-machines,galoob|6|Mini auto set.
 Micro Machines Sky Fighters|1994|4-10|vehicles|micro-machines,galoob|6|Tiny planes.
@@ -137,7 +137,7 @@ Tonka Fire Truck|1993|3-10|vehicles,outdoor|tonka|8|Steel fire truck with a ladd
 Tonka Mighty Wrecker|1990|3-10|vehicles,outdoor|tonka|6|Tow truck.
 Tonka Mighty Loader|1994|3-10|vehicles,outdoor|tonka|7|A front loader scooping sand.
 Tonka Garbage Truck|1995|3-10|vehicles,outdoor|tonka|6|A chunky garbage truck.
-Radio Flyer Original Steel Wagon|1990-1999|2-10|vehicles,outdoor|radio-flyer|10|Little red steel wagon that hauled siblings, groceries and sand; the original rolling toy.
+Radio Flyer Original Steel Wagon|1990-1999|2-10|vehicles,outdoor|radio-flyer|10|The red all-steel wagon, still made. It hauls a toddler, a stuffed-animal parade or a load of mulch.|a|B00000IS6G
 Radio Flyer Tricycle|1992|2-5|vehicles,outdoor|radio-flyer|8|Steel trike with a bell and streamers; a toddler's first set of wheels.
 Radio Flyer Scooter|1996|4-10|vehicles,outdoor|radio-flyer|6|A pedal-less scooter.
 Radio Flyer Big Flyer Wagon|2000|3-10|vehicles,outdoor|radio-flyer|7|Big wagon with high rails for lots of passengers.
@@ -148,7 +148,7 @@ Power Wheels Harley Davidson Bike|1997|3-7|vehicles,outdoor|power-wheels,fisher-
 Power Wheels Ford F-150|1999|3-7|vehicles,outdoor|power-wheels,fisher-price|7|Ride-on pickup truck with a working horn.
 Radio Control Nikko Car|1990-1996|6-14|vehicles|nikko,rc|7|A speedy RC car with a handheld controller.
 Radio Control Tyco Turbo Hopper|1990-1996|6-14|vehicles|tyco,rc|7|An RC car that hops over obstacles.
-Tyco Rebound RC Car|1994|6-14|vehicles|tyco,rc|9|RC car that flipped over and kept going on either side; impossible to stop.
+Tyco Rebound RC Car|1994|6-14|vehicles|tyco,rc|9|Flip it over and it keeps driving. Used only: ask whether the remote, battery and charger all work.|e
 Tyco Typhoon RC Car|1995|6-14|vehicles|tyco,rc|7|A fast, sleek RC car on a wide base.
 Tyco 9.6V Turbo Hopper Truck|1994|6-14|vehicles|tyco,rc|8|RC truck that bounced on its springy hopper and made a racket.
 Tyco 9.6 Volt Power Trucks|1996|6-14|vehicles|tyco,rc|7|Monster-truck RC with powerful 9.6V battery.
@@ -165,7 +165,7 @@ Schwinn Stingray|1992|8-14|outdoor,vehicles|schwinn|7|The banana-seat bike with 
 GT Performer BMX|1995|10-18|outdoor,vehicles|gt,bmx|8|Freestyle BMX bike with a lightweight frame; a 90s dream bike.
 Haro Freestyler BMX|1990-1996|10-18|outdoor,vehicles|haro,bmx|7|The bike for freestyle riders at the skate park.
 Mongoose BMX Bike|1992|10-18|outdoor,vehicles|mongoose,bmx|7|A BMX racing bike with a pro look.
-Razor A Scooter|2000|6-14|outdoor,vehicles|razor|10|Foldable aluminum kick scooter that took over sidewalks in 2000.
+Razor A Scooter|2000|6-14|outdoor,vehicles|razor|10|The folding aluminum kick scooter, still sold as the Razor A. Pair it with a helmet.|a|B01EN6LTAQ
 Razor A5 Scooter|2003|8-14|outdoor,vehicles|razor|7|A bigger-wheel scooter with a smooth ride.
 Razor Pro Scooter|2002|8-14|outdoor,vehicles|razor|7|A sturdy scooter for ramps and tricks.
 Razor Ripstik Caster Board|2004|8-14|outdoor,vehicles|razor|7|Two-wheeled board that you wiggle to propel; snowboarding on pavement.
@@ -180,7 +180,7 @@ Pogo Stick|1990-1999|5-12|outdoor|pogo|7|Spring-loaded stick that bounces.
 Hacky Sack Footbag|1990-1996|8-18|outdoor|footbag|7|Keep the little bag aloft with only your feet; the parking lot sport.
 Frisbee Original Disc|1990-1999|5-99|outdoor|frisbee,wham-o|8|A plastic disc and an open field is all it takes.
 Wham-O Hula Hoop|1990-1999|4-12|outdoor|wham-o|7|Twirl the ring around your waist.
-Wham-O Slip 'N Slide|1988-1996|4-12|outdoor|wham-o|10|Forty feet of yellow vinyl, a garden hose and a belly flop; the unofficial start of every summer.
+Wham-O Slip 'N Slide|1988-1996|4-12|outdoor|wham-o|10|Hose on, running start, belly down. The link is Wham-O's current 16-foot double slide, built for two kids to race.|a|B00DGEQ5C4
 Wham-O Hacky Sack|1993|8-18|outdoor|wham-o|6|Footbag brand.
 Wham-O Boomerang|1990|8-18|outdoor|wham-o|5|Returns, sometimes.
 Nerf Football|1990-1999|4-14|outdoor|nerf,hasbro|8|Foam football with soft grip; you could throw it indoors.
@@ -191,9 +191,9 @@ Nerf Blaster Ballzooka|1990-1996|6-14|outdoor|nerf,hasbro|8|Shoot foam balls acr
 Nerf Sharpshooter Blaster|1995|6-14|outdoor|nerf,hasbro|7|A single-shot dart blaster with a scope.
 Nerf Arctic Blast|1995|6-14|outdoor|nerf,hasbro|6|Clear blaster.
 Nerf N-Strike Blaster|2006|6-14|outdoor|nerf,hasbro|7|Clip-fed dart blaster that launched the N-Strike era.
-Super Soaker 50|1990|6-14|outdoor|super-soaker,larami|10|Pump-action water blaster that changed summer.
-Super Soaker 100|1992|6-14|outdoor|super-soaker,larami|9|Clear-tank pump blaster that put a serious dent in the backyard water-fight arms race.
-Super Soaker CPS 2000|1992|6-14|outdoor|super-soaker,larami|9|Constant-pressure system gave the soaker an unrelenting stream that dominated summer wars.
+Super Soaker 50|1990|6-14|outdoor|super-soaker,larami|10|Pump it up and let fly. Buy used only if the seller confirms it still holds pressure and doesn't leak.|e
+Super Soaker 100|1992|6-14|outdoor|super-soaker,larami|9|A bigger tank and a hard stream. Used only, so confirm it pumps, holds pressure and stays dry at the seams.|e
+Super Soaker CPS 2000|1992|6-14|outdoor|super-soaker,larami|9|The huge constant-pressure blaster. Secondhand only; ask for video of it firing before you pay.|e
 Super Soaker Monster XL|1995|6-14|outdoor|super-soaker,larami|8|Backpack-sized soaker that held a gallon of water; the bigger the better.
 Super Soaker XP Series|1998|6-14|outdoor|super-soaker,larami|7|Pressurized and powerful water guns of the late 90s.
 Super Soaker Power Drencher|2000|6-14|outdoor|super-soaker,larami|6|A high-capacity water blaster.

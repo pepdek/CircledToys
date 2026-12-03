@@ -1,6 +1,6 @@
-Barbie Totally Hair|1992|3-9|dolls|barbie,mattel|10|Floor-length hair, glittery dress and a bottle of mousse; the best-selling Barbie of all time.
+Barbie Totally Hair|1992|3-9|dolls|barbie,mattel|10|The 1992 doll with hair to her feet is a secondhand find now. Check the hair and ask what's still in the box; newer remakes are a different doll.|e
 Barbie Happy Holidays|1988|5-12|dolls|barbie,mattel|8|Annual holiday collector doll with a satin gown and a legend of its own.
-Barbie Dream House|1990|3-9|dolls|barbie,mattel|9|Pink multi-room mansion with a working elevator and a whole lot of furniture.
+Barbie Dream House|1990|3-9|dolls|barbie,mattel|9|The older pink house comes secondhand, so count the furniture and check the elevator. New Dreamhouses are a different design.|e
 Barbie Dreamtime|1990|3-9|dolls|barbie,mattel|6|Pajama-and-slumber outfits for a doll sleepover.
 Barbie Hollywood Hair|1993|3-9|dolls|barbie,mattel|7|Glitter hair and sparkly gown from the long-hair Barbie cycle.
 Barbie Ice Capades|1990|3-9|dolls|barbie,mattel|5|Skating Barbie in a sequined outfit.
@@ -46,7 +46,7 @@ Care Bears Bedtime Bear Plush|1986|2-8|plush|care-bears,kenner|7|Blue sleepy bea
 Care Bear Cousins Brave Heart Lion|1986|2-8|plush|care-bears,kenner|6|The lion cousin with a heart-shaped tummy badge.
 Care Bears 2002 Plush Set|2002|2-8|plush|care-bears,play-along|5|Revival plush with brighter fur and a modern look.
 Glo Worm Plush|1986|1-6|plush|glo-worm,hasbro|7|A soft toy with a glowing head; squeeze for a night light.
-Teddy Ruxpin|1986|3-9|plush,electronics|teddy-ruxpin,worlds-of-wonder|10|Cassette-playing storytelling bear with moving mouth and eyes.
+Teddy Ruxpin|1986|3-9|plush,electronics|teddy-ruxpin,worlds-of-wonder|10|The cassette bear who moves his mouth as he tells stories. For an original, ask the seller to show him talking with a tape.|e
 Teddy Ruxpin Grubby|1986|3-9|plush,electronics|teddy-ruxpin,worlds-of-wonder|6|Sidekick creature with a clever cassette synch.
 Lamb Chop Hand Puppet|1993|2-8|plush|lamb-chop,play-along|6|Shari Lewis's puppet for 'The Song That Never Ends'.
 Barney Plush Doll|1993|1-6|plush|barney|7|Purple dinosaur who sang 'I Love You'; the parent-testing classic.
@@ -54,12 +54,12 @@ Barney Baby Bop Plush|1994|1-6|plush|barney|5|Green sidekick with pigtails and a
 Teletubbies Tinky Winky Plush|1998|1-5|plush|teletubbies|7|The purple Teletubby with a triangle antenna and red bag.
 Teletubbies Laa-Laa Plush|1998|1-5|plush|teletubbies|6|Yellow, bouncy and full of Teletubby giggles.
 Teletubbies Po Plush|1998|1-5|plush|teletubbies|6|Red Teletubby with a scooter and a sunlit field.
-Tickle Me Elmo|1996|2-6|plush,electronics|sesame-street,tyco|10|Giggling Muppet that vibrated into the history of Christmas shortages.
+Tickle Me Elmo|1996|2-6|plush,electronics|sesame-street,tyco|10|Squeeze him and he cracks up. The link is the new 18-inch Giggle Max version, bigger than the 1996 doll.|a|B0FX3KW535
 Tickle Me Elmo Extreme|2006|2-6|plush,electronics|sesame-street,fisher-price|6|2006 sequel that rolled on the floor laughing; the last big Elmo of the era.
 Dancing Elmo|1998|2-6|plush,electronics|sesame-street,tyco|6|Elmo dances and sings at the push of a button.
 Big Bird Plush|1990|1-6|plush|sesame-street|5|Tall yellow Sesame Street friend.
 Cookie Monster Plush|1995|1-6|plush|sesame-street|5|Googly-eyed munching Muppet.
-Beanie Babies Princess Bear|1997|3-99|plush,collectibles|beanie-babies,ty|10|Purple memorial bear that became a collector holy grail.
+Beanie Babies Princess Bear|1997|3-99|plush,collectibles|beanie-babies,ty|10|The purple bear made in memory of Princess Diana. Most sell for far less than the rumors say, so don't overpay.|e
 Beanie Babies Peace Bear|1997|3-99|plush,collectibles|beanie-babies,ty|8|Tie-dye bear with a peace symbol embroidered on the chest.
 Beanie Babies Garcia Bear|1996|3-99|plush,collectibles|beanie-babies,ty|8|Tie-dyed tribute to a rock icon; a classic beanie.
 Beanie Babies Teddy (Brown)|1994|3-99|plush,collectibles|beanie-babies,ty|7|One of the original nine from 1994, with the heart-tag original.
@@ -93,7 +93,7 @@ Beanie Babies Erin the Bear|1998|3-99|plush,collectibles|beanie-babies,ty|5|Iris
 Beanie Babies Britannia the Bear|1997|3-99|plush,collectibles|beanie-babies,ty|5|UK-exclusive Union Jack bear.
 Beanie Babies Hippie the Bear|1999|3-99|plush,collectibles|beanie-babies,ty|5|Groovy love-and-peace bear.
 Beanie Buddies Plush Set|1998|3-99|plush,collectibles|beanie-babies,ty|5|Larger, fluffier versions of favorite Beanies.
-Furby (1998 Original)|1998|3-12|plush,electronics|furby,tiger|10|Gremlin-eyed talking pet that learned English; also, bans at secure facilities.
+Furby (1998 Original)|1998|3-12|plush,electronics|furby,tiger|10|The 1998 original is secondhand only, so test that it wakes up before you buy. Furbys sold new today are a redesigned toy.|e
 Furby Babies|1999|3-12|plush,electronics|furby,tiger|7|Smaller, hungrier babies of the original craze.
 Furby Funky|2000|3-12|plush,electronics|furby,tiger|5|Fashion-forward third-gen Furby.
 Furby Emoto-Tronic|2005|3-12|plush,electronics|furby,hasbro|6|Re-engineered Furby with expressive animatronic features.
@@ -113,7 +113,7 @@ Fisher-Price Corn Popper Push Toy|1990-1999|1-4|preschool|fisher-price|7|Push it
 Fisher-Price Peek-a-Blocks|1995|0-3|preschool,building|fisher-price|6|Stackable blocks with peek-a-boo picture windows.
 Fisher-Price Pretend Kitchen|1999|2-6|preschool|fisher-price|6|A plastic stove and sink for pretend cooking.
 Fisher-Price Rainforest Jumperoo|2005|0-2|preschool|fisher-price|6|Bouncy seat with spinning toys; the last big baby bouncer of the era.
-Little Tikes Cozy Coupe|1986|1-5|outdoor,vehicles,preschool|little-tikes|10|Foot-powered red-and-yellow plastic car; every toddler's first ride.
+Little Tikes Cozy Coupe|1986|1-5|outdoor,vehicles,preschool|little-tikes|10|Red body, yellow roof, working door, feet for an engine. Still made, and still a toddler's first car.|a|B01LY451EC
 Little Tikes Playhouse Climber|1990-1996|2-6|outdoor|little-tikes|7|Plastic climber with a slide, windows and a little door.
 Little Tikes Toddle Tots Dollhouse|1988|2-6|preschool,dolls|little-tikes|6|A dollhouse for big hands with thick plastic.
 Little Tikes Roller Coaster|1992|2-6|outdoor|little-tikes|6|A backyard coaster for toddlers.
@@ -128,7 +128,7 @@ Cricket Doll|1986|3-8|dolls,electronics|cricket,worlds-of-wonder|6|A cassette-pl
 Alf Plush Doll|1987|3-8|plush|alf|6|The furry alien with a snout.
 Rainbow Brite Doll|1986|3-9|dolls|rainbow-brite,mattel|7|Rainbow-colored cape doll with a sprite sidekick.
 Rainbow Brite Starlite Horse|1986|3-9|dolls,plush|rainbow-brite,mattel|6|The white horse with a rainbow mane.
-Jem and the Holograms Doll|1986|4-10|dolls|jem,hasbro|9|Pink-wigged rocker with big earrings and her own animated series; truly outrageous.
+Jem and the Holograms Doll|1986|4-10|dolls|jem,hasbro|9|The link is a new 12-inch Jem from The Loyal Subjects with accessories. It's a modern collectible, not the 1986 Hasbro doll.|a|B0FD4XQKVZ
 Jem Rio Doll|1986|4-10|dolls|jem,hasbro|6|Jem's boyfriend and manager, with spiky hair.
 Jem Misfits Pizzazz Doll|1986|4-10|dolls|jem,hasbro|7|The green-haired lead singer of the rival band.
 Jem Rock 'n Roll Stage|1986|4-10|dolls|jem,hasbro|6|A stage for tiny rock stars.
