@@ -1,5 +1,6 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { track } from "./track";
 // The circled list lives only in this browser: toy slugs, no accounts, no names.
 const KEY = "circled", EMPTY: string[] = [];
 let cache: string[] | null = null;
@@ -15,6 +16,7 @@ function read(): string[] {
 export function toggle(slug: string) {
   const cur = read();
   cache = cur.includes(slug) ? cur.filter(s => s !== slug) : [...cur, slug];
+  if (!cur.includes(slug)) track("circle_toy", { toy: slug });
   try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch { /* private mode: list lasts for this visit */ }
   subs.forEach(f => f());
 }

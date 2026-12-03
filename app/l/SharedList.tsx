@@ -1,9 +1,11 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { GRID } from "@/components/Grid";
 import { Stamp } from "@/components/Stamp";
+import { VerdictLabel } from "@/components/Verdict";
 import { load, setClaim, type Shared } from "@/lib/share";
+import { track } from "@/lib/track";
 import type { Light } from "@/lib/catalog";
 
 export function SharedList({ items }: { items: Light[] }) {
@@ -11,8 +13,13 @@ export function SharedList({ items }: { items: Light[] }) {
   const [data, setData] = useState<Shared | null | undefined>(undefined); // undefined: loading, null: no such list
   const [error, setError] = useState(false), [note, setNote] = useState(""), [busy, setBusy] = useState("");
 
+  const opened = useRef(false);
   const refresh = useCallback(async (listId: string) => {
-    try { setData(await load(listId)); setError(false); } catch { setError(true); }
+    try {
+      const d = await load(listId);
+      setData(d); setError(false);
+      if (d && !opened.current) { opened.current = true; track("list_opened", { role: d.owner ? "owner" : "visitor" }); } // no id, ever
+    } catch { setError(true); }
   }, []);
   useEffect(() => {
     const listId = location.pathname.split("/")[2] ?? "";
@@ -30,7 +37,7 @@ export function SharedList({ items }: { items: Light[] }) {
       const status = await setClaim(id, t.slug, on);
       if (status === 409) setNote(`Someone just beat you to ${t.name}.`);
       else if (status !== 200) setNote("That didn't save. Try again.");
-      else if (on) setNote(`${t.name} is stamped as yours. Now go get it.`);
+      else if (on) { track("toy_claimed", { toy: t.slug }); setNote(`${t.name} is stamped as yours. Now go get it.`); }
       await refresh(id);
     } catch { setNote("That didn't save. Check your connection and try again."); }
     setBusy("");
@@ -63,7 +70,7 @@ export function SharedList({ items }: { items: Light[] }) {
           return (
             <li key={t.slug} className="relative flex flex-col gap-3 bg-white p-5">
               {taken && <Stamp label={mine ? "I got it!" : "Got it!"} />}
-              <p className="flex items-center gap-2 text-sm font-extrabold"><span className="bg-sun px-2 py-1">Ages {t.ages}</span><span className="text-ink/70">{t.year}</span></p>
+              <p className="flex items-center gap-2 text-sm font-extrabold"><span className="bg-sun px-2 py-1">Ages {t.ages}</span><span className="text-ink/70">{t.year}</span>{t.v && <VerdictLabel v={t.v} small />}</p>
               <h2 className={`text-xl font-black leading-tight ${taken ? "pr-28" : ""}`}><Link href={`/toys/${t.slug}`} className="hover:underline">{t.name}</Link></h2>
               <p className="flex-1 text-[15px] leading-snug text-ink/80">{t.blurb}</p>
               {!data.owner && (taken && !mine
@@ -73,7 +80,7 @@ export function SharedList({ items }: { items: Light[] }) {
                     {mine ? "Undo my claim" : "I’ve got this one"}<span className="sr-only">: {t.name}</span>
                   </button>)}
               {(data.owner || !taken || mine) && (
-                <a href={t.href} target="_blank" rel="sponsored nofollow noopener" className="flex min-h-11 items-center justify-center font-semibold text-accent underline">
+                <a href={t.href} data-toy={t.slug} data-place="shared-list" target="_blank" rel="sponsored nofollow noopener" className="flex min-h-11 items-center justify-center font-semibold text-accent underline">
                   {t.source === "Amazon" ? "Check price on Amazon" : "Find a used one on eBay"}<span className="sr-only"> for {t.name} (opens in new tab)</span>
                 </a>
               )}

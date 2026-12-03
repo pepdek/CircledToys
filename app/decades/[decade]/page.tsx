@@ -7,7 +7,7 @@ import { describe } from "@/lib/stats";
 export const generateStaticParams = () => DECADES.map(decade => ({ decade }));
 export async function generateMetadata({ params }: { params: Promise<{ decade: string }> }) {
   const d = (await params).decade, x = DECADE_COPY[d];
-  return meta(`${x?.label} Toys: ${inDecade(d).length} to Circle`, `${x?.intro.split(". ")[0]}. Browse ${inDecade(d).length} toys, sorted for parents shopping today.`, `/decades/${d}`);
+  return meta(`${x?.label} Toys: ${inDecade(d).length} to Circle`, `${x?.intro.split(". ")[0]}. Browse ${inDecade(d).length} toys, sorted for parents shopping today.`, `/decades/${d}`, false);
 }
 export default async function Page({ params }: { params: Promise<{ decade: string }> }) {
   const d = (await params).decade, x = DECADE_COPY[d];

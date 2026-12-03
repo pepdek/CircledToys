@@ -22,3 +22,14 @@ See `docs/niche-research.md` and `docs/url-matrix.md`.
 
 ## Shared lists
 `netlify/functions/lists.mts` stores short links and claims in Netlify Blobs. Deploy through Git or `netlify deploy --build`; dragging the `out` folder into Netlify leaves the function behind. Short links only work on Netlify, not under `next dev`.
+
+## Then vs. now verdicts
+One file per toy: `data/verdicts/<slug>.json`. `npm run catalog` validates them and writes `data/verdicts.json`, published ones only.
+Fields: `status` (draft|published), `verdict` (new|used|skip), `one_line`, `then`, `now`, optional `edition`, `changed[]`, `breaks[]`, `check_used[]` (each `{text, source}`, source is `{"type":"inspection","on":"YYYY-MM-DD"}` or `{"type":"url","url":"https://..."}`), optional `week_test` (`kids`, `ages[]`, `days`, `result`, `note`), `instead[]` (slugs, required for skip), `checked_on`.
+A published verdict with a missing source, unknown slug or bad field fails the build. Drafts never ship. With no published verdicts the site is unchanged and `/verdicts` is not built. Test sheet: `docs/verdict-worksheet.md`.
+
+## Indexing and analytics
+- Indexable: home, `/how-we-choose`, `/ages/*`, `/categories/*`, the first 50 toys in the catalog, toys with a published verdict, `/verdicts`. Everything else is `noindex,follow` and not in the sitemap. The rule lives in `lib/seo.ts`; pass `false` as the last argument of `meta()` to noindex a page, and keep `app/sitemap.ts` in step.
+- Product JSON-LD appears only on published verdicts, as an editorial Review with pros (`works[]`) and cons (`breaks[]`) and no rating.
+- GA4 (`NEXT_PUBLIC_GA_ID`, production builds only). Events: `page_view` (sent by us, with `/l/<id>` rewritten to `/l`), `outbound_click` (toy, merchant, placement), `list_created`, `list_opened`, `toy_claimed`, `circle_toy`. List IDs are never sent: `node scripts/check-scrub.mjs`. In GA4 Admin, switch off Enhanced measurement's "Page changes based on browser history events", or it will send URLs we scrub.
+- Share image: `app/opengraph-image.tsx`.

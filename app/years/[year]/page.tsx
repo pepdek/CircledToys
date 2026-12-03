@@ -7,7 +7,7 @@ import { describe } from "@/lib/stats";
 export const generateStaticParams = () => YEARS.map(y => ({ year: String(y) }));
 export async function generateMetadata({ params }: { params: Promise<{ year: string }> }) {
   const y = +(await params).year;
-  return meta(`Toys from ${y}: ${inYear(y).length} to Circle`, `${inYear(y).length} toys from ${y}. ${YEAR_COPY[y]?.split(". ")[0]}.`, `/years/${y}`);
+  return meta(`Toys from ${y}: ${inYear(y).length} to Circle`, `${inYear(y).length} toys from ${y}. ${YEAR_COPY[y]?.split(". ")[0]}.`, `/years/${y}`, false);
 }
 export default async function Page({ params }: { params: Promise<{ year: string }> }) {
   const y = +(await params).year;

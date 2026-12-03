@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { GRID, Card } from "@/components/Grid";
 import { useCircled } from "@/lib/circled";
 import { myShare, publish, shortLink } from "@/lib/share";
+import { track } from "@/lib/track";
 import type { Light } from "@/lib/catalog";
 
 export function CircledList({ items }: { items: Light[] }) {
@@ -15,7 +16,7 @@ export function CircledList({ items }: { items: Light[] }) {
   // Two steps on purpose: iPhones only open the share sheet straight from a tap, not after a network wait.
   async function makeLink() {
     setBusy(true); setNote("");
-    try { setLink(shortLink((await publish(list.map(t => t.slug))).id)); }
+    try { setLink(shortLink((await publish(list.map(t => t.slug))).id)); track("list_created", { toys: list.length }); }
     catch { setNote("Couldn't make your link. Check your connection and try again."); }
     setBusy(false);
   }

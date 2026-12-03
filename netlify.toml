@@ -15,3 +15,10 @@
   from = "/childhood"
   to = "/"
   status = 301
+
+# The export writes the share image without an extension.
+[[headers]]
+  for = "/opengraph-image"
+  [headers.values]
+    Content-Type = "image/png"
+    Cache-Control = "public, max-age=86400"
