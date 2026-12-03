@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-paper:#fbf5e9; --color-ink:#1f2433; --color-brand:#d6402b; --color-accent:#1d6fa5; }
+body{background:var(--color-paper);color:var(--color-ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--color-accent);outline-offset:2px}

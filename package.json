@@ -1,0 +1,14 @@
+{
+  "name": "analogtoys",
+  "private": true,
+  "scripts": {
+    "catalog": "node scripts/build-catalog.mjs",
+    "validate": "node scripts/build-catalog.mjs",
+    "dev": "npm run catalog && next dev",
+    "prebuild": "node scripts/build-catalog.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": { "next": "^15", "react": "^19", "react-dom": "^19" },
+  "devDependencies": { "@tailwindcss/postcss": "^4", "@types/node": "^22", "@types/react": "^19", "tailwindcss": "^4", "typescript": "^5" }
+}

@@ -1,0 +1,221 @@
+LEGO Classic Castle Black Falcons Fortress|1992|6-14|building|lego,castle|9|Black Falcons knights and a drawbridge fortress; peak minifig medieval.
+LEGO Classic Castle Yellow Castle|1986|6-14|building|lego,castle|8|The beloved yellow-keep with lion-crest knights from the golden age.
+LEGO Classic Castle Lion Knights Castle|1986|6-14|building|lego,castle|8|Blue-and-grey Lion Knights fortress with a drawbridge and a pleasingly blocky keep.
+LEGO Forestmen's Hideout|1987|6-14|building|lego,castle|8|Robin Hood-style forest outlaws with a treetop camp.
+LEGO Dragon Masters Dragon Knights Set|1993|6-14|building|lego,castle|7|Dragon-flavored medieval line with unique helmets.
+LEGO Fright Knights Castle|1997|6-14|building|lego,castle|7|Spooky knights with a ghostly castle; glow-in-the-dark ghosts.
+LEGO Space Classic Space Moon Base|1986|6-14|building|lego,space|9|Blue-and-white moonbase with the original Classic Space spacemen.
+LEGO Blacktron Spaceship Set|1987|6-14|building|lego,space|9|Futuristic black ship that built a whole fan base.
+LEGO Space Police Set|1989|6-14|building|lego,space|8|Cops in blue-and-black armor chase space criminals in a ship with a tiny prison cell.
+LEGO M:Tron Space Set|1990|6-14|building|lego,space|7|Magnetic-driven spaceships with a smashing look.
+LEGO Ice Planet 2002 Set|1993|6-14|building|lego,space|8|Frozen-world space explorers with crystal-colored cockpits.
+LEGO Spyrius Robot Set|1994|6-14|building|lego,space|7|Evil robot builders with a toothy base.
+LEGO Insectoids Set|1998|6-14|building|lego,space|6|Bug-themed alien ships.
+LEGO Life on Mars Set|2001|6-14|building|lego,space|7|Astronauts versus aliens in orange-and-green sets.
+LEGO Pirates Armada Flagship|1996|6-14|building|lego,pirates|9|Redcoat-vs-pirate ships with cannons and sails.
+LEGO Pirates Black Seas Barracuda|1989|6-14|building|lego,pirates|9|Black Seas Barracuda hull; the iconic pirate set.
+LEGO Pirates Skull's Eye Schooner|1993|6-14|building|lego,pirates|8|A big three-masted pirate ship with a rowboat; a favorite for pirate fans.
+LEGO Pirates Rock Island Refuge|1992|6-14|building|lego,pirates|7|A rocky island hideout for Black Seas pirates.
+LEGO Town Octan Gas Station|1990|5-12|building|lego,town|7|Pump station and car wash for minifig cars.
+LEGO Town Fire Station|1991|5-12|building|lego,town|8|Red-brick firehouse with a ladder truck and an alarm pole for minifigs.
+LEGO Town Police Station|1992|5-12|building|lego,town|7|Jail cells, a helicopter pad and police cars.
+LEGO Town Airport|1991|5-12|building|lego,town|7|A passenger jet, a terminal and a control tower.
+LEGO Town Harbor|1992|5-12|building|lego,town|6|A cargo ship and a dock.
+LEGO Town Hospital|1993|5-12|building|lego,town|6|An ER, an ambulance and a helicopter.
+LEGO Town Train Station|1990|5-12|building|lego,town|7|Platform and ticket booth for your 9V rail line.
+LEGO Town Construction Site|1994|5-12|building|lego,town|6|Earth movers and a crane.
+LEGO Trains 9V Metroliner|1990|7-14|building,vehicles|lego,trains|8|Electric track train with a motorized engine.
+LEGO Trains 12V Train Set|1986|7-14|building,vehicles|lego,trains|8|Classic 12-volt rails and a motorized engine.
+LEGO Trains Santa Fe Super Chief|2002|8-99|building,vehicles|lego,trains|8|Silver streamlined diesel with red-and-yellow stripe; a model railroaders' favorite in brick.
+LEGO Technic Super Car|1986|8-14|building,vehicles|lego,technic|8|Geared supercar with moving pistons and steering.
+LEGO Technic Mobile Crane|1992|8-14|building,vehicles|lego,technic|7|A gear-driven crane that actually lifts.
+LEGO Technic Bionicle Toa Tahu|2001|8-14|building,action-figures|lego,bionicle|9|The fire Toa that launched Bionicle's mask-and-mask mythology.
+LEGO Technic Bionicle Toa Kopaka|2001|8-14|building,action-figures|lego,bionicle|8|Ice Toa with a shiny shield and a white Kanohi mask.
+LEGO Technic Bionicle Toa Gali|2001|8-14|building,action-figures|lego,bionicle|8|Water Toa with a twin-bladed axe and a blue Kanohi mask.
+LEGO Technic Bionicle Toa Lewa|2001|8-14|building,action-figures|lego,bionicle|8|Green air Toa with a bladed axe and a ruffled mask.
+LEGO Technic Bionicle Toa Onua|2001|8-14|building,action-figures|lego,bionicle|8|Black earth Toa with giant claws and a hulking build.
+LEGO Technic Bionicle Toa Pohatu|2001|8-14|building,action-figures|lego,bionicle|8|Brown stone Toa with a hammer and a rocky mask.
+LEGO Technic Bionicle Toa Mata Set|2001|8-14|building,action-figures|lego,bionicle|8|Six masked heroes, each with their own elemental weapon; the start of Bionicle.
+LEGO Technic Bionicle Toa Nuva Set|2002|8-14|building,action-figures|lego,bionicle|8|Upgraded Toa with new armor and the Kanohi Nuva masks.
+LEGO Bionicle Rahi Beasts|2001|8-14|building,action-figures|lego,bionicle|6|Beasts to battle on Mata Nui.
+LEGO Bionicle Bohrok Swarm|2002|8-14|building,action-figures|lego,bionicle|7|Roll-and-burrow swarm creatures with shielding krana.
+LEGO Bionicle Makuta|2004|8-14|building,action-figures|lego,bionicle|6|The villain with a dark mask.
+LEGO Bionicle Vahki Enforcers|2004|8-14|building,action-figures|lego,bionicle|5|Metru Nui police.
+LEGO Mindstorms Robotics Invention System|1998|12-99|building,electronics|lego,mindstorms|9|Programmable brick that taught a generation to build robots.
+LEGO Mindstorms RCX Brick|1998|12-99|building,electronics|lego,mindstorms|7|The yellow programmable brick that powered LEGO robots.
+LEGO Mindstorms NXT|2006|10-99|building,electronics|lego,mindstorms|8|Second-gen robot brain with colorful sensors.
+LEGO Star Wars Millennium Falcon|1999|8-99|building|lego,star-wars|8|The first Star Wars LEGO wave; this fan-favourite ship.
+LEGO Star Wars Death Star Trash Compactor|2005|8-99|building|lego,star-wars|8|Han, Luke and Leia trapped with a garbage monster; small set that's big on charm.
+LEGO Star Wars X-Wing Fighter|1999|8-99|building|lego,star-wars|8|Red-five starfighter with a pop-open cockpit.
+LEGO Star Wars AT-AT|2003|8-99|building|lego,star-wars|8|Imperial walker with a top-hat of firepower; a tall display set from the first big LEGO Star Wars wave.
+LEGO Star Wars Tantive IV|2002|8-99|building|lego,star-wars|7|Princess Leia's blockade runner, the first ship you see.
+LEGO Star Wars Slave I|2002|8-99|building|lego,star-wars|8|Boba Fett's ship that rotates for flight; a fan favorite from early LEGO Star Wars.
+LEGO Star Wars Death Star II|2005|8-99|building|lego,star-wars|8|Half-built battle station with the emperor's throne room; a collector set.
+LEGO Star Wars Mos Eisley Cantina|2004|8-99|building|lego,star-wars|7|A rowdy bar with band, aliens and Han Solo; a dense tiny set.
+LEGO Harry Potter Hogwarts Castle|2001|7-14|building|lego,harry-potter|9|The first movie castle with all your favorite scenes.
+LEGO Harry Potter Hagrid's Hut|2001|7-14|building|lego,harry-potter|7|The half-giant's hut with pumpkins and a motorbike.
+LEGO Harry Potter Hogwarts Express|2001|7-14|building,vehicles|lego,harry-potter|8|Scarlet engine for platform nine and three-quarters.
+LEGO Harry Potter Knight Bus|2004|7-14|building,vehicles|lego,harry-potter|7|The triple-decker purple bus from Azkaban.
+LEGO Harry Potter Quidditch Match|2001|7-14|building|lego,harry-potter|6|The broom-flying sport in bricks.
+LEGO Adventurers Desert Set|1998|6-14|building|lego,adventurers|8|Johnny Thunder explores a Pharaoh's tomb; an Indiana Jones-style adventure.
+LEGO Adventurers Jungle Set|1999|6-14|building|lego,adventurers|8|Johnny Thunder's team treks through a jungle; Amazon-themed adventure sets.
+LEGO Adventurers Dino Island Set|2000|6-14|building|lego,adventurers|7|Adventurers, a dinosaur and an island expedition.
+LEGO Adventurers Orient Expedition|2003|6-14|building|lego,adventurers|7|Adventurers explore pagodas and temples with a rickety bridge.
+LEGO Rock Raiders Set|1999|6-14|building|lego,rock-raiders|7|Mining vehicles and drills, collecting energy crystals.
+LEGO Alpha Team Set|2001|6-14|building|lego,alpha-team|6|Spy squad vs Ogel.
+LEGO Island Xtreme Stunts|2002|6-14|building|lego,island|5|Video-game tie-in stunts.
+LEGO Racers Set|2000|6-14|building,vehicles|lego,racers|7|Pull-back racing cars with tall tires and a driver.
+LEGO Creator Large Brick Box|1990-1999|4-12|building|lego,creator|8|A bucket of mixed bricks and a flat baseplate; the only instructions are your imagination.
+LEGO Duplo Farm Set|1990|1-5|building,preschool|lego,duplo|8|Large bricks with farm animals for tiny hands.
+LEGO Duplo Train Set|1992|1-5|building,preschool|lego,duplo|8|Chunky train that clicks together and rolls on a Duplo base.
+LEGO Duplo Baby Set|1995|0-2|building,preschool|lego,duplo|6|Soft baby-safe bricks.
+LEGO Duplo Primo Rattle|1997|0-2|building,preschool|lego,duplo|5|Baby bricks with a rattle.
+LEGO Belville Fairy Tale Set|1997|4-10|building,dolls|lego,belville|5|Pastel dollhouse sets.
+LEGO Scala Doll Set|2000|4-10|building,dolls|lego,scala|4|Larger-scale doll sets.
+LEGO Znap Set|1998|5-10|building|lego|3|Snap-together hinges.
+LEGO Fabuland Set|1986|3-8|building|lego,fabuland|3|Animal-friend building theme.
+LEGO Minifig Mega Pack|1996|4-12|building|lego|4|Lots of tiny people.
+LEGO Studios Movie Maker Set|2000|8-14|building,electronics|lego,studios|5|Film-making kit with a camera brick.
+LEGO Mindstorms Droid Developer Kit|1999|12-99|building,electronics|lego,mindstorms|6|A Star Wars-themed robotics kit.
+LEGO Time Cruisers Time Twisters|1996|6-14|building|lego,time-cruisers|5|Time-traveling train.
+LEGO Western Cowboys Set|1996|6-14|building|lego,western|6|Cowboys, a stagecoach and a saloon.
+LEGO Aquazone Aquanauts Set|1995|6-14|building|lego,aquazone|6|Neon undersea explorers.
+LEGO Divers Deep Sea Set|1997|6-14|building|lego,divers|5|Ocean explorers.
+K'NEX Roller Coaster Set|1993|8-14|building|knex|9|Rods-and-connectors coaster that actually carried a ball.
+K'NEX Ferris Wheel|1994|8-14|building|knex|7|Motorized wheel with rotating gondolas.
+K'NEX Dinosaur Building Set|1996|8-14|building|knex|7|Rod-and-connector dinosaur you build, bend and display.
+K'NEX Ultra Roller Coaster|1999|8-14|building|knex|8|Motorized chain lift and a long snaking track make this the roller coaster you actually ride a ball through.
+K'NEX Blasters Set|2002|8-14|building|knex|6|Rubber-band blasters you build.
+K'NEX Race Car Set|2000|7-14|building,vehicles|knex|6|A car with a pull-back motor.
+K'NEX Amusement Park Set|2004|8-14|building|knex|7|Build a midway with rides.
+Lincoln Logs Pioneer Set|1993|4-10|building|lincoln-logs|7|Notched wooden logs build log cabins for pioneers.
+Lincoln Logs Frontier Fort|1988|4-10|building|lincoln-logs|6|A wooden frontier fort.
+Tinkertoy Wooden Building Set|1990-1999|3-10|building|tinkertoy|7|Wooden spools and sticks for building windmills and vehicles.
+Tinkertoy Plastic Set|1995|3-10|building|tinkertoy|5|Plastic version for little hands.
+Erector Set Motorized|1995|8-14|building|erector|7|Metal beams and a motor to build a working machine.
+Construx Building Set|1990|8-14|building|construx|5|Gears and connectors.
+Capsela Motorized Set|1986|8-14|building|capsela|6|Waterproof capsules with motors you can snap together.
+Brio Wooden Railway Set|1990-1999|2-7|building,vehicles,preschool|brio|8|Beechwood track, magnetic couplers and bridges; the Swedish classic for toddler engineers.
+Thomas the Tank Engine Wooden Railway|1992|2-7|building,vehicles,preschool|thomas,learning-curve|10|Painted wooden Thomas that built a train empire.
+Thomas Wooden Railway Percy|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Cheeky green engine who delivers the mail; the friendliest Sodor friend.
+Thomas Wooden Railway James|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Red engine who is vain but loyal; the vibrant wooden classic.
+Thomas Wooden Railway Gordon|1992|2-7|vehicles,preschool|thomas,learning-curve|8|Big blue express engine with a proud personality; the wooden engine that built an empire.
+Thomas Wooden Railway Henry|1992|2-7|vehicles,preschool|thomas,learning-curve|7|The green engine who hates the rain; a classic Sodor character.
+Thomas Wooden Railway Toby|1993|2-7|vehicles,preschool|thomas,learning-curve|7|The brown tram engine with a bell.
+Thomas Wooden Railway Sir Topham Hatt|1993|2-7|vehicles,preschool|thomas,learning-curve|6|The Fat Controller, with top hat.
+Thomas Take-Along Set|2002|2-6|vehicles,preschool|thomas,learning-curve|6|Die-cast Thomas friends that roll along.
+Thomas Wooden Railway Sodor Island Set|1996|2-7|vehicles,preschool|thomas,learning-curve|8|A big wooden railway layout with bridges, a tunnel and a harbor.
+Lionel Train Set|1990-1999|8-99|vehicles|lionel,trains|6|Classic electric trains with a transformer.
+Bachmann HO Train Set|1990|8-99|vehicles|bachmann,trains|5|Beginner model railroad.
+Hot Wheels Original Redline Reissue|1996|3-14|vehicles|hot-wheels,mattel|6|Redline-style tires on classic Hot Wheels designs.
+Hot Wheels Treasure Hunt Series|1995|8-99|vehicles,collectibles|hot-wheels,mattel|8|Find the car with the flame logo and you've got a rare one.
+Hot Wheels Sizzlers|1986|5-12|vehicles|hot-wheels,mattel|6|Battery-powered racers that sizzle.
+Hot Wheels Speed Track|1994|5-12|vehicles|hot-wheels,mattel|7|Orange track with a booster that flings cars.
+Hot Wheels Criss Cross Crash Track|1995|5-12|vehicles|hot-wheels,mattel|7|Cars race on a crossing track with an inevitable collision.
+Hot Wheels Super Charger Race Set|1998|5-12|vehicles|hot-wheels,mattel|6|Motor boosters to launch cars.
+Hot Wheels Color Changers|1994|5-12|vehicles|hot-wheels,mattel|8|Dip them in cold water and the paint changes; magical on bath night.
+Hot Wheels Ultimate Garage|2003|5-12|vehicles|hot-wheels,mattel|6|A multi-level garage for Hot Wheels.
+Hot Wheels Mini Cars 5-pack|1990-1999|3-14|vehicles|hot-wheels,mattel|8|Die-cast cars in a blister pack; every kid has a shoebox of them.
+Hot Wheels Monster Jam Trucks|2004|4-12|vehicles|hot-wheels,mattel|5|Monster-truck line.
+Hot Wheels Mega Flip Dump Truck|2002|4-12|vehicles|hot-wheels,mattel|4|Truck with big tires.
+Hot Wheels Mattel City Playset|1997|4-12|vehicles|hot-wheels,mattel|5|Town with a car wash.
+Matchbox 1-75 Series Cars|1990-1999|3-14|vehicles|matchbox|7|Little die-cast vehicles sold individually by number.
+Matchbox Super Chargers Set|1991|4-10|vehicles|matchbox|5|Battery-powered speed.
+Matchbox Sky Busters Planes|1990|4-10|vehicles|matchbox|5|Diecast aircraft.
+Matchbox Action Systems|1992|4-10|vehicles|matchbox|5|Fold-out playsets.
+Micro Machines Super City Playset|1988|4-10|vehicles|micro-machines,galoob|9|Folding Micro Machines town with tiny roads, a harbor and a very small gas pump.
+Micro Machines Travel City Playset|1989|4-10|vehicles|micro-machines,galoob|9|A whole city folded into a carrying case with tiny cars and buildings.
+Micro Machines Car Wash Set|1991|4-10|vehicles|micro-machines,galoob|6|Mini auto set.
+Micro Machines Sky Fighters|1994|4-10|vehicles|micro-machines,galoob|6|Tiny planes.
+Micro Machines Military Set|1991|4-10|vehicles|micro-machines,galoob|6|Tiny tanks.
+Micro Machines Space Set|1993|4-10|vehicles|micro-machines,galoob|6|Tiny spaceships.
+Tyco Rescue Rangers Truck|1988|4-10|vehicles|tyco|4|Tie-in truck.
+Tonka Mighty Dump Truck|1990-1996|3-10|vehicles,outdoor|tonka|9|Pressed-steel dump truck that kids stood on and adults still can't break.
+Tonka Mighty Cement Mixer|1990-1996|3-10|vehicles,outdoor|tonka|7|Steel drum spins as you push it through the sandbox.
+Tonka Mighty Backhoe|1992|3-10|vehicles,outdoor|tonka|7|A steel digger with moving arm.
+Tonka Fire Truck|1993|3-10|vehicles,outdoor|tonka|8|Steel fire truck with a ladder and a bell, made to rescue a sandbox.
+Tonka Mighty Wrecker|1990|3-10|vehicles,outdoor|tonka|6|Tow truck.
+Tonka Mighty Loader|1994|3-10|vehicles,outdoor|tonka|7|A front loader scooping sand.
+Tonka Garbage Truck|1995|3-10|vehicles,outdoor|tonka|6|A chunky garbage truck.
+Radio Flyer Original Steel Wagon|1990-1999|2-10|vehicles,outdoor|radio-flyer|10|Little red steel wagon that hauled siblings, groceries and sand; the original rolling toy.
+Radio Flyer Tricycle|1992|2-5|vehicles,outdoor|radio-flyer|8|Steel trike with a bell and streamers; a toddler's first set of wheels.
+Radio Flyer Scooter|1996|4-10|vehicles,outdoor|radio-flyer|6|A pedal-less scooter.
+Radio Flyer Big Flyer Wagon|2000|3-10|vehicles,outdoor|radio-flyer|7|Big wagon with high rails for lots of passengers.
+Radio Flyer Flexible Flyer Sled|1990-1999|4-14|outdoor|flexible-flyer|7|Wooden sled with steel runners for winter hills.
+Power Wheels Barbie Jeep|1994|3-7|vehicles,outdoor|power-wheels,fisher-price|8|Battery-powered Barbie jeep for the driveway.
+Power Wheels Hot Wheels Car|1995|3-7|vehicles,outdoor|power-wheels,fisher-price|8|Battery-powered ride-on racer with flame decals for the driveway.
+Power Wheels Harley Davidson Bike|1997|3-7|vehicles,outdoor|power-wheels,fisher-price|7|Ride-on motorcycle with rumbling sound and a motorbike's presence.
+Power Wheels Ford F-150|1999|3-7|vehicles,outdoor|power-wheels,fisher-price|7|Ride-on pickup truck with a working horn.
+Radio Control Nikko Car|1990-1996|6-14|vehicles|nikko,rc|7|A speedy RC car with a handheld controller.
+Radio Control Tyco Turbo Hopper|1990-1996|6-14|vehicles|tyco,rc|7|An RC car that hops over obstacles.
+Tyco Rebound RC Car|1994|6-14|vehicles|tyco,rc|9|RC car that flipped over and kept going on either side; impossible to stop.
+Tyco Typhoon RC Car|1995|6-14|vehicles|tyco,rc|7|A fast, sleek RC car on a wide base.
+Tyco 9.6V Turbo Hopper Truck|1994|6-14|vehicles|tyco,rc|8|RC truck that bounced on its springy hopper and made a racket.
+Tyco 9.6 Volt Power Trucks|1996|6-14|vehicles|tyco,rc|7|Monster-truck RC with powerful 9.6V battery.
+Tamiya Mini 4WD Cars|1990-1999|8-99|vehicles|tamiya|8|Snap together tiny cars with motors and race them around a plastic track.
+Tamiya Hornet RC Kit|1990-1999|12-99|vehicles|tamiya|8|Hobby-grade buggy you assemble yourself; a classic Japanese RC kit.
+Tamiya Grasshopper RC Kit|1990-1999|12-99|vehicles|tamiya|8|A simple, tough off-road buggy that taught kids to build and race.
+Traxxas Monster Truck|2003|12-99|vehicles|traxxas,rc|6|Hobby-grade truck.
+Team Losi Mini-T|2002|10-99|vehicles|losi,rc|6|Small hobby RC.
+Hot Wheels Radio Control Cars|1992|6-14|vehicles|hot-wheels|5|Cars with a remote.
+Big Wheel|1990-1996|3-6|outdoor,vehicles|big-wheel,empire|8|Oversized front wheel, low plastic seat and a satisfying rattle on the driveway.
+Green Machine|1998|5-10|outdoor,vehicles|green-machine,huffy|8|A low, three-wheeled pedal toy you steer with two levers and a scream of delight.
+Huffy BMX Bike|1990-1996|8-14|outdoor,vehicles|huffy|7|A mainstream kid's BMX at the toy store.
+Schwinn Stingray|1992|8-14|outdoor,vehicles|schwinn|7|The banana-seat bike with a high-rise handlebar.
+GT Performer BMX|1995|10-18|outdoor,vehicles|gt,bmx|8|Freestyle BMX bike with a lightweight frame; a 90s dream bike.
+Haro Freestyler BMX|1990-1996|10-18|outdoor,vehicles|haro,bmx|7|The bike for freestyle riders at the skate park.
+Mongoose BMX Bike|1992|10-18|outdoor,vehicles|mongoose,bmx|7|A BMX racing bike with a pro look.
+Razor A Scooter|2000|6-14|outdoor,vehicles|razor|10|Foldable aluminum kick scooter that took over sidewalks in 2000.
+Razor A5 Scooter|2003|8-14|outdoor,vehicles|razor|7|A bigger-wheel scooter with a smooth ride.
+Razor Pro Scooter|2002|8-14|outdoor,vehicles|razor|7|A sturdy scooter for ramps and tricks.
+Razor Ripstik Caster Board|2004|8-14|outdoor,vehicles|razor|7|Two-wheeled board that you wiggle to propel; snowboarding on pavement.
+Razor E100 Electric Scooter|2002|8-14|outdoor,vehicles|razor|6|A battery-powered scooter for beginners.
+Razor Power Rider|2005|6-14|outdoor,vehicles|razor|5|Powered trike.
+Heelys Wheeled Shoes|2000|6-14|outdoor|heelys|8|Sneakers with a wheel in the heel for gliding through school hallways and malls.
+Roller Blades Original|1990-1996|8-18|outdoor|rollerblade|8|The in-line skates that took over sidewalks and spawned a thousand scraped knees.
+Rollerblade Lightning Skates|1993|8-18|outdoor|rollerblade|7|The kid-friendly in-line skate for new skaters.
+Roller Skates Quad Classic|1990-1999|5-14|outdoor|roller-skates|6|Four-wheel throwback skates.
+Skateboard Complete Set|1993|8-18|outdoor|skateboard|7|A ready-to-ride board for beginners.
+Pogo Stick|1990-1999|5-12|outdoor|pogo|7|Spring-loaded stick that bounces.
+Hacky Sack Footbag|1990-1996|8-18|outdoor|footbag|7|Keep the little bag aloft with only your feet; the parking lot sport.
+Frisbee Original Disc|1990-1999|5-99|outdoor|frisbee,wham-o|8|A plastic disc and an open field is all it takes.
+Wham-O Hula Hoop|1990-1999|4-12|outdoor|wham-o|7|Twirl the ring around your waist.
+Wham-O Slip 'N Slide|1988-1996|4-12|outdoor|wham-o|10|Forty feet of yellow vinyl, a garden hose and a belly flop; the unofficial start of every summer.
+Wham-O Hacky Sack|1993|8-18|outdoor|wham-o|6|Footbag brand.
+Wham-O Boomerang|1990|8-18|outdoor|wham-o|5|Returns, sometimes.
+Nerf Football|1990-1999|4-14|outdoor|nerf,hasbro|8|Foam football with soft grip; you could throw it indoors.
+Nerf Basketball Hoop|1992|4-12|outdoor|nerf,hasbro|8|Foam ball and hoop that fits over the door; slam dunk without breaking anything.
+Nerf Turbo Vortex Football|1996|6-14|outdoor|nerf,hasbro|8|Fins make it spiral and whistle; the way to throw a Hail Mary.
+Nerf Bow N Arrow Set|1993|6-14|outdoor|nerf,hasbro|7|Foam arrows and a bow for safe archery.
+Nerf Blaster Ballzooka|1990-1996|6-14|outdoor|nerf,hasbro|8|Shoot foam balls across the room like a bazooka.
+Nerf Sharpshooter Blaster|1995|6-14|outdoor|nerf,hasbro|7|A single-shot dart blaster with a scope.
+Nerf Arctic Blast|1995|6-14|outdoor|nerf,hasbro|6|Clear blaster.
+Nerf N-Strike Blaster|2006|6-14|outdoor|nerf,hasbro|7|Clip-fed dart blaster that launched the N-Strike era.
+Super Soaker 50|1990|6-14|outdoor|super-soaker,larami|10|Pump-action water blaster that changed summer.
+Super Soaker 100|1992|6-14|outdoor|super-soaker,larami|9|Clear-tank pump blaster that put a serious dent in the backyard water-fight arms race.
+Super Soaker CPS 2000|1992|6-14|outdoor|super-soaker,larami|9|Constant-pressure system gave the soaker an unrelenting stream that dominated summer wars.
+Super Soaker Monster XL|1995|6-14|outdoor|super-soaker,larami|8|Backpack-sized soaker that held a gallon of water; the bigger the better.
+Super Soaker XP Series|1998|6-14|outdoor|super-soaker,larami|7|Pressurized and powerful water guns of the late 90s.
+Super Soaker Power Drencher|2000|6-14|outdoor|super-soaker,larami|6|A high-capacity water blaster.
+Water Balloon Launcher|2000|6-14|outdoor|water-balloon|5|Slingshot for balloons.
+Wham-O Slingshot Sprinkler|1990|3-8|outdoor|wham-o|5|Sprinkler-based fun.
+Crazy Bones Collectible Game|1998|6-12|outdoor,collectibles|crazy-bones|4|Tiny figures flicked at the playground.
+Yo-Yo Duncan Butterfly|1998|6-14|outdoor|yo-yo,duncan|8|Wooden butterfly-shape yo-yo; walk-the-dog and around-the-world tricks.
+Yo-Yo Yomega Brain|1998|8-14|outdoor|yo-yo,yomega|7|A yo-yo with a clutch for tricks.
+Yo-Yo Spin Star|1999|8-14|outdoor|yo-yo,duncan|6|A gyro-powered yo-yo.
+Jacob's Ladder Wooden Toy|1990|5-12|outdoor|wooden|5|Cascading blocks.
+Jump Rope Classic|1990|5-12|outdoor|jump-rope|5|Simple, effective.
+Chalk Sidewalk Set|1992|3-12|outdoor,creative|chalk|5|Colorful sidewalk art.
+Bubble Wand and Solution|1990|2-10|outdoor|bubbles|5|Soapy bubbles for the yard.
+Gazillion Bubbles Machine|2003|3-10|outdoor|bubbles,gazillion|7|Pull the trigger for a stream of huge bubbles.
+Moon Shoes Trampoline Shoes|1990|6-14|outdoor|moon-shoes|4|Bouncy springs.
+Skip-It Ankle Toy|1990-1994|6-12|outdoor|skip-it,tiger|8|Whirl the ball around your ankle and hop; the counter tracks your loops.
+Hopper Ball|1990-1996|3-8|outdoor|hopper|6|An inflatable ball you ride and bounce on.
+Rollerblade Zetra Skates|1998|8-18|outdoor|rollerblade|5|Adjustable-fit skates.
+Little Tikes Cozy Coupe II|1995|1-5|outdoor,vehicles|little-tikes|6|Updated coupe.
+Step2 Naturally Playful Sandbox|1998|2-6|outdoor|step2|6|A sandbox with a lid.
+Flexible Flyer Wooden Sled|1990|4-14|outdoor|flexible-flyer|6|Snow sled.
+Radio Flyer Ride-On Pedal Car|1998|2-6|outdoor,vehicles|radio-flyer|5|Pedal-powered car.
+Whiffle Ball and Bat|1990-1999|4-12|outdoor|whiffle|6|A plastic ball and bat for the backyard.
+Spalding Basketball Junior|1992|6-14|outdoor|spalding|5|Junior basketball.
+Franklin Wiffle Baseball Set|1993|5-12|outdoor|franklin|4|Baseball set.

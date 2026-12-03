@@ -1,0 +1,154 @@
+# name|peak|ages|cats|tags|score|blurb|link(a/e)|asin
+TMNT Leonardo Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Katana-wielding leader from the original Playmates line; chunky, bendy and built to survive the sandbox.
+TMNT Raphael Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Sai-spinning hothead of the half-shell crew, with that slightly-too-big head every kid remembers.
+TMNT Donatello Action Figure|1989|4-10|action-figures|tmnt,playmates|8|Bo-staff brainiac with a purple mask and the best accessory pegs in the set.
+TMNT Michelangelo Action Figure|1989|4-10|action-figures|tmnt,playmates|9|Nunchuck-slinging party dude; the figure that made pizza a personality.
+TMNT Shredder Action Figure|1989|4-10|action-figures|tmnt,playmates|8|Spiked armor, claw gauntlets and a villain presence that held up on every bedroom floor.
+TMNT Krang Action Figure|1989|4-10|action-figures|tmnt,playmates|7|The brain-in-a-belly alien warlord, complete with android body stomach hatch.
+TMNT Bebop and Rocksteady Figures|1989|4-10|action-figures|tmnt,playmates|8|Mutant warthog and rhino henchmen; goofy, tough and eternally collectible.
+TMNT Party Wagon|1990|4-10|action-figures,vehicles|tmnt,playmates|9|The turtles' van with a pizza-launching cannon; the gold standard for 90s vehicle toys.
+TMNT Technodrome|1991|4-10|action-figures,vehicles|tmnt,playmates|8|Giant rolling fortress with its own eyeball and enough play space for a whole shelf.
+TMNT Sewer Playset|1990|4-10|action-figures|tmnt,playmates|7|Slimy lair with trap doors and a pizza-oven; storytelling in a single molded shell.
+TMNT Foot Soldier Figure|1989|4-10|action-figures|tmnt,playmates|6|The army-building Foot Clan ninja every collector bought in multiples.
+TMNT Casey Jones Figure|1990|4-10|action-figures|tmnt,playmates|7|Hockey mask vigilante with a bag of sports gear to swing.
+TMNT April O'Neil Figure|1990|4-10|action-figures|tmnt,playmates|6|Yellow-jumpsuit reporter figure from the early Playmates wave.
+TMNT Movie Star Turtles|1991|4-10|action-figures|tmnt,playmates|7|Costumed Hollywood-set turtles from the Secret of the Ooze era.
+Power Rangers Red Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|9|8-inch Jason in full spandex; Mighty Morphin mania in a single toy.
+Power Rangers Pink Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Kimberly with her power bow; sold out at Christmas 1994.
+Power Rangers Blue Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Billy's triceratops-powered suit and lance; a classroom favorite.
+Power Rangers Black Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Zack in Mastodon armor with a power axe and shuffling poses.
+Power Rangers Yellow Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|8|Trini's saber-toothed tiger suit, sold in the first big Bandai wave.
+Power Rangers Green Ranger Figure|1994|4-10|action-figures|power-rangers,bandai|9|Tommy's Dragonzord-controlling dagger and shield set made him the one to own.
+Power Rangers White Ranger Figure|1995|4-10|action-figures|power-rangers,bandai|8|Tigerzord-era upgrade with a sword that glowed in the playroom lights.
+Power Rangers Dragonzord Mega Figure|1994|4-10|action-figures|power-rangers,bandai|9|Missile-firing sea dragon and a truly sizable shelf piece.
+Power Rangers Megazord Deluxe|1994|4-10|action-figures,vehicles|power-rangers,bandai|9|Five zords snap into one tower of 90s plastic; click, click, finished.
+Power Rangers Thunder Megazord|1995|4-10|action-figures,vehicles|power-rangers,bandai|8|Thunder zords combine with the chunky gear-and-lever action of the era.
+Power Rangers Lord Zedd Figure|1994|4-10|action-figures|power-rangers,bandai|7|Red-and-black villain with a staff that every kid wanted to swing.
+Power Rangers Rita Repulsa Figure|1994|4-10|action-figures|power-rangers,bandai|7|The scepter-wielding queen of bad: shrill, shiny and unforgettable.
+Power Rangers Putty Patroller|1994|4-10|action-figures|power-rangers,bandai|6|Clay-gray fodder with a Z on the chest; built for being knocked down.
+Power Rangers Turbo Red Figure|1997|4-10|action-figures|power-rangers,bandai|6|Racing-themed rangers from a later season, still plenty of poseable fun.
+Power Rangers In Space Red Ranger|1998|4-10|action-figures|power-rangers,bandai|7|Astronaut-styled rangers from the fan-favorite space season.
+Power Rangers Lost Galaxy Figures|1999|4-10|action-figures|power-rangers,bandai|6|Cosmic armor with a bigger-budget look than the original cast.
+Power Rangers Time Force Figures|2001|4-10|action-figures|power-rangers,bandai|6|Futuristic police rangers with chrono-themed gear.
+Power Rangers Wild Force Figures|2002|4-10|action-figures|power-rangers,bandai|5|Animal-spirit rangers that rounded out the decade of morphing.
+Batman Dark Knight Collection Batman|1990|5-12|action-figures|batman,kenner|8|Kenner's moody, accessory-heavy Batman from the Tim Burton wave.
+Batman Returns Penguin Figure|1992|5-12|action-figures|batman,kenner|7|Umbrella gadgets and a cackling expression from the 1992 movie line.
+Batman Dark Knight Batmobile|1990|5-12|vehicles,action-figures|batman,kenner|8|Burton-era Batmobile with wings, cannons and a hatch that actually opens.
+Batman Animated Series Batman|1993|4-10|action-figures|batman,kenner|8|Angular Bruce Timm design, shipped with fun grapple gimmicks.
+Batman Animated Series Joker Figure|1993|4-10|action-figures|batman,kenner|8|Clown Prince in a purple suit with a squirting flower.
+Batman Animated Series Robin Figure|1993|4-10|action-figures|batman,kenner|6|Sidekick with the series' signature red-and-green suit.
+Batman Legends of the Batcave Figures|1994|4-10|action-figures|batman,kenner|7|Rooftop-hopping Batman with a wind-up kick action.
+Batman Forever Figures|1995|4-10|action-figures|batman,kenner|6|Neon-coloured villain gimmicks and chunky vehicles.
+Superman Animated Series Figures|1996|4-10|action-figures|superman,kenner|6|Man of Steel in glossy armor from Kenner's Fleischer-inspired era.
+Spider-Man Animated Series Figures|1994|4-10|action-figures|spider-man,toybiz|8|Toy Biz line from the Saturday-morning cartoon, packed with web-slinging poses.
+X-Men Wolverine Figure|1992|4-10|action-figures|x-men,toybiz|9|Toy Biz Wolverine with spring-loaded claws; the figure that launched the line.
+X-Men Cyclops Figure|1992|4-10|action-figures|x-men,toybiz|7|Optic-blast projectile launcher and a surprisingly detailed visor.
+X-Men Magneto Figure|1992|4-10|action-figures|x-men,toybiz|8|Helmeted master of magnetism with a cape of real fabric.
+X-Men Gambit Figure|1993|4-10|action-figures|x-men,toybiz|7|Trench coat, bo staff and a deck of cards; peak 90s cool.
+X-Men Sentinel Giant Figure|1994|4-10|action-figures|x-men,toybiz|8|Towering purple robot that dwarfed the whole shelf.
+Marvel Super Heroes Figures|1991|4-10|action-figures|marvel,toybiz|6|Early Toy Biz Marvel assortment with simple joints and big attitude.
+Fantastic Four Figures|1995|4-10|action-figures|marvel,toybiz|5|Rubbery Reed, Sue, Johnny and Ben from the 90s relaunch.
+Star Wars Power of the Force Luke Skywalker|1995|4-14|action-figures|star-wars,kenner|9|Re-sculpted muscular Luke that brought Star Wars toys back after a decade.
+Star Wars Power of the Force Han Solo|1995|4-14|action-figures|star-wars,kenner|8|Smuggler with blaster in a bodybuilder pose; peak mid-90s revival.
+Star Wars Darth Vader Power of the Force|1995|4-14|action-figures|star-wars,kenner|9|Black cape, chest panel and lightsaber that anchored every shelf.
+Star Wars Boba Fett POTF|1995|4-14|action-figures|star-wars,kenner|9|The rocket-backed bounty hunter reissue, endlessly collectible.
+Star Wars Millennium Falcon POTF|1995|4-14|vehicles,action-figures|star-wars,kenner|8|Re-released cockpit with lights; hours of freight-ship play.
+Star Wars Episode I Figures|1999|4-14|action-figures|star-wars,hasbro|8|Hasbro's first prequel wave; Darth Maul and Queen Amidala everywhere.
+Star Wars Episode I Darth Maul Figure|1999|4-14|action-figures|star-wars,hasbro|9|Double-bladed lightsaber and a menacing tattoo; the star of the Phantom Menace toy aisle.
+Star Wars Episode I Naboo Fighter|1999|4-14|vehicles,action-figures|star-wars,hasbro|7|Chrome starfighter with a pop-open canopy and pilot.
+Star Wars Episode II Figures|2002|4-14|action-figures|star-wars,hasbro|6|Clone troopers and Jango Fett in the 2002 assortment.
+Star Wars Episode III Figures|2005|4-14|action-figures|star-wars,hasbro|6|Darth Vader's origin story in 3.75-inch form; the era's last big wave.
+Star Wars Micro Machines Sets|1994|5-14|vehicles,action-figures|star-wars,galoob|8|Pocket-size playsets with tiny figures and fold-open hideouts.
+Star Wars Shadows of the Empire Figures|1996|6-14|action-figures|star-wars,kenner|7|Dash Rendar, Xizor and other characters from the multimedia event.
+Star Wars Death Star Playset|1995|5-12|action-figures|star-wars,kenner|6|Trash compactor included; a playset that dominated bedroom floors.
+G.I. Joe Real American Hero Duke|1987|5-12|action-figures|gi-joe,hasbro|8|Swivel-arm battle grip hero; the 3 3/4-inch action figure standard.
+G.I. Joe Snake Eyes Figure|1988|5-12|action-figures|gi-joe,hasbro|9|Silent ninja with a visor and Uzi; the fan-favorite from the 80s line.
+G.I. Joe Cobra Commander Figure|1987|5-12|action-figures|gi-joe,hasbro|8|The hooded villain whose hissing voice launched a million playground wars.
+G.I. Joe Destro Figure|1987|5-12|action-figures|gi-joe,hasbro|6|Arms dealer in a silver head and snug jacket.
+G.I. Joe Flint Figure|1986|5-12|action-figures|gi-joe,hasbro|6|Rifleman with a green beret and a loud personality.
+G.I. Joe U.S.S. Flagg Aircraft Carrier|1986|6-12|vehicles,action-figures|gi-joe,hasbro|10|Floor-eating naval base; as big as a coffee table and all the cooler for it.
+G.I. Joe Cobra Hiss Tank|1987|5-12|vehicles,action-figures|gi-joe,hasbro|7|Rolling tank with a launching rocket; a bad-guy staple.
+G.I. Joe Night Force Figures|1989|5-12|action-figures|gi-joe,hasbro|6|Glow-in-the-dark Night Force squad for sneaky rooftop missions.
+G.I. Joe Sgt. Savage Figures|1994|5-12|action-figures|gi-joe,hasbro|5|Bruce Willis-sized soldiers from an odd 90s offshoot.
+He-Man Masters of the Universe Figures|1986|4-10|action-figures|he-man,mattel|6|The last wave of the hero line, with muscles to spare.
+M.A.S.K. Thunderhawk Vehicle|1986|5-12|vehicles,action-figures|mask,kenner|8|Transforming vehicles with a mask for each driver; concept-car cool.
+M.A.S.K. Rhino Truck|1986|5-12|vehicles,action-figures|mask,kenner|7|Semi truck that unfolds into a rolling fortress.
+Transformers Optimus Prime Generation 1|1986|6-14|action-figures,vehicles|transformers,hasbro|10|Truck-to-robot icon that made a generation of kids learn engineering by accident.
+Transformers Megatron Generation 1|1986|6-14|action-figures,vehicles|transformers,hasbro|9|Gun-to-robot Decepticon leader with a purple pistol that wasn't allowed on planes.
+Transformers Bumblebee Generation 1|1986|6-14|action-figures,vehicles|transformers,hasbro|9|Tiny yellow Beetle, huge heart; the original lunchbox Autobot.
+Transformers Starscream Generation 1|1986|6-14|action-figures,vehicles|transformers,hasbro|8|Jet-turned-treacherous second-in-command with a sneer to match.
+Transformers Soundwave Generation 1|1986|6-14|action-figures|transformers,hasbro|8|Cassette player robot with a tape-ejecting henchman; pure 80s.
+Transformers Hot Rod|1986|6-14|action-figures,vehicles|transformers,hasbro|8|Movie-era upgrade who became Rodimus Prime; instantly desirable.
+Transformers Unicron|1986|6-14|action-figures|transformers,hasbro|7|Planet-sized villain from the 1986 film, rare and enormous.
+Transformers Beast Wars Optimus Primal|1996|6-14|action-figures|transformers,hasbro|9|Gorilla-bot with a rainbow of animal modes in the CGI hit.
+Transformers Beast Wars Megatron|1996|6-14|action-figures|transformers,hasbro|9|T. rex-to-robot villain; quotable and ferocious.
+Transformers Beast Wars Rattrap|1996|6-14|action-figures|transformers,hasbro|7|Rat sidekick with a New York accent and a nasty temper.
+Transformers Beast Wars Blackarachnia|1996|6-14|action-figures|transformers,hasbro|7|Spider-mutant femme fatale from the show's best episodes.
+Transformers Robots in Disguise Figures|2001|5-12|action-figures,vehicles|transformers,hasbro|5|Import-style car bots from the Japanese-toy-reborn wave.
+Transformers Armada Optimus Prime|2002|5-12|action-figures,vehicles|transformers,hasbro|6|Mini-Con partnered Prime with a small crew of tag-along sidekicks.
+Transformers Energon Figures|2004|5-12|action-figures,vehicles|transformers,hasbro|5|Cybertronian power-ups in a shiny chrome palette.
+Transformers Cybertron Figures|2005|5-12|action-figures,vehicles|transformers,hasbro|5|Planet-hopping reboot with Cyber Key activation.
+Mighty Max Doom Zone Playset|1993|5-10|action-figures|mighty-max,bluebird|6|Tiny hero in a monster-head compact: 90s imaginative play in a clam shell.
+Mighty Max Skull Mountain|1993|5-10|action-figures|mighty-max,bluebird|5|A pocket playset with trap doors and a villain.
+Stretch Armstrong|1990|5-12|action-figures|stretch,kenner|8|Gel-filled muscleman who stretched until the day he didn't.
+Stretch Monster|1991|5-12|action-figures|stretch,kenner|6|Green slime-filled big brother, a kitchen-sink experiment.
+Ghostbusters Real Ghostbusters Peter Venkman|1987|4-10|action-figures|ghostbusters,kenner|8|Kenner's cartoon-style Venkman with a proton pack and trap; part of the spooky Slimer-era line.
+Ghostbusters Ecto-1 Ambulance|1987|4-10|vehicles,action-figures|ghostbusters,kenner|8|White ambulance with a proton-pack toy and slimed windows.
+Ghostbusters Slimer Figure|1987|4-10|action-figures|ghostbusters,kenner|8|Green gluttonous ghost with squishy skin and a hot-dog accessory.
+Ghostbusters Fright Features Figures|1988|4-10|action-figures|ghostbusters,kenner|7|Transforming monsters with horror-show gimmicks.
+Beetlejuice Figures|1990|5-10|action-figures|beetlejuice,kenner|6|Ghoulish bendy figures from the cartoon-tie-in line.
+Captain Planet Planeteers Figures|1991|4-10|action-figures|captain-planet,tiger|6|Eco-heroes with fist-power rings and a surprisingly earnest message.
+Street Sharks Ripster Figure|1994|5-10|action-figures|street-sharks,mattel|6|Shark-headed heroes with huge teeth and surf-ready attitude.
+Biker Mice from Mars Figures|1993|5-10|action-figures|biker-mice,galoob|6|Motorbike-riding space mice in leather and muscle.
+Extreme Dinosaurs Figures|1993|5-10|action-figures|dinosaurs,mattel|5|Muscle-bound dinos with attitude and a skateboard.
+Toxic Crusaders Figures|1991|5-10|action-figures|toxic-crusaders,playmates|5|Scruffy mutant heroes spun from a cult 80s movie.
+Skeleton Warriors Figures|1995|6-12|action-figures|skeleton-warriors,playmates|5|Skull-headed ruffians with detachable heads and strong monsters-in-a-box energy.
+Spawn Figures|1995|13-30|action-figures|spawn,mcfarlane|9|Todd McFarlane's gothic figures set a new standard for detail.
+Spawn Violator Figure|1995|13-30|action-figures|spawn,mcfarlane|7|Clown-demon with enough joints to scare the neighbours.
+Gargoyles Goliath Figure|1995|5-12|action-figures|gargoyles,kenner|6|Stone guardian with a clawed grip and articulated wings.
+Jurassic Park Dino Damage T-Rex|1993|5-12|action-figures|jurassic-park,kenner|9|Kenner's roaring tyrannosaur whose jaws chomped the legs off action figures.
+Jurassic Park Dilophosaurus Figure|1993|5-12|action-figures|jurassic-park,kenner|7|Spits when you squeeze and has a flip-out frill.
+Jurassic Park Tiger Electronics Game|1993|6-12|electronics|jurassic-park,tiger|5|Handheld LCD game with the franchise logo and a dino chase.
+Lost World Jurassic Park Figures|1997|5-12|action-figures|jurassic-park,kenner|6|Hunters and dinos from the sequel.
+Dino-Riders Triceratops Set|1987|5-12|action-figures|dino-riders,tyco|7|Laser-armed dinosaurs with space-warrior riders.
+Teenage Mutant Ninja Turtles Mutant Mike|1990|4-10|action-figures|tmnt,playmates|6|Mutated alternate that proves you can never have enough turtle variants.
+Mortal Kombat Scorpion Figure|1994|8-16|action-figures|mortal-kombat,hasbro|6|Fatality-ready ninja from the arcade phenomenon.
+Mortal Kombat Sub-Zero Figure|1994|8-16|action-figures|mortal-kombat,hasbro|6|Ice-blasting warrior with a faux-frost scowl.
+Street Fighter Ryu and Ken Figures|1993|8-16|action-figures|street-fighter,hasbro|6|Martial-arts fighters from the arcade classic.
+Zelda Link Action Figure|1998|6-14|action-figures|zelda,nintendo|5|Hylian hero with a sword and shield and a legendary green cap.
+Pokemon Charizard Figure|1999|5-12|action-figures|pokemon,hasbro|7|Fire-breathing dragon in a chunky vinyl pose from the first wave.
+Digimon Agumon Figure|2000|5-12|action-figures|digimon,bandai|5|Orange dino-Digimon with a toy digivice for plotting.
+Dragon Ball Z Goku Figure|1999|6-14|action-figures|dragon-ball,irwin|7|Spiky-haired Saiyan with a screamy energy-blast attitude.
+Dragon Ball Z Vegeta Figure|2000|6-14|action-figures|dragon-ball,irwin|6|Prince of all Saiyans with a smirk and a chunk of pride.
+Yu-Yu Hakusho Figures|2003|8-14|action-figures|anime,jakks|4|Spirit detective cast in 3-inch poses for the anime late-night crowd.
+Teenage Mutant Ninja Turtles 2003 Leonardo|2003|5-12|action-figures|tmnt,playmates|7|Darker, sharper reboot of the classic hero for the early-2000s revival.
+Teenage Mutant Ninja Turtles 2003 Michelangelo|2003|5-12|action-figures|tmnt,playmates|6|Nunchuck-wielding Mikey with modern poseability.
+Teenage Mutant Ninja Turtles 2003 Raphael|2003|5-12|action-figures|tmnt,playmates|6|Rebooted Raph with a leaner mask and the usual temper.
+Teenage Mutant Ninja Turtles 2003 Donatello|2003|5-12|action-figures|tmnt,playmates|6|Tech-focused turtle in the reboot with a fresh bo staff.
+Spider-Man Movie Figures|2002|4-12|action-figures|spider-man,toybiz|7|The 2002 film's webbed web-heads and Green Goblin tie-ins.
+Spider-Man 2 Doc Ock Figure|2004|4-12|action-figures|spider-man,toybiz|6|Four mechanical arms and a menacing grin.
+Lord of the Rings Frodo Figure|2001|6-14|action-figures|lotr,toybiz|6|Hobbit with the One Ring and a sword; peaking with the movies.
+Lord of the Rings Gandalf Figure|2001|6-14|action-figures|lotr,toybiz|6|The grey wizard with staff and cloak ready for a Fellowship campaign.
+Harry Potter Hogwarts Figures|2001|5-12|action-figures|harry-potter,mattel|6|Mattel's first-wave Harry, Ron and Hermione with scarves and wands.
+Matrix Neo Figure|1999|13-35|action-figures|matrix,n2|5|Trenchcoated Neo in a bullet-time pose.
+WWF Hulk Hogan Wrestling Figure|1990|5-12|action-figures|wrestling,hasbro|8|Squeezable rubber Hulkamania, bandana and flexing arms; tag team with other Hasbro stars.
+WWF Macho Man Randy Savage Figure|1991|5-12|action-figures|wrestling,hasbro|7|The macho figure in a fringe jacket that every wrestling fan wanted.
+WWF Ultimate Warrior Figure|1991|5-12|action-figures|wrestling,hasbro|7|Face-paint intensity captured in 5-inch plastic.
+WWF Wrestling Ring Playset|1991|5-12|action-figures|wrestling,hasbro|7|Ropes, turnbuckles and a flimsy bell; set up for a kitchen-floor main event.
+WCW nWo Figures|1998|8-14|action-figures|wrestling,toybiz|6|Wrestling gang members in black-and-white t-shirts.
+WWF Attitude Era Figures|2000|8-16|action-figures|wrestling,jakks|7|The Rock, Stone Cold and the chaotic roster at their peak.
+Hot Wheels Mutant Machines Figures|1995|5-10|action-figures,vehicles|hot-wheels|4|Car-hybrid monsters from an odd mid-90s mashup.
+Biker Mice Racing Vehicle|1994|5-10|vehicles|biker-mice,galoob|5|Fast space motorbikes for the crew.
+Ninja Turtles Turtle Blimp|1990|4-10|vehicles,action-figures|tmnt,playmates|6|Airborne turtle taxi with a swooping bomb launcher.
+Ninja Turtles Shellraiser|1991|4-10|vehicles,action-figures|tmnt,playmates|6|An armored turtle car with a sidecar cannon.
+Ninja Turtles Sewer Swimmer|1990|4-10|vehicles,action-figures|tmnt,playmates|5|Bath-tub-safe boat for all those sewer-gang water raids.
+Battle Beasts Figures|1987|6-12|action-figures|battle-beasts,hasbro|7|Rub-the-sticker fighters; wonderfully weird little brawlers.
+Visionaries Knights of the Magical Light|1987|5-12|action-figures|visionaries,hasbro|6|Holographic chest emblem figures from the cartoon short-lived line.
+Centurions Power Xtreme Figures|1986|5-12|action-figures|centurions,kenner|6|Assemblable cyborg warriors with armor attachments.
+Sectaurs Warriors of Symbion|1986|5-12|action-figures|sectaurs,coleco|5|Insect riders with bizarre compound-eye helmets.
+Thundercats Lion-O Figure|1986|5-12|action-figures|thundercats,lJN|8|Sword of Omens wielder with clawed sandal feet; Saturday-morning legend.
+Thundercats Mumm-Ra Figure|1986|5-12|action-figures|thundercats,lJN|7|Decrepit sorcerer with a transformation trick; the era's best villain.
+Silverhawks Figures|1987|5-12|action-figures|silverhawks,kenner|5|Metal-and-plastic space cops with wings.
+Bravestarr Figures|1987|5-12|action-figures|bravestarr,mattel|5|Space-western Marshal with an eagle-eye power.
+Sky Dancers Fairy Doll|1994|4-8|action-figures,dolls|sky-dancers,galoob|8|Ripcord-launched fairies that flew around living rooms and into houseplants.
+Sky Dancers Fairy Playset|1994|4-8|action-figures,dolls|sky-dancers,galoob|6|Twirl-and-launch base to send your Sky Dancers soaring.

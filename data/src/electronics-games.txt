@@ -1,0 +1,270 @@
+Game Boy Original|1989|6-99|electronics|game-boy,nintendo|10|Grey brick with a green screen; Tetris in your pocket for years.
+Game Boy Pocket|1996|6-99|electronics|game-boy,nintendo|8|Slimmer, lighter, with a clearer black-and-white screen; the portable that fit a jeans pocket.
+Game Boy Color|1998|6-99|electronics|game-boy,nintendo|10|Candy-colored handheld that kept the Pokémon craze alive.
+Game Boy Advance|2001|6-99|electronics|game-boy,nintendo|10|Landscape handheld with a full 32-bit library.
+Game Boy Advance SP|2003|6-99|electronics|game-boy,nintendo|9|Clamshell with a backlit screen; the best GBA ever made.
+Game Boy Micro|2005|8-99|electronics|game-boy,nintendo|6|Pocket-sized GBA with interchangeable faceplates.
+Nintendo DS|2004|6-99|electronics|nintendo-ds,nintendo|9|Dual-screen handheld with a touchscreen stylus.
+Nintendo DS Lite|2006|6-99|electronics|nintendo-ds,nintendo|9|Slimmer, brighter dual-screen handheld; the version most DS owners remember.
+Game Boy Printer|1998|6-99|electronics|game-boy,nintendo|4|Thermal sticker printer that turned Pokémon pictures into stickers.
+Game Boy Camera|1998|6-99|electronics|game-boy,nintendo|7|Take black-and-white selfies on a cartridge; print them as stickers.
+Game Gear Handheld|1991|6-99|electronics|game-gear,sega|6|Sega's colorful rival; battery-hungry but beloved.
+Atari Lynx Handheld|1989|8-99|electronics|lynx,atari|5|Early color handheld with sharp graphics.
+Neo Geo Pocket Color|1999|8-99|electronics|neo-geo,snk|5|Cult handheld with a satisfying clicky stick.
+WonderSwan Handheld|1999|8-99|electronics|wonderswan,bandai|3|Japanese handheld with a vertical play mode.
+Sony PSP|2005|10-99|electronics|psp,sony|8|A widescreen handheld with a UMD drive that put console-quality games in your hands.
+NES Control Deck|1986|6-99|electronics|nes,nintendo|10|8-bit living-room classic with a gray box and a light gun.
+Super Nintendo Entertainment System|1991|6-99|electronics|snes,nintendo|10|The 16-bit workhorse behind Super Mario World, Zelda: A Link to the Past and a thousand sleepovers.
+Nintendo 64|1996|6-99|electronics|n64,nintendo|10|Four-player console that turned bedrooms into arenas.
+Nintendo GameCube|2001|6-99|electronics|gamecube,nintendo|8|Compact purple cube with a legendary controller.
+Sega Genesis|1989|6-99|electronics|genesis,sega|9|Blast processing, Sonic and a 'Sega does what Nintendon't' attitude defined the console wars.
+Sega Saturn|1995|10-99|electronics|saturn,sega|6|A 32-bit console with a cult following.
+Sega Dreamcast|1999|8-99|electronics|dreamcast,sega|9|Online play and a built-in modem arrived years early; short-lived but wildly loved.
+PlayStation|1995|8-99|electronics|playstation,sony|10|Sony's grey box turned CDs into the default game format and made 3D polygons feel like the future.
+PlayStation 2|2000|8-99|electronics|playstation,sony|10|The best-selling console ever, with DVD playback and a library that seemed endless.
+Sony PSone|2000|8-99|electronics|playstation,sony|6|A smaller, rounded PlayStation.
+Atari Jaguar|1993|10-99|electronics|jaguar,atari|4|64-bit console with a weirdly shaped controller.
+3DO Interactive Multiplayer|1993|12-99|electronics|3do|3|CD-based console from the early 90s.
+Microsoft Xbox|2001|10-99|electronics|xbox,microsoft|8|Big black box with a big controller and Halo.
+Neo Geo AES|1990|12-99|electronics|neo-geo,snk|5|Arcade at home with giant cartridges.
+Sega Master System|1986|6-99|electronics|master-system,sega|6|An 8-bit Sega console with a light gun.
+Sega CD Add-On|1992|10-99|electronics|sega-cd,sega|4|Add-on for the Genesis.
+NES Zapper Light Gun|1986|6-99|electronics|nes,nintendo|8|Point the orange gun at the screen to shoot ducks and laugh at the dog.
+NES Advantage Joystick|1987|6-99|electronics|nes,nintendo|6|An arcade stick for the NES.
+Super Scope Light Gun|1992|6-99|electronics|snes,nintendo|5|Bazooka light gun.
+Power Glove|1989|8-99|electronics|nes,mattel|6|A glove controller for the NES; so bad.
+Rumble Pak N64|1997|6-99|electronics|n64,nintendo|7|Plug it in the controller and feel every crash.
+Memory Card Sony|1995|8-99|electronics|playstation,sony|4|Saves your progress.
+Super Game Boy|1994|6-99|electronics|snes,nintendo|5|SNES adapter for Game Boy.
+Mario Kart 64 Cartridge|1996|6-99|electronics|n64,nintendo|9|Four-player split-screen, blue shells and friendships tested over Rainbow Road.
+Super Mario World SNES|1991|6-99|electronics|snes,nintendo|9|Yoshi's debut, secret exits and a map full of hidden surprises.
+Super Mario Bros 3 NES|1990|6-99|electronics|nes,nintendo|10|Raccoon tails, world maps and warp whistles; many still call it the best 8-bit platformer.
+Legend of Zelda NES|1987|8-99|electronics|nes,nintendo|9|The golden cartridge that started an adventure.
+Super Smash Bros N64|1999|8-99|electronics|n64,nintendo|9|Nintendo mascots pummel each other in a four-player brawler that became a franchise.
+GoldenEye 007 N64|1997|13-99|electronics|n64,nintendo|9|Split-screen shooter that took over dorm rooms.
+Pokémon Red/Blue Game Boy|1998|6-99|electronics|pokemon,nintendo|10|Pick Charmander, trade over a link cable and start a hobby that lasted decades.
+Pokémon Gold/Silver Game Boy Color|2000|6-99|electronics|pokemon,nintendo|9|Johto, a real-time clock and breeding; a sequel that deepened everything.
+Pokémon Ruby/Sapphire GBA|2003|6-99|electronics|pokemon,nintendo|8|Hoenn region, double battles and a new batch of Pokémon on Game Boy Advance.
+Tetris Game Boy|1989|6-99|electronics|game-boy,nintendo|10|Falling blocks and that Russian folk tune; the pack-in that sold millions of Game Boys.
+Sonic the Hedgehog Genesis|1991|6-99|electronics|genesis,sega|9|A blue blur through Green Hill Zone gave Sega the mascot it needed.
+Sonic Adventure Dreamcast|1999|6-99|electronics|dreamcast,sega|7|Sonic goes 3D with speed and a story.
+Crash Bandicoot PlayStation|1996|6-99|electronics|playstation,sony|8|Spin and wumpa-fruit-chase through jungle levels; Sony's original mascot.
+Spyro the Dragon PlayStation|1998|6-99|electronics|playstation,sony|8|A purple dragon who glides and charges through colorful worlds; a PlayStation platformer gem.
+Final Fantasy VII PlayStation|1997|12-99|electronics|playstation,square|9|Cloud, Aerith and Sephiroth; a three-disc epic that brought JRPGs to the mainstream.
+Tony Hawk's Pro Skater 2|2000|10-99|electronics|playstation,activision|8|Grind, manual and chase combos to a punk-rock soundtrack; the best skating game ever.
+Donkey Kong Country SNES|1994|6-99|electronics|snes,nintendo|8|Pre-rendered ape visuals and an unforgettable soundtrack made this a visual showcase.
+Super Mario 64 N64|1996|6-99|electronics|n64,nintendo|10|Mario's leap into 3D set the template for the genre; every castle painting was a world to explore.
+Ocarina of Time N64|1998|8-99|electronics|n64,nintendo|10|Link grows up across two timelines in a game that made 3D adventure feel mythic.
+Animal Crossing GameCube|2002|6-99|electronics|gamecube,nintendo|7|Pay off your mortgage and chat with villagers in a real-time town.
+Dance Dance Revolution Playstation|1999|8-99|electronics|ddr,konami|7|Stomp the arrows on a dance mat as the beat goes by.
+Guitar Hero PS2|2005|10-99|electronics|guitar-hero,red-octane|8|Strum a plastic guitar to rock classics and shred through a living-room tour.
+Tamagotchi Original|1997|6-14|electronics|tamagotchi,bandai|10|Egg-shaped digital pet that beeped in school hallways.
+Tamagotchi Angel|1997|6-14|electronics|tamagotchi,bandai|8|A pastel-blue variant of the original egg-shaped digital pet.
+Tamagotchi Connection V1|2004|6-14|electronics|tamagotchi,bandai|8|The virtual pet is back with infrared linking to visit other digital pets.
+Tamagotchi Connection V3|2005|6-14|electronics|tamagotchi,bandai|7|New characters and mini-games for the digital pet.
+Tamagotchi Plus|1998|6-14|electronics|tamagotchi,bandai|6|A linkable pet with a calendar.
+Digimon Virtual Pet|1997|6-14|electronics|digimon,bandai|8|Raise, evolve and battle your Digimon; a tougher cousin of the Tamagotchi.
+Nano Baby Digital Pet|1997|6-14|electronics|nano,bandai|4|Mini digital pet keychain.
+Pokémon Pikachu Pocket Pedometer|1998|6-14|electronics|pokemon,nintendo|6|Walk to earn watts for Pikachu.
+Pokémon Pikachu Plush Talking|1998|3-12|electronics,plush|pokemon,hasbro|7|Squeeze for Pikachu's voice.
+Pokémon Master Trainer Board Game|1999|6-12|board-games|pokemon,milton-bradley|6|Battle and collect in a Pokémon board game.
+Speak & Spell Retro|1986-1990|6-14|electronics|texas-instruments|7|Robot voice quizzes you on spelling; a cultural icon.
+Speak & Math|1986|6-14|electronics|texas-instruments|5|Math sibling with a robot voice.
+Leapfrog Leappad Learning System|1999|4-8|electronics,preschool|leapfrog|8|Touch a pen to a book and hear it read aloud; early electronic reading.
+Leapfrog Alphabet Pal|1996|2-6|electronics,preschool|leapfrog|6|ABC robot.
+Leapfrog Little Touch LeapPad|2000|1-3|electronics,preschool|leapfrog|6|Toddler pad.
+Leapster Learning Game System|2003|4-9|electronics|leapfrog|8|A handheld learning console with stylus and cartridge games.
+Vtech Socrates Laptop|1990|4-9|electronics|vtech|5|Kid laptop with a CRT-ish display.
+Vtech Little Smart Alphabet Desk|1996|2-6|electronics,preschool|vtech|6|Alphabet desk.
+Vtech Whiz Kid|1994|6-12|electronics|vtech|4|Early kid computer.
+Hasbro Video Now Player|2003|6-12|electronics|hasbro|5|Tiny video player disc with cartoon discs.
+Tiger Electronics R-Zone|1995|6-12|electronics|tiger|4|Headset game system.
+Tiger Electronics Hand-Held LCD Game|1990|6-14|electronics|tiger|6|A single-game LCD handheld.
+Tiger Sonic LCD Game|1992|6-12|electronics|tiger|5|Cheap LCD Sonic.
+Tiger Electronics Talkboy|1993|6-14|electronics|tiger|6|The tape recorder from Home Alone 2 that changes your voice.
+Talkboy Deluxe|1993|6-14|electronics|tiger|6|Home Alone tie-in.
+Nintendo Game & Watch Mario Bros|1989|6-14|electronics|game-watch,nintendo|6|LCD pocket game.
+Merlin Electronic Handheld Game|1990|6-14|electronics|merlin|5|Pocket game console.
+Simon Electronic Game|1990-1996|6-14|electronics,board-games|simon,milton-bradley|9|Colored lights, beeps and a memory test that gets cruel by round ten.
+Simon Swipe|2006|8-14|electronics|simon,hasbro|3|Updated Simon.
+Bop It|1996|6-99|electronics|bop-it,hasbro|9|Shout-and-twist handheld game that got faster until your hands gave up.
+Bop It Extreme|1998|6-99|electronics|bop-it,hasbro|8|A faster, more intense Bop It with new commands.
+Bop It Extreme 2|2001|6-99|electronics|bop-it,hasbro|7|The second Extreme with more actions.
+Twist-O-Rama Bop|2003|6-99|electronics|bop-it,hasbro|5|Quirky variation.
+Electronic Football Mattel|1987|8-99|electronics|mattel|6|Handheld football.
+Electronic Battleship Hasbro|1989|8-99|electronics,board-games|battleship,hasbro|8|The classic with sound effects and a handful of electronic missile blasts.
+Electronic Talking Battleship|1998|8-99|electronics,board-games|battleship,hasbro|7|The classic with a voice shouting hits and misses.
+Electronic Talking Boggle|1997|8-99|electronics,board-games|boggle,hasbro|5|Boggle with a voice.
+Electronic Connect 4|1990|7-14|electronics,board-games|connect-4,milton-bradley|5|Light-up version.
+Electronic Catch Phrase|2000|13-99|electronics,board-games|catch-phrase,hasbro|8|Pass the beeping orb while teammates guess the clue before the timer buzzes.
+Electronic Pictionary|1996|13-99|electronics,board-games|pictionary|5|Handheld version.
+Electronic Scattergories|1990|13-99|electronics,board-games|scattergories|4|Timer with letters.
+Electronic Yahtzee Handheld|1994|8-99|electronics,board-games|yahtzee,hasbro|5|Roll dice digitally.
+Electronic Boggle Handheld|1990|8-99|electronics,board-games|boggle|4|Letter grid.
+Sesame Street Elmo's World Computer|2000|3-6|electronics,preschool|sesame-street,tiger|4|Preschool learning.
+Spin Master Sky Fighter|2005|6-12|electronics|spin-master|3|Ceiling flyer.
+Laser Tag Light Strike|1998|8-14|electronics,outdoor|laser-tag|6|Infrared laser tag.
+Lazer Tag Team Ops|1986|8-14|electronics,outdoor|lazer-tag,worlds-of-wonder|9|Infrared guns and sensor vests turned yards and basements into laser battlefields.
+Photon Laser Tag|1986|8-14|electronics,outdoor|photon|5|Infrared tag system.
+Walkie Talkies Radio Shack|1992|6-14|electronics,outdoor|radio-shack|7|Two radios for talking across the backyard.
+Spy Gear Night Vision Goggles|2002|6-12|electronics|spy-gear,wild-planet|6|Spy goggles for backyard missions.
+Spy Gear Spy Scope|2001|6-12|electronics|spy-gear,wild-planet|5|Periscope.
+Spy Gear Secret Door Alarm|2000|6-12|electronics|spy-gear,wild-planet|4|Alarm for the bedroom.
+Light Up Spinner Fidget Top|1999|6-12|electronics|spinner|3|LED top.
+Digital Camera Fisher-Price PXL2000|1987|8-14|electronics|pxl2000,fisher-price|7|A children's camcorder that recorded black-and-white video onto a cassette.
+Fisher-Price Kid Tough Camera|2001|4-9|electronics,preschool|fisher-price|4|Rugged camera.
+Fisher-Price Kid-Tough Cassette Player|1995|3-8|electronics,preschool|fisher-price|5|Rugged player.
+View-Master Reel Viewer|1990-1999|3-12|electronics|view-master|8|Click the lever to flip through stereoscopic cartoon scenes.
+Magic 8 Ball|1990-1999|5-99|collectibles|magic-8-ball,mattel|8|Ask a yes-or-no question, shake and read the answer in the window.
+Etch A Sketch|1990-1999|3-99|creative|etch-a-sketch,ohio-art|9|Two knobs, one screen and no way to draw a circle; shake it and start over.
+Etch A Sketch Animator|1996|4-12|creative|etch-a-sketch,ohio-art|4|Digital version.
+Magna Doodle|1990-1999|3-8|creative|magna-doodle,tyco|8|Drag a magnetic pen across the screen, then slide the eraser to start fresh.
+Spirograph Set|1996|6-12|creative|spirograph,hasbro|8|Plastic gears and pens draw hypnotic geometric loops.
+Spirograph Original Set|1990-1999|6-12|creative|spirograph,kenner|8|Gears, pens and swirling pastel patterns.
+Sketch-a-Sketch|1992|4-12|creative|sketch|3|Drawing toy.
+Lite-Brite Flatscreen|2002|4-10|creative,electronics|lite-brite,hasbro|6|Updated Lite-Brite with a flat screen.
+Crayola Crayons 64 Box|1990-1999|3-12|creative|crayola|9|Sixty-four colors, built-in sharpener and the smell that instantly brings back elementary school.
+Crayola Crayons Glow in the Dark|1998|3-12|creative|crayola|5|Glowing crayons.
+Crayola Magic Marker Set|1992|3-12|creative|crayola|6|Markers that change color.
+Crayola Color Wonder Kit|1999|2-6|creative,preschool|crayola|7|Markers that only color on special paper; no mess.
+Play-Doh Fun Factory|1990-1999|3-8|creative,preschool|play-doh,hasbro|9|Push the lever and watch spaghetti-shaped dough extrude into endless shapes.
+Play-Doh Barber Shop Set|1992|3-8|creative,preschool|play-doh,hasbro|8|Squeeze Play-Doh through the head to grow hair, then cut it again.
+Play-Doh Mold n Play|1998|3-8|creative,preschool|play-doh,hasbro|5|Mold sets.
+Play-Doh Modeling Compound Set|1992|3-8|creative,preschool|play-doh,hasbro|6|Classic colors.
+Silly Putty Egg|1990-1999|4-14|creative|silly-putty,binney|8|Stretch it, bounce it and press it on newsprint to lift a comic strip.
+Slime Nickelodeon Gak|1992|6-14|creative|gak,mattel|8|Green sticky goo that farted when squeezed; peak 90s gross-out fun.
+Floam Craft Set|1998|5-12|creative|floam,educational|5|Sticky foam beads.
+Moon Sand|2000|3-8|creative|moon-sand,spin-master|4|Moldable sand.
+Fuzzy Felts Set|1990|3-8|creative|felt|3|Felt shapes.
+Shrinky Dinks Kit|1990-1999|6-12|creative|shrinky-dinks|7|Color plastic sheets, bake them and watch them shrink.
+Perler Beads Kit|1993|5-12|creative|perler|7|Place the beads, iron them and make a flat plastic mosaic.
+Hama Beads Kit|1995|5-12|creative|hama|6|Bead art.
+Sculpey Clay Kit|1992|7-14|creative|sculpey|6|Bake-and-keep clay.
+Fashion Plates Kit|1990-1996|6-12|creative|fashion-plates,tomy|6|Rub plastic plates to draw outfits.
+Mr. Bubble Bath Toy|1990|2-6|creative|bath|3|Bath toy.
+Mr. Rogers Neighborhood Trolley|1992|3-8|vehicles,preschool|mr-rogers|4|Neighborhood trolley.
+Pictionary Junior|1993|6-12|board-games|pictionary,mattel|6|Kid drawing game.
+Pictionary Original|1992|10-99|board-games|pictionary,mattel|8|Draw it, guess it and scream across the table when the sand timer runs out.
+Scattergories|1989-1996|12-99|board-games|scattergories,milton-bradley|9|Roll a letter, name a thing in each category and hope nobody else wrote the same answer.
+Taboo|1989|13-99|board-games|taboo,hasbro|8|Make your team say the word without saying any of the forbidden words, or the buzzer sounds.
+Boggle|1990-1999|8-99|board-games|boggle,parker|8|Shake the letter grid, then find as many words as you can before the timer runs out.
+Catch Phrase|2000|13-99|board-games|catch-phrase,hasbro|8|Pass the beeping disc around and describe words before the timer ends.
+Cranium|1998|13-99|board-games|cranium|9|Act, sketch, hum and spell in a party game that rewarded every kind of talent.
+Cranium Zigity|2002|13-99|board-games|cranium|6|Party variant.
+Trivial Pursuit Genus|1986-1996|13-99|board-games|trivial-pursuit,parker|7|The trivia classic with six-wedge pie pieces and a big box of cards.
+Trivial Pursuit 90s Edition|1999|13-99|board-games|trivial-pursuit,hasbro|5|Nostalgic trivia.
+Apples to Apples|1999|12-99|board-games|apples-to-apples|8|Pick the card that best matches the judge's green word; silly and fast.
+Balderdash|1990-1999|13-99|board-games|balderdash|7|Make up fake definitions to fool your friends.
+Mall Madness|1988|8-14|board-games|mall-madness,milton-bradley|9|Electronic mall-shopping game with a robotic voice.
+Mall Madness Electronic 1989|1989|8-14|board-games|mall-madness,milton-bradley|8|Shop from store to store while the electronic voice announces sales; first to buy all the items wins.
+Pretty Pretty Princess|1990-1999|4-9|board-games|pretty-pretty,milton-bradley|7|Collect jewelry and don't pick the black ring.
+Candy Land|1990-1999|3-7|board-games,preschool|candy-land,milton-bradley|9|Peppermint forest, gumdrop mountains and zero reading; every toddler's first board game.
+Chutes and Ladders|1990-1999|3-7|board-games,preschool|chutes-and-ladders,milton-bradley|9|Climb the ladder, slide down the chute, laugh and repeat until bedtime.
+Hi Ho Cherry-O|1990-1999|3-6|board-games,preschool|cherry-o,western|8|Spin and pick tiny red cherries from trees; counting practice for preschoolers.
+Don't Break the Ice|1992|3-8|board-games,preschool|ice,milton-bradley|7|Tap out ice blocks without knocking the little man into the water.
+Don't Wake Daddy|1992|4-8|board-games|milton-bradley|7|Sneak across the board without waking the snoring dad.
+Operation|1990-1996|6-12|board-games,electronics|operation,milton-bradley|10|Tweeze out the Adam's apple without touching the edge, or the patient's nose lights up and buzzes.
+Mouse Trap|1992|6-12|board-games|mouse-trap,milton-bradley|9|Build a plastic Rube Goldberg machine, then see if it ever actually works.
+Twister|1992|6-99|board-games|twister,milton-bradley|9|Right hand red, left foot green, and a game of tangled limbs.
+Hungry Hungry Hippos|1990-1999|3-8|board-games,preschool|hungry-hippos,milton-bradley|9|Mash the lever, gobble the marbles and win by pure button-mashing.
+Connect 4|1990-1999|6-99|board-games|connect-4,milton-bradley|9|Drop checkers, block your opponent and shout when four in a row clicks into place.
+Battleship|1990-1999|7-99|board-games|battleship,milton-bradley|9|Call out grid coordinates and sink a fleet of tiny plastic ships; hit or miss.
+Guess Who?|1990-1999|6-99|board-games|guess-who,milton-bradley|9|Flip down faces by asking yes-or-no questions until your opponent's mystery person is revealed.
+Stratego|1990-1999|8-99|board-games|stratego|7|Hide your flag and bluff your way across the battlefield.
+Risk|1990-1999|10-99|board-games|risk,parker|9|Roll the dice and conquer the world one painful, hours-long turn at a time.
+Monopoly|1990-1999|8-99|board-games|monopoly,parker|10|Trade, scheme and bankrupt your sibling; the property game that outlasted every other board game.
+Monopoly Junior|1990-1999|5-9|board-games|monopoly,parker|7|A smaller board and simpler rules for younger players.
+Monopoly Star Wars Edition|1997|8-99|board-games|monopoly,star-wars|5|Themed monopoly.
+Monopoly Pokémon Edition|1999|8-99|board-games|monopoly,pokemon|4|Themed monopoly.
+Clue|1990-1998|8-99|board-games|clue,parker|10|Colonel Mustard, the candlestick and the conservatory; a murder mystery you solve with deduction and bluffing.
+Clue Master Detective|1988|10-99|board-games|clue,parker|7|A larger Clue with more rooms and suspects.
+Sorry!|1990-1999|6-99|board-games|sorry,parker|8|Draw a card, bump an opponent back to start and say 'Sorry!' with a smirk.
+Life Game of Life|1991|8-99|board-games|life,milton-bradley|9|Spin the wheel, pick a career and drive a plastic car around a hill of life choices.
+Payday|1990-1999|8-99|board-games|payday,parker|7|Roll the die and pay the bills in a month of money management.
+Yahtzee|1990-1999|8-99|board-games|yahtzee,milton-bradley|9|Shake the cup, roll five dice and chase the elusive 50-point Yahtzee.
+Scrabble|1990-1999|8-99|board-games|scrabble,hasbro|10|Wooden tiles, triple-word squares and the dictionary as a referee; a family-table classic.
+Uno|1990-1999|7-99|board-games,collectibles|uno,mattel|10|Draw four, reverse and a yelled 'Uno!'; a card game that ended more friendships than it should.
+Skip-Bo|1990-1999|7-99|board-games|skip-bo,mattel|7|A sequence-matching card game with a stock pile.
+Phase 10|1990-1999|8-99|board-games|phase-10,mattel|8|Rummy-style card game where you complete ten increasingly tough phases.
+Old Maid Cards|1990|4-10|board-games|old-maid|4|Pairs and a loser.
+Go Fish Cards|1990|4-10|board-games|go-fish|4|Ask and swap.
+Mille Bornes|1990-1999|8-99|board-games|mille-bornes|6|The French road-race card game.
+Rummikub|1990-1999|8-99|board-games|rummikub|8|Rummy with number tiles; lay down sets and runs until someone runs out.
+Trouble Game|1990-1999|5-10|board-games|trouble,milton-bradley|9|Press the plastic bubble to pop the dice and race your pegs home.
+Aggravation|1990|6-99|board-games|aggravation|6|Marble race.
+Sorry! Sliders|2003|6-12|board-games|sorry|4|Slide-puck variant.
+Boggle Junior|1998|4-7|board-games|boggle|4|Word game for littles.
+Cadoo Game|1990|6-12|board-games|cadoo|3|Family game.
+Perfection|1990-1999|5-99|board-games|perfection,lakeside|8|Race a ticking timer to jam twenty-five plastic shapes into place before the whole board pops.
+Pop-Up Pirate|1993|4-8|board-games|pop-up-pirate,tomy|7|Stick swords in the barrel until the pirate pops up.
+Crocodile Dentist|1990-1999|4-8|board-games|crocodile-dentist|8|Press the molars one by one and hope the croc doesn't chomp down.
+Pop-O-Matic Trouble Game|1992|5-10|board-games|trouble|8|Pop the dice bubble and race around the board; the popping sound is the game.
+Elefun|1990-1999|3-8|board-games,preschool|elefun,hasbro|8|Elephant trunk blasts butterflies out of the air, and kids chase them with nets.
+Cootie Bug Game|1990-1999|3-8|board-games,preschool|cootie,schaper|7|Roll the die and assemble a plastic bug piece by piece.
+Lite Brite Game|1995|4-10|board-games,creative|lite-brite|3|Game tie-in.
+Pokémon Trading Card Game Base Set|1999|6-99|collectibles,board-games|pokemon,wizards|10|Holo Charizard and more; the cardboard craze.
+Pokémon Trading Card Booster Pack|1999|6-99|collectibles,board-games|pokemon,wizards|9|Rip open a foil pack and hope for a holographic Charizard.
+Pokémon Trading Card Starter Deck|1999|6-99|collectibles,board-games|pokemon,wizards|8|A ready-to-play deck, rules and coin; the start of every trainer's journey.
+Pokémon Jungle Booster Pack|1999|6-99|collectibles|pokemon,wizards|8|The second set with Pikachu, Snorlax and the Jungle crew.
+Pokémon Fossil Booster Pack|1999|6-99|collectibles|pokemon,wizards|8|Third Pokémon set with prehistoric fossils and Gengar.
+Pokémon Team Rocket Booster Pack|2000|6-99|collectibles|pokemon,wizards|8|Dark Pokémon and the villainous trio join the Pokémon card game.
+Pokémon Neo Genesis Booster Pack|2000|6-99|collectibles|pokemon,wizards|8|The Johto era begins with Lugia and a new set of Pokémon cards.
+Pokémon EX Ruby & Sapphire Booster|2003|6-99|collectibles|pokemon,nintendo|6|Gen-3 cards.
+Yu-Gi-Oh! Legend of Blue Eyes Booster|2002|8-99|collectibles,board-games|yugioh,konami|9|The first English Yu-Gi-Oh! booster, packed with Blue-Eyes White Dragon dreams.
+Yu-Gi-Oh! Starter Deck Yugi|2002|8-99|collectibles,board-games|yugioh,konami|8|Yugi's deck with Dark Magician and beginner-friendly duels.
+Yu-Gi-Oh! Starter Deck Kaiba|2002|8-99|collectibles,board-games|yugioh,konami|8|Seto Kaiba's duelist deck with the Blue-Eyes White Dragon.
+Magic: The Gathering Revised Edition Booster|1994|12-99|collectibles,board-games|magic,wizards|9|The original fantasy trading card game, with land, creatures and spells to build your deck.
+Magic: The Gathering Ice Age Booster|1995|12-99|collectibles|magic,wizards|7|A frosty expansion with snow-covered lands.
+Magic: The Gathering Mirage Booster|1996|12-99|collectibles|magic,wizards|6|Expansion.
+Magic: The Gathering Urza's Saga Booster|1998|12-99|collectibles|magic,wizards|7|The powerful set with artifacts and enchantments.
+Magic: The Gathering Onslaught Booster|2002|12-99|collectibles|magic,wizards|6|Creature-type set.
+Magic: The Gathering Starter Deck|1999|12-99|collectibles,board-games|magic,wizards|7|A two-player starter to learn the game.
+Digimon Card Game Starter|2000|8-14|collectibles|digimon,bandai|5|Digimon cards.
+Dragon Ball Z Collectible Card Game|2000|8-14|collectibles|dragon-ball,score|6|DBZ cards.
+Star Wars Customizable Card Game|1995|12-99|collectibles,board-games|star-wars,decipher|7|Decipher's game of Rebels versus Empire.
+Star Trek CCG Premiere|1994|12-99|collectibles,board-games|star-trek,decipher|7|Build crews and missions with Decipher's Star Trek card game.
+Marvel Fleer Ultra X-Men Cards|1994|8-14|collectibles|marvel,fleer|6|Marvel cards.
+Topps Baseball Cards|1990-1999|6-99|collectibles|topps,baseball|8|Wax packs, a stale stick of gum and the chance of a star rookie.
+Upper Deck Baseball Cards|1990|6-99|collectibles|upper-deck,baseball|8|Hologram-stamped baseball cards that changed the card business.
+Fleer Basketball Cards|1991|6-99|collectibles|fleer,basketball|7|Cards of hoops stars in a wax pack.
+Garbage Pail Kids Trading Cards|1986|8-14|collectibles|gpk,topps|8|Gross-out parodies of Cabbage Patch Kids on sticker cards.
+Pogs Milk Caps Set|1994|6-14|collectibles|pogs|8|Stack caps, throw a slammer and flip them face up to win.
+Pogs Slammer Set|1995|6-14|collectibles|pogs|7|Heavy slammers to smash your opponent's stack.
+Tazos Collectible Discs|1995|6-14|collectibles|tazos|6|Snack-pack discs.
+Beyblade Dragoon|2002|6-14|collectibles,action-figures|beyblade,hasbro|9|Dragon-bit spinning top that launched Beyblade battles at lunch tables.
+Beyblade Dranzer|2002|6-14|collectibles,action-figures|beyblade,hasbro|8|Phoenix-themed top with fire attack; Tyson's rival, loved by many.
+Beyblade Driger|2002|6-14|collectibles,action-figures|beyblade,hasbro|8|Tiger-themed attack top with sharp cuts and a roaring battle cry.
+Beyblade Draciel|2002|6-14|collectibles,action-figures|beyblade,hasbro|8|Turtle-themed defensive top, tough enough for a long stadium battle.
+Beyblade Stadium|2002|6-14|collectibles|beyblade,hasbro|7|Dish-shaped battle arena where spinning tops clash and ricochet.
+Crazy Bones Series 1|1998|6-14|collectibles|crazy-bones|4|Little figures.
+Garbage Pail Kids Series 2|1986|8-14|collectibles|gpk,topps|7|More sticker cards with disgusting parody kids.
+Hot Wheels Collector Series|1996|8-99|collectibles,vehicles|hot-wheels|7|Numbered Hot Wheels for adult collectors.
+Disney Pin Trading Starter|2000|6-99|collectibles|disney|6|Pin trading.
+Mighty Beanz|2003|4-10|collectibles|mighty-beanz,moose|6|Collectible jumping beans with patterns.
+Tech Deck Fingerboard|1999|8-14|collectibles,outdoor|tech-deck|9|Four-inch skateboard for your fingers; practice kickflips on the kitchen table.
+Tech Deck Skate Park|2002|8-14|collectibles,outdoor|tech-deck|7|Mini ramps and rails for fingerboard tricks.
+Slap Bracelets|1990|6-14|collectibles|slap|6|Wrist bracelets that snap on.
+Mood Ring Classic|1990|8-14|collectibles|mood|4|Color-change jewelry.
+Scratch and Sniff Stickers|1990|4-10|collectibles|stickers|4|Sniff and peel.
+Lisa Frank Folder Set|1992|6-12|creative,collectibles|lisa-frank|8|Rainbow leopards and neon dolphins; the school supplies that made homework glow.
+Lisa Frank Stickers|1993|6-12|collectibles|lisa-frank|8|Glittery unicorns, kittens and rainbows to decorate every notebook.
+Trapper Keeper|1990-1999|8-14|creative|mead|8|Velcro-closing binder with a big picture on the cover; a status symbol in the cafeteria.
+Gel Pens Pack|1998|8-14|creative|gel-pens|7|Glitter, metallic and neon ink on paper.
+Scented Markers Mr. Sketch|1990|4-12|creative|mr-sketch|6|Smelly markers.
+Ant Farm Uncle Milton|1990-1999|5-12|creative|uncle-milton|7|A clear tunnel for watching ants dig.
+Sea Monkeys Kit|1990|6-14|creative|sea-monkeys|6|Brine shrimp pets.
+Chemistry Set Kit|1990|8-14|creative|chemistry|5|Kid science kit.
+Crystal Growing Kit|1995|8-14|creative|science|5|Grow crystals.
+Rubik's Cube|1990|8-99|puzzles|rubiks|10|Twisting color puzzle that resists a generation.
+Rubik's Revenge|1990|10-99|puzzles|rubiks|6|4x4 cube.
+Rubik's Magic|1987|8-99|puzzles|rubiks|5|Tile puzzle.
+Rubik's Snake|1990|6-99|puzzles|rubiks|5|Twisty snake.
+Rubik's Clock|1990|8-99|puzzles|rubiks|5|Clock puzzle.
+Tangram Wood Set|1990|6-99|puzzles|tangram|4|Shape puzzles.
+Jigsaw Puzzle 1000 Piece|1992|10-99|puzzles|jigsaw|6|Classic.
+Jigsaw Puzzle 100 Piece Kids|1994|5-8|puzzles|jigsaw|5|Kids puzzle.
+Floor Puzzle Giant|1996|4-8|puzzles,preschool|jigsaw|5|Large floor puzzle.
+3D Puzzle Brain Teaser|1998|8-14|puzzles|brain-teaser|5|3D puzzle.
+Mastermind Game|1990|8-99|puzzles,board-games|mastermind|6|Code-breaking.
+Hasbro Bop It Mini|2004|6-99|electronics|bop-it|4|Pocket-size Bop It for car rides and lunch tables.
+Lights Camera Action Toy Camera|1998|4-9|electronics|camera|3|Toy cam.
