@@ -22,3 +22,24 @@
   [headers.values]
     Content-Type = "image/png"
     Cache-Control = "public, max-age=86400"
+
+# Age bands became single ages.
+[[redirects]]
+  from = "/ages/0-3"
+  to = "/ages/2"
+  status = 301
+
+[[redirects]]
+  from = "/ages/4-7"
+  to = "/ages/6"
+  status = 301
+
+[[redirects]]
+  from = "/ages/8-12"
+  to = "/ages/10"
+  status = 301
+
+[[redirects]]
+  from = "/ages/13-plus"
+  to = "/ages/13"
+  status = 301

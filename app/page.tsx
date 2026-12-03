@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AgePicker } from "@/components/AgePicker";
 import { Browser } from "@/components/Browser";
 import { Disclosure } from "@/components/Disclosure";
 import { Card, GRID } from "@/components/Grid";
@@ -16,9 +17,8 @@ export default function Home() {
       <section className="bg-sun px-6 py-12">
         <h1 className="max-w-4xl text-4xl font-black leading-none tracking-tight sm:text-6xl">The toys you circled. For the kid you&apos;ve got now.</h1>
         <p className="mt-4 max-w-2xl text-lg">{toys.length} toys and games from 1986–2006. Start with your kid&apos;s age.</p>
-        <p className="mt-5 flex flex-wrap gap-3">
-          {[["0-3", "Ages 0–3"], ["4-7", "Ages 4–7"], ["8-12", "Ages 8–12"], ["13-plus", "Ages 13+"]].map(([a, l]) => <Link key={a} href={`/ages/${a}`} className="inline-flex min-h-12 items-center rounded-full border-2 border-ink bg-white px-6 text-lg font-extrabold hover:bg-ink hover:text-white">{l}</Link>)}
-        </p>
+        <p className="mt-5 text-lg font-extrabold">How old is your kid?</p>
+        <AgePicker className="mt-2" />
       </section>
       <p className="my-6 font-marker text-2xl text-brand">Circle what you want. Then send the list to Grandma.</p>
       {start.length > 0 && (

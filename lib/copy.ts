@@ -22,7 +22,8 @@ export const YEAR_COPY: Record<number, string> = {
   2005: "Transformers came around again, and scooters and board games kept going.",
   2006: "The last year on our shelf, with Elmo back in a big way.",
 };
-export const AGE_COPY: Record<string, { label: string; intro: string }> = {
+// Age bands are only for the year x age guides. Everything shoppers see uses single ages (AGE_COPY below).
+export const BAND_COPY: Record<string, { label: string; intro: string }> = {
   "0-3": { label: "Ages 0–3", intro: "Chunky, simple and made for small hands. Check the label for small parts before anything goes to a child under three." },
   "4-7": { label: "Ages 4–7", intro: "Big imagination years: figures, dolls, first building sets and games you can learn in one sitting." },
   "8-12": { label: "Ages 8–12", intro: "Kids this age want a challenge: strategy games, harder builds, trading cards and things with wheels." },
@@ -46,4 +47,21 @@ export const DECADE_COPY: Record<string, { label: string; from: number; to: numb
   "late-80s": { label: "Late 80s (1986–1989)", from: 1986, to: 1989, intro: "Cartoon heroes, big-haired dolls and chunky, colorful plastic." },
   "90s": { label: "The 90s (1990–1999)", from: 1990, to: 1999, intro: "Turtles, Power Rangers, Beanie Babies and Pokémon cards." },
   "early-2000s": { label: "Early 2000s (2000–2006)", from: 2000, to: 2006, intro: "Razor scooters, Bratz, Beyblade and Bionicle." },
+};
+
+// One page per age. 13 means 13 and up. Plain, general copy: no product claims.
+export const AGE_COPY: Record<string, { label: string; intro: string }> = {
+  "1": { label: "1-year-olds", intro: "First toys are for stacking, shaking, pushing and dropping. Anything with small parts is out, so check every label." },
+  "2": { label: "2-year-olds", intro: "Twos want to push, pile up and pretend. Chunky blocks, wooden trains and ride-ons suit small hands. Check the label for small parts." },
+  "3": { label: "3-year-olds", intro: "Threes start playing alongside other kids: simple games, dolls, play sets and a first set of wheels. Small parts still matter, so read the label." },
+  "4": { label: "4-year-olds", intro: "Pretend play takes off at four. Figures, dolls, dress-up and first games with one or two rules." },
+  "5": { label: "5-year-olds", intro: "Fives can follow rules and finish a game. This is the age for first board games, bigger building sets and anything with wheels." },
+  "6": { label: "6-year-olds", intro: "Sixes can learn a game in one sitting, which opens up card games, board games and bigger builds, plus the figures they already love." },
+  "7": { label: "7-year-olds", intro: "Sevens can stay with a longer game or a set with a lot of pieces. Simple strategy starts to be fun." },
+  "8": { label: "8-year-olds", intro: "Eights want a challenge: harder builds, trading cards, bikes and scooters, and games where planning pays off." },
+  "9": { label: "9-year-olds", intro: "Collecting and competing take over at nine: card games, detailed builds and games where you plan a few moves ahead." },
+  "10": { label: "10-year-olds", intro: "Tens are often ready for the grown-up version of a game, a big build, or gear for outside." },
+  "11": { label: "11-year-olds", intro: "Fewer toys here are aimed at eleven, so this page is short. Strategy games, collectibles and big builds still fit." },
+  "12": { label: "12-year-olds", intro: "Few toys here are aimed squarely at twelve, so the list is short. Games and collectibles that work for any age fill most of it." },
+  "13": { label: "13 and older", intro: "A short list for older kids and the grown-ups who still play: strategy games, card collecting and things worth building." },
 };

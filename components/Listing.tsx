@@ -14,7 +14,7 @@ export function Crumbs({ c }: { c: Crumb[] }) {
     </nav>
   );
 }
-export function Listing({ h1, intro, items, crumbs, links = [] }: { h1: string; intro: string[]; items: Toy[]; crumbs: Crumb[]; links?: Crumb[] }) {
+export function Listing({ h1, intro, items, crumbs, links = [], also, age }: { h1: string; intro: string[]; items: Toy[]; crumbs: Crumb[]; links?: Crumb[]; also?: Toy[]; age?: number }) {
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: h1, numberOfItems: items.length, itemListElement: items.slice(0, 50).map((t, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/toys/${t.slug}`, name: t.name })) };
   return (
     <>
@@ -23,7 +23,14 @@ export function Listing({ h1, intro, items, crumbs, links = [] }: { h1: string; 
       <h1 className="text-3xl font-extrabold">{h1}</h1>
       {intro.map((p, i) => <p key={i} className="mt-3 max-w-3xl">{p}</p>)}
       <div className="my-4"><Disclosure short /></div>
+      {age !== undefined && <h2 className="mt-6 mb-3 text-2xl font-black">Right on target</h2>}
       <Grid items={light(items)} />
+      {also && also.length > 0 && (
+        <details className="group mt-10 border-2 border-ink bg-white">
+          <summary className="cursor-pointer list-none p-4 text-xl font-black marker:hidden">Also works ({also.length})<span className="ml-2 text-base font-semibold text-ink/70 group-open:hidden">Aimed a little younger, still fits.</span></summary>
+          <div className="p-4 pt-0"><Grid items={light(also)} /></div>
+        </details>
+      )}
       {links.length > 0 && <nav aria-label="Related pages" className="mt-10"><h2 className="text-xl font-bold">Keep looking</h2><ul className="mt-2 flex flex-wrap gap-2">{links.map(([n, p]) => <li key={p}><Link href={p} className="inline-block rounded-full bg-white px-3 py-1 text-sm underline">{n}</Link></li>)}</ul></nav>}
     </>
   );

@@ -5,7 +5,8 @@ import { Disclosure } from "@/components/Disclosure";
 import { Grid } from "@/components/Grid";
 import { Crumbs, crumbsLd, jsonLd } from "@/components/Listing";
 import { SITE, ageLabel, amazonUrl, bySlug, decadeOf, ebayUrl, guideSlug, guides, light, related, toys, yearLabel } from "@/lib/catalog";
-import { AGE_COPY, CAT_COPY, DECADE_COPY } from "@/lib/copy";
+import { BAND_COPY, CAT_COPY, DECADE_COPY } from "@/lib/copy";
+import { ageName, targetAges } from "@/lib/age";
 import { meta } from "@/lib/meta";
 import { VerdictLabel } from "@/components/Verdict";
 import { Claims, ThenNow, WeekTest, checkedOn } from "@/components/VerdictBody";
@@ -46,7 +47,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <p className="mt-4 max-w-2xl text-lg">{t.blurb}</p>
       <dl className="mt-4 grid max-w-xl grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
         <dt className="font-semibold">Year</dt><dd><Link className="underline" href={`/years/${t.year}`}>{t.year}</Link> · <Link className="underline" href={`/decades/${decadeOf(t.year)}`}>{DECADE_COPY[decadeOf(t.year)].label}</Link></dd>
-        <dt className="font-semibold">Ages</dt><dd>{t.ageGroups.map(a => <Link key={a} className="mr-2 underline" href={`/ages/${a}`}>{AGE_COPY[a].label}</Link>)}</dd>
+        <dt className="font-semibold">Ages</dt><dd>{ageLabel(t)}{targetAges(t).length > 0 && <> · right on target at {targetAges(t).map(a => <Link key={a} className="mr-2 underline" href={`/ages/${a}`}>{ageName(a)}</Link>)}</>}</dd>
         <dt className="font-semibold">Categories</dt><dd>{t.cats.map(c => <Link key={c} className="mr-2 underline" href={`/categories/${c}`}>{CAT_COPY[c].label}</Link>)}</dd>
         <dt className="font-semibold">Brand / line</dt><dd>{t.tags.map(x => <Link key={x} className="mr-2 underline" href={`/search?q=${x}`}>{x.replace(/-/g, " ")}</Link>)}</dd>
       </dl>
@@ -69,7 +70,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </>
       )}
       <div className="mt-3"><Disclosure /></div>
-      {g && <p className="mt-6"><Link className="underline" href={`/guides/${guideSlug(g.y, g.a)}`}>See all {g.y} toys for {AGE_COPY[g.a].label.toLowerCase()} →</Link></p>}
+      {g && <p className="mt-6"><Link className="underline" href={`/guides/${guideSlug(g.y, g.a)}`}>See all {g.y} toys for {BAND_COPY[g.a].label.toLowerCase()} →</Link></p>}
       <h2 className="mt-10 mb-3 text-xl font-bold">You might also circle</h2>
       <Grid items={light(related(t))} />
     </article>

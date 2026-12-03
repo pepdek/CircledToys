@@ -1,14 +1,13 @@
 import raw from "@/data/catalog.json";
-import { AGE_COPY, CAT_COPY, DECADE_COPY } from "./copy";
+import { AGE_COPY, BAND_COPY, CAT_COPY, DECADE_COPY } from "./copy";
 import { verdictOf, type Verdict } from "./verdicts";
 export type Toy = { slug: string; name: string; year: number; yearEnd: number; minAge: number; maxAge: number; ageGroups: string[]; cats: string[]; tags: string[]; score: number; blurb: string; link: "amazon" | "ebay"; asin?: string };
 export const toys = raw as Toy[]; // sorted by curation score
 export const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://circledtoys.com";
 export const YEARS = Array.from({ length: 21 }, (_, i) => 1986 + i);
-export const AGES = Object.keys(AGE_COPY), CATS = Object.keys(CAT_COPY), DECADES = Object.keys(DECADE_COPY);
+export const AGES = Object.keys(AGE_COPY), BANDS = Object.keys(BAND_COPY), CATS = Object.keys(CAT_COPY), DECADES = Object.keys(DECADE_COPY);
 export const bySlug = (s: string) => toys.find(t => t.slug === s);
 export const inYear = (y: number) => toys.filter(t => t.year <= y && t.yearEnd >= y);
-export const inAge = (a: string) => toys.filter(t => t.ageGroups.includes(a));
 export const inCat = (c: string) => toys.filter(t => t.cats.includes(c));
 export const inDecade = (d: string) => toys.filter(t => t.year >= DECADE_COPY[d].from && t.year <= DECADE_COPY[d].to);
 export const decadeOf = (y: number) => DECADES.find(d => y >= DECADE_COPY[d].from && y <= DECADE_COPY[d].to)!;
@@ -17,7 +16,7 @@ export const yearLabel = (t: Toy) => (t.yearEnd > t.year ? `${t.year}–${t.year
 // year x age guides exist only above a quality floor
 export const GUIDE_MIN = 6;
 export const guideSlug = (y: number, a: string) => `${y}-toys-for-${a}`;
-export const guides = YEARS.flatMap(y => AGES.map(a => ({ y, a, items: inYear(y).filter(t => t.ageGroups.includes(a)) }))).filter(g => g.items.length >= GUIDE_MIN);
+export const guides = YEARS.flatMap(y => BANDS.map(a => ({ y, a, items: inYear(y).filter(t => t.ageGroups.includes(a)) }))).filter(g => g.items.length >= GUIDE_MIN);
 export const topTags = (n: number) => {
   const m: Record<string, number> = {};
   toys.forEach(t => { const k = t.tags[0]; m[k] = (m[k] || 0) + 1; });
@@ -39,5 +38,5 @@ export const amazonUrl = (t: Toy) => {
 export const ebayUrl = (t: Toy) => `https://www.ebay.com/sch/i.html?_nkw=${q(t.name)}`;
 export const toyHref = (t: Toy) => (t.link === "ebay" ? ebayUrl(t) : amazonUrl(t));
 export const source = (t: Toy) => (t.link === "ebay" ? "eBay" : "Amazon");
-export type Light = { slug: string; name: string; year: number; ages: string; cats: string[]; ageGroups: string[]; blurb: string; href: string; source: string; q: string; decade: string; v?: Verdict };
-export const light = (list: Toy[]): Light[] => list.map(t => ({ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), cats: t.cats, ageGroups: t.ageGroups, blurb: t.blurb, href: toyHref(t), source: source(t), q: `${t.name} ${t.tags.join(" ")} ${t.year}`.toLowerCase(), decade: decadeOf(t.year), v: verdictOf(t.slug)?.verdict }));
+export type Light = { slug: string; name: string; year: number; ages: string; minAge: number; maxAge: number; cats: string[]; blurb: string; href: string; source: string; q: string; decade: string; v?: Verdict };
+export const light = (list: Toy[]): Light[] => list.map(t => ({ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), minAge: t.minAge, maxAge: t.maxAge, cats: t.cats, blurb: t.blurb, href: toyHref(t), source: source(t), q: `${t.name} ${t.tags.join(" ")} ${t.year}`.toLowerCase(), decade: decadeOf(t.year), v: verdictOf(t.slug)?.verdict }));
