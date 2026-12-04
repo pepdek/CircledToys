@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { GRID } from "@/components/Card";
 import { Stamp } from "@/components/Stamp";
-import { VerdictLabel } from "@/components/Verdict";
 import { load, setClaim, type Shared } from "@/lib/share";
 import { track } from "@/lib/track";
 import type { Light } from "@/lib/catalog";
@@ -70,7 +69,7 @@ export function SharedList({ items }: { items: Light[] }) {
           return (
             <li key={t.slug} className="relative flex flex-col gap-3 bg-white p-5">
               {taken && <Stamp label={mine ? "I got it!" : "Got it!"} />}
-              <p className="flex items-center gap-2 text-sm font-extrabold"><span className="bg-sun px-2 py-1">Ages {t.ages}</span><span className="text-ink/70">{t.year}</span>{t.v && <VerdictLabel v={t.v} small />}</p>
+              <p className="flex items-center gap-2 text-sm font-extrabold"><span className="bg-sun px-2 py-1">Ages {t.ages}</span><span className="text-ink/70">{t.year}</span></p>
               <h2 className={`text-xl font-black leading-tight ${taken ? "pr-28" : ""}`}><Link href={`/toys/${t.slug}`} className="hover:underline">{t.name}</Link></h2>
               <p className="flex-1 text-[15px] leading-snug text-ink/80">{t.blurb}</p>
               {!data.owner && (taken && !mine

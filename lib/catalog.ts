@@ -1,6 +1,5 @@
 import raw from "@/data/catalog.json";
 import { AGE_COPY, BAND_COPY, CAT_COPY, DECADE_COPY } from "./copy";
-import { verdictOf, type Verdict } from "./verdicts";
 export type Toy = { slug: string; name: string; year: number; yearEnd: number; minAge: number; maxAge: number; ageGroups: string[]; cats: string[]; tags: string[]; score: number; blurb: string; link: "amazon" | "ebay"; asin?: string };
 export const toys = raw as Toy[]; // sorted by curation score
 export const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://circledtoys.com";
@@ -38,5 +37,5 @@ export const amazonUrl = (t: Toy) => {
 export const ebayUrl = (t: Toy) => `https://www.ebay.com/sch/i.html?_nkw=${q(t.name)}`;
 export const toyHref = (t: Toy) => (t.link === "ebay" ? ebayUrl(t) : amazonUrl(t));
 export const source = (t: Toy) => (t.link === "ebay" ? "eBay" : "Amazon");
-export type Light = { slug: string; name: string; year: number; ages: string; minAge: number; maxAge: number; cats: string[]; blurb: string; href: string; source: string; q: string; decade: string; v?: Verdict };
-export const light = (list: Toy[]): Light[] => list.map(t => ({ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), minAge: t.minAge, maxAge: t.maxAge, cats: t.cats, blurb: t.blurb, href: toyHref(t), source: source(t), q: `${t.name} ${t.tags.join(" ")} ${t.year}`.toLowerCase(), decade: decadeOf(t.year), v: verdictOf(t.slug)?.verdict }));
+export type Light = { slug: string; name: string; year: number; ages: string; minAge: number; maxAge: number; cats: string[]; blurb: string; href: string; source: string; q: string; decade: string };
+export const light = (list: Toy[]): Light[] => list.map(t => ({ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), minAge: t.minAge, maxAge: t.maxAge, cats: t.cats, blurb: t.blurb, href: toyHref(t), source: source(t), q: `${t.name} ${t.tags.join(" ")} ${t.year}`.toLowerCase(), decade: decadeOf(t.year) }));

@@ -2,12 +2,11 @@
   "name": "analogtoys",
   "private": true,
   "scripts": {
-    "catalog": "node scripts/build-catalog.mjs && node scripts/build-verdicts.mjs",
+    "catalog": "node scripts/build-catalog.mjs",
     "validate": "npm run catalog",
     "dev": "npm run catalog && next dev",
     "prebuild": "npm run catalog",
     "build": "next build",
-    "postbuild": "node -e \"const f=require('fs');if(!Object.keys(JSON.parse(f.readFileSync('data/verdicts.json'))).length)for(const x of ['html','txt'])f.rmSync('out/verdicts.'+x,{force:true})\"",
     "start": "next start"
   },
   "dependencies": {

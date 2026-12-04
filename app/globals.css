@@ -7,15 +7,6 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 @media (prefers-reduced-motion:no-preference){.stamp{animation:thunk .22s ease-in}}
 @keyframes thunk{from{opacity:0;transform:scale(1.8) rotate(-4deg)}to{opacity:1;transform:rotate(-11deg)}}
 @keyframes draw{from{opacity:0;transform:scale(1.12) rotate(-3deg)}to{opacity:1;transform:none}}
-/* Verdict label: a taped paper tag. Different shape from the red loop and green stamp; the word and glyph carry the meaning, not the color. */
-.vlabel{position:relative;display:inline-flex;align-items:center;gap:.5rem;border:3px solid var(--color-ink);padding:.3rem .8rem;font-family:var(--font-marker);text-transform:uppercase;letter-spacing:.02em;line-height:1;transform:rotate(-2deg)}
-.vlabel::before{content:"";position:absolute;left:50%;top:-.6rem;width:2.4rem;height:.9rem;background:rgb(21 23 28/.16);transform:translateX(-50%) rotate(3deg)}
-.vlabel-new{background:var(--color-sun)}
-.vlabel-used{background:#fff;border-style:dashed}
-.vlabel-skip{background:var(--color-ink);color:#fff}
-.vlabel-skip::before{background:rgb(255 255 255/.45)}
-.vlabel-sm{padding:.12rem .45rem;border-width:2px;font-size:.8rem;gap:.3rem;transform:rotate(-1deg)}
-.vlabel-sm::before{display:none}
 /* Aisle sign: two cords hold the plate up. */
 .aisle{position:relative;margin-top:2.75rem;margin-bottom:1rem}
 .aisle::before,.aisle::after{content:"";position:absolute;top:-1.75rem;width:4px;height:1.75rem;background:var(--color-ink)}
