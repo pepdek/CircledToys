@@ -5,12 +5,15 @@ import { Disclosure } from "@/components/Disclosure";
 import { HeaderList } from "@/components/HeaderList";
 import { Logo } from "@/components/Loop";
 import { SITE } from "@/lib/catalog";
+import { OG } from "@/lib/meta";
 import { verdicts } from "@/lib/verdicts";
 import { Analytics } from "@/components/Analytics";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: "Circled Toys: Toys You Remember, Picked by Age", template: "%s | Circled Toys" },
   description: "Toys and games from 1986–2006 for today's kids. No video games or screen toys. Pick an age, circle favorites, send the list to family.",
+  openGraph: { siteName: "Circled Toys", type: "website", images: [OG] },
+  twitter: { card: "summary_large_image", images: [OG.url] },
 };
 export default function Root({ children }: { children: React.ReactNode }) {
   return (

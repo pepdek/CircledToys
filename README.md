@@ -35,7 +35,7 @@ One file per toy: `data/verdicts/<slug>.json`, published only. Drafts live in `d
 - Indexable: home, `/how-we-choose`, `/ages/*`, `/categories/*`, the first 50 toys in the catalog, toys with a published verdict, `/verdicts`. Everything else is `noindex,follow` and not in the sitemap. The rule lives in `lib/seo.ts`; pass `false` as the last argument of `meta()` to noindex a page, and keep `app/sitemap.ts` in step.
 - Product JSON-LD appears only on published verdicts, as an editorial Review with pros (`works[]`) and cons (`breaks[]`) and no rating.
 - GA4 (`NEXT_PUBLIC_GA_ID`, production builds only). Events: `page_view` (sent by us, with `/l/<id>` rewritten to `/l`), `outbound_click` (toy, merchant, placement), `list_created`, `list_opened`, `toy_claimed`, `circle_toy`. List IDs are never sent: `node scripts/check-scrub.mjs`. In GA4 Admin, switch off Enhanced measurement's "Page changes based on browser history events", or it will send URLs we scrub.
-- Share image: `app/opengraph-image.tsx`.
+- Share image: `public/og-circled.png`, set in `lib/meta.ts` and the root layout.
 
 ## Age filter
 `lib/age.ts` is the one place that decides which toys fit an age: "right on target" is `minAge` from age-2 to age with `age <= maxAge`; "also works" is any other toy whose range fits. Pages `/ages/1`–`/ages/13` (13 = 13+); ages with fewer than 30 on-target toys are noindex. Old band URLs 301 to single ages in `netlify.toml`. Check: `node --no-warnings scripts/check-age.mjs`.
