@@ -39,7 +39,7 @@ export function Browser({ items, cats, aisles }: { items: Light[]; cats: [string
       ) : (
         <div className="rounded-xl border-2 border-dashed border-ink/30 p-8 text-center">
           <p className="text-lg font-bold">Nothing matches that.</p>
-          <p className="mt-1 text-sm">Loosen a filter, or try one of these:</p>
+          <p className="mt-1 text-sm">Try one filter fewer. It&apos;s probably hiding behind one.</p>
           <p className="mt-3 flex flex-wrap justify-center gap-2">{aisles.map(([v, l]) => <Link key={v} href={`/search?q=${encodeURIComponent(v)}`} className="rounded-full bg-white px-3 py-1 text-sm underline">{l}</Link>)}</p>
         </div>
       )}

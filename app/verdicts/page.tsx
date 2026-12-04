@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <h1 className="text-3xl font-extrabold">Then vs. now</h1>
-      <p className="mt-2 max-w-2xl text-lg">The toy you remember against the one you can buy today. Every verdict is ours, and every claim shows its source.</p>
+      <p className="mt-2 max-w-2xl text-lg">You remember it one way. Here&apos;s what you can buy today: what changed, what breaks, and whether to buy new, buy used or skip.</p>
       <div className="mt-6"><VerdictsBrowser items={items} /></div>
     </>
   );

@@ -24,29 +24,29 @@ export const YEAR_COPY: Record<number, string> = {
 };
 // Age bands are only for the year x age guides. Everything shoppers see uses single ages (AGE_COPY below).
 export const BAND_COPY: Record<string, { label: string; intro: string }> = {
-  "0-3": { label: "Ages 0–3", intro: "Chunky, simple and made for small hands. Check the label for small parts before anything goes to a child under three." },
-  "4-7": { label: "Ages 4–7", intro: "Big imagination years: figures, dolls, first building sets and games you can learn in one sitting." },
-  "8-12": { label: "Ages 8–12", intro: "Kids this age want a challenge: strategy games, harder builds, trading cards and things with wheels." },
-  "13-plus": { label: "Ages 13+", intro: "Harder to impress: strategy games, card collecting, big builds and games the whole family can lose at." },
+  "0-3": { label: "Ages 0–3", intro: "Big pieces, simple jobs: stack it, push it, drop it, do it again. Repetition is the point. Check the label for small parts before anything goes to a child under three." },
+  "4-7": { label: "Ages 4–7", intro: "The pretend years. A figure becomes a hero and the couch becomes a mountain. Look for toys with no single right way to play, and games you can teach in one sitting." },
+  "8-12": { label: "Ages 8–12", intro: "Old enough for real rules and harder builds. Pick something that takes more than one afternoon, or that needs a second player." },
+  "13-plus": { label: "Ages 13+", intro: "Harder to impress, still happy to win. Strategy games, big builds and anything the whole family can lose at together." },
 };
 export const CAT_COPY: Record<string, { label: string; intro: string }> = {
-  "action-figures": { label: "Action Figures", intro: "Heroes, villains and the vehicles they crash. Good for kids who tell stories out loud." },
-  dolls: { label: "Dolls", intro: "Barbie, American Girl, Cabbage Patch and Polly Pocket, each a different kind of pretend." },
-  building: { label: "Building & Construction", intro: "LEGO, K'NEX, Lincoln Logs and wooden railways. For the kid who takes things apart." },
-  "board-games": { label: "Board & Card Games", intro: "Family game night. Most need nothing but a table and someone to play with." },
-  outdoor: { label: "Outdoor & Active", intro: "Scooters, water blasters and backyard games. For burning energy before dinner." },
-  electronics: { label: "Electronic Toys", intro: "Toys that talk, beep and test reflexes, with no video games or apps required." },
-  vehicles: { label: "Vehicles & Ride-Ons", intro: "Hot Wheels, Tonka trucks, RC cars and ride-on jeeps." },
-  plush: { label: "Plush & Stuffed Animals", intro: "Beanie Babies, Care Bears, Furby and Elmo, for hugging and hauling around." },
-  collectibles: { label: "Collectibles & Cards", intro: "Pokémon, Magic, Pogs and more. Collecting, sorting and trading." },
-  creative: { label: "Arts & Crafts", intro: "Etch A Sketch, Play-Doh, Spirograph and Lite-Brite, for quiet afternoons." },
-  puzzles: { label: "Puzzles & Brain Teasers", intro: "Rubik's Cube and its cousins, for stubborn kids and their stubborn parents." },
-  preschool: { label: "Preschool & Baby", intro: "Fisher-Price, Playskool and Little Tikes basics for the littlest ones." },
+  "action-figures": { label: "Action figures", intro: "Heroes, villains and the vehicles they crash. For the kid who narrates everything out loud." },
+  dolls: { label: "Dolls", intro: "Barbie, American Girl, Cabbage Patch and Polly Pocket. Different sizes of pretend, from pocket worlds to a friend at the table." },
+  building: { label: "Building", intro: "LEGO, K'NEX, Lincoln Logs and wooden railways. Build it, knock it down, build it better." },
+  "board-games": { label: "Board and card games", intro: "Family game night, no charger required. This is where kids practice losing with people who love them." },
+  outdoor: { label: "Outdoor and active", intro: "Scooters, water blasters and backyard games. For burning it off before dinner." },
+  electronics: { label: "Electronic toys", intro: "Toys that talk, beep and test reflexes, without video games or apps. Louder than the rest of the shelf, so choose with your ears." },
+  vehicles: { label: "Vehicles and ride-ons", intro: "Hot Wheels, Tonka trucks, RC cars and ride-on jeeps. Floor, driveway or sandbox, something is going somewhere." },
+  plush: { label: "Plush", intro: "Care Bears, Beanie Babies, Furby and Elmo. Some are for hugging. Some have opinions." },
+  collectibles: { label: "Collectibles and cards", intro: "Pokémon, Magic, Pogs and more. Sorting and trading can be great; the urge to buy one more pack is real, so set the limit first." },
+  creative: { label: "Arts and crafts", intro: "Etch A Sketch, Play-Doh, Spirograph and Lite-Brite. For quiet afternoons and proud displays on the fridge." },
+  puzzles: { label: "Puzzles", intro: "Rubik's Cube and its cousins. For stubborn kids and the parents they got it from." },
+  preschool: { label: "Preschool and baby", intro: "Fisher-Price, Playskool and Little Tikes basics. Sturdy things for people who test everything by throwing it." },
 };
 export const DECADE_COPY: Record<string, { label: string; from: number; to: number; intro: string }> = {
-  "late-80s": { label: "Late 80s (1986–1989)", from: 1986, to: 1989, intro: "Cartoon heroes, big-haired dolls and chunky, colorful plastic." },
-  "90s": { label: "The 90s (1990–1999)", from: 1990, to: 1999, intro: "Turtles, Power Rangers, Beanie Babies and Pokémon cards." },
-  "early-2000s": { label: "Early 2000s (2000–2006)", from: 2000, to: 2006, intro: "Razor scooters, Bratz, Beyblade and Bionicle." },
+  "late-80s": { label: "Late 80s (1986–1989)", from: 1986, to: 1989, intro: "Cartoon heroes, big-haired dolls and plastic in colors you could see from space." },
+  "90s": { label: "The 90s (1990–1999)", from: 1990, to: 1999, intro: "Turtles, Power Rangers, Beanie Babies and Pokémon cards. Trade wisely." },
+  "early-2000s": { label: "Early 2000s (2000–2006)", from: 2000, to: 2006, intro: "Razor scooters, Bratz, Beyblade and Bionicle. Mind your ankles." },
 };
 
 // One page per age. 13 means 13 and up. Plain, general copy: no product claims.

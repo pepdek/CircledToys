@@ -10,7 +10,7 @@ import { Analytics } from "@/components/Analytics";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: "Circled Toys: Toys You Remember, Picked by Age", template: "%s | Circled Toys" },
-  description: "Toys and games from 1986–2006, sorted by your kid's age. Circle the ones you want and share the list with family.",
+  description: "Toys and games from 1986–2006 for today's kids. No video games or screen toys. Pick an age, circle favorites, send the list to family.",
 };
 export default function Root({ children }: { children: React.ReactNode }) {
   return (
@@ -36,7 +36,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <footer className="mt-12 bg-ink px-4 py-8 text-sm text-white [&_p[role=note]]:text-white">
           <div className="mx-auto max-w-7xl space-y-2">
             <Disclosure />
-            <p>No accounts and no sign-ups. Your circled list stays in your browser until you make a link for it. <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
+            <p>Made by a dad of three who&apos;d rather step on a LEGO than lose another afternoon to a screen. No accounts, no sign-ups. <Link href="/our-story" className="underline">Our story</Link> · <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
             <p className="text-white/70">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; Circled Toys is not affiliated with them.</p>
           </div>
         </footer>

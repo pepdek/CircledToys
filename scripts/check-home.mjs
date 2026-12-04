@@ -6,7 +6,7 @@ const bad = m => { console.error('home: ' + m); process.exit(1); };
 const text = s => s.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#x27;/g, "'").trim();
 const tags = t => [...html.matchAll(new RegExp(`<${t}[ >][^]*?</${t}>`, 'g'))].map(m => text(m[0]));
 if (tags('h1').length !== 1) bad(`${tags('h1').length} h1`);
-const h2s = tags('h2'), want = ['How old is your kid?', 'Start here', 'Walk the aisles', 'Names you know', 'By era'];
+const h2s = tags('h2'), want = ['How old is yours?', 'Start here', 'Some toys wait. We like those.', 'Walk the aisles', 'Names you know', 'By era'];
 if (JSON.stringify(h2s) !== JSON.stringify(want)) bad('h2s are ' + JSON.stringify(h2s));
 const aisles = [...html.matchAll(/data-aisle="([^"]+)"([^]*?)<\/ul>/g)];
 if (aisles.length !== 12) bad(`${aisles.length} aisles`);

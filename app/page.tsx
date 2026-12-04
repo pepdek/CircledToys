@@ -21,18 +21,26 @@ export default function Home() {
       {jsonLd({ "@context": "https://schema.org", "@type": "WebSite", name: "Circled Toys", url: SITE, potentialAction: { "@type": "SearchAction", target: `${SITE}/search?q={q}`, "query-input": "required name=q" } })}
       <section aria-labelledby="age" className="bg-sun px-6 py-12">
         <h1 className="max-w-4xl text-4xl font-black leading-none tracking-tight sm:text-6xl">The toys you circled. For the kid you&apos;ve got now.</h1>
-        <p className="mt-4 max-w-2xl text-lg">{toys.length} toys and games from 1986–2006, sorted by how old your kid is.</p>
-        <h2 id="age" className="mt-6 text-2xl font-black">How old is your kid?</h2>
+        <p className="mt-4 max-w-2xl text-lg">You got the floor, the box of bricks and the long afternoon. Your kid can have that too.</p>
+        <p className="mt-2 max-w-2xl">{toys.length} toys and games from 1986 to 2006. No video games, no handheld screens, no virtual pets.</p>
+        <h2 id="age" className="mt-6 text-2xl font-black">How old is yours?</h2>
         <AgePicker className="mt-3" />
       </section>
       <p className="my-6 font-marker text-2xl text-brand">Circle what you want. Then send the list to Grandma.</p>
       {start.length > 0 && (
         <section aria-labelledby="start" className="mb-10">
           <h2 id="start" className={h2}>Start here</h2>
+          <p className="mb-3">Four that need no explaining. You&apos;ll remember the rules before you open the box.</p>
           <div className="mb-3"><Disclosure short /></div>
           <ul className={GRID}>{light(start).map(t => <Card key={t.slug} t={t} />)}</ul>
         </section>
       )}
+      <section aria-labelledby="why" className="mb-10 max-w-2xl">
+        <h2 id="why" className={h2}>Some toys wait. We like those.</h2>
+        <p className="mb-3">A box of bricks doesn&apos;t buzz. A board game doesn&apos;t keep a streak. Lite-Brite has never once sent a reminder.</p>
+        <p className="mb-4">You already know which side of childhood you want more of. The hard part is finding something good enough to compete. Start with what held your attention, then pick for the kid in front of you.</p>
+        <Link href="/our-story" className="inline-flex min-h-12 items-center rounded-md bg-accent px-5 font-extrabold text-white">Read why a dad of three built this</Link>
+      </section>
       <section aria-labelledby="aisles" className="mb-10">
         <h2 id="aisles" className={h2}>Walk the aisles</h2>
         {aisles.map(a => (
@@ -44,6 +52,7 @@ export default function Home() {
       </section>
       <section aria-labelledby="names" className="mb-10">
         <h2 id="names" className={h2}>Names you know</h2>
+        <p className="mb-3">The logos you could spot from across the toy aisle.</p>
         <ul className="flex flex-wrap gap-2">{names.map(([t, l]) => <li key={t}><Link href={`/search?q=${t}`} className="inline-flex min-h-11 items-center rounded-full border-2 border-ink/20 px-4 font-semibold capitalize">{l}</Link></li>)}</ul>
       </section>
       <section aria-labelledby="era" className="mb-8">

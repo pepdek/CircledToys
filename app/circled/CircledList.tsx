@@ -42,16 +42,17 @@ export function CircledList({ items }: { items: Light[] }) {
     <>
       <section className="mb-6 bg-sun px-6 py-8">
         <h1 className="text-3xl font-black tracking-tight sm:text-5xl">My circled page</h1>
-        <p className="mt-2 text-lg">No account needed. {list.length} {list.length === 1 ? "toy" : "toys"}.</p>
+        <p className="mt-2 text-lg">The catalog and the red marker, minus the newsprint. No account needed.</p>
+        <p className="text-sm font-semibold">{list.length} {list.length === 1 ? "toy" : "toys"}</p>
         {link ? (
           <div className="mt-4">
             <p className="font-semibold">Your short link. It updates as you circle.</p>
             <p className="my-2 flex flex-wrap items-center gap-3">
               <button type="button" onClick={copy} data-testid="short-link" aria-label={`Copy ${link.replace(/^https?:\/\//, "")}`} className="break-all rounded-md border-2 border-ink bg-white px-3 py-2 text-left text-lg font-extrabold">{link.replace(/^https?:\/\//, "")}</button>
               <button type="button" onClick={copy} className={button}>Copy link</button>
-              {canShare && <button type="button" onClick={send} className={button}>Send it</button>}
+              {canShare && <button type="button" onClick={send} className={button}>Send to family</button>}
             </p>
-            <p className="max-w-xl text-sm">Family can claim toys with a green stamp. You won’t see the stamps, so no peeking at their phones.</p>
+            <p className="max-w-xl text-sm">Send it to whoever asks &ldquo;what do they want?&rdquo; They can claim a toy with a green stamp.</p>
           </div>
         ) : list.length > 0 && (busy
           ? <p className="mt-4 font-semibold" role="status">Making your link…</p>
@@ -59,7 +60,7 @@ export function CircledList({ items }: { items: Light[] }) {
         <p aria-live="polite" role="status" className="mt-3 min-h-6 font-semibold">{note}</p>
       </section>
       {list.length ? <ul className={GRID}>{list.map(t => <Card key={t.slug} t={t} />)}</ul>
-        : <p className="text-lg">Nothing circled yet. <Link href="/" className="font-extrabold text-accent underline">Go circle something.</Link></p>}
+        : <p className="text-lg">Nothing circled yet. Your younger self would be appalled. <Link href="/" className="font-extrabold text-accent underline">Go circle something.</Link></p>}
     </>
   );
 }

@@ -55,14 +55,14 @@ export function SharedList({ items }: { items: Light[] }) {
   if (data === undefined) return error
     ? banner("That didn't load.", "Check your connection.", <button onClick={() => refresh(id)} className="mt-4 min-h-12 rounded-md bg-accent px-5 font-extrabold text-white">Try again</button>)
     : <p className="text-lg" role="status">Opening the list…</p>;
-  if (data === null) return banner("We can't find that list.", "Check the link, or ask whoever sent it to send it again.", own);
+  if (data === null) return banner("We can't find that list.", "Ask whoever sent it to send it again.", own);
 
   const list = data.toys.map(s => items.find(t => t.slug === s)).filter((t): t is Light => !!t);
   return (
     <>
       {data.owner
-        ? banner("This is your list.", "Claims are hidden here so the surprise holds. Send the link to family and they'll see what's taken.", <Link href="/circled" className="mt-4 inline-flex min-h-12 items-center rounded-md bg-accent px-5 font-extrabold text-white">Edit my circled page</Link>)
-        : banner("Here’s what got circled.", "Pick one and tap “I’ve got this one.” It gets a green stamp so nobody buys it twice. The person who made the list can't see the stamps.", own)}
+        ? banner("This is your list.", "Claims are hidden here so the surprise holds.", <Link href="/circled" className="mt-4 inline-flex min-h-12 items-center rounded-md bg-accent px-5 font-extrabold text-white">Edit my circled page</Link>)
+        : banner("Here's what got circled.", "Pick one and tap \"I've got this one\" so nobody buys it twice. Then enjoy being the favorite.", own)}
       <p aria-live="polite" className="mb-4 min-h-6 font-extrabold text-[#0f7a3d]">{note}</p>
       <ul className={`${GRID} overflow-x-clip`}>
         {list.map(t => {
