@@ -55,6 +55,7 @@ export default function Home() {
         <p className="mb-3">The logos you could spot from across the toy aisle.</p>
         <ul className="flex flex-wrap gap-2">{names.map(([t, l]) => <li key={t}><Link href={`/search?q=${t}`} className="inline-flex min-h-11 items-center rounded-full border-2 border-ink/20 px-4 font-semibold capitalize">{l}</Link></li>)}</ul>
       </section>
+      <p className="mb-8 font-semibold"><Link href="/toys-to-skip" className="underline">Toys to skip</Link></p>
       <section aria-labelledby="era" className="mb-8">
         <h2 id="era" className={h2}>By era</h2>
         <ul className="grid gap-3 sm:grid-cols-3">
