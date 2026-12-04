@@ -8,6 +8,6 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 @keyframes thunk{from{opacity:0;transform:scale(1.8) rotate(-4deg)}to{opacity:1;transform:rotate(-11deg)}}
 @keyframes draw{from{opacity:0;transform:scale(1.12) rotate(-3deg)}to{opacity:1;transform:none}}
 /* Aisle sign: two cords hold the plate up. */
-.aisle{position:relative;margin-top:2.75rem;margin-bottom:1rem}
-.aisle::before,.aisle::after{content:"";position:absolute;top:-1.75rem;width:4px;height:1.75rem;background:var(--color-ink)}
+.aisle{position:relative;margin-top:2.25rem;margin-bottom:.75rem}
+.aisle::before,.aisle::after{content:"";position:absolute;top:-1.25rem;width:4px;height:1.25rem;background:var(--color-ink)}
 .aisle::before{left:12%}.aisle::after{right:12%}

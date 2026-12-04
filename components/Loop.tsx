@@ -7,5 +7,5 @@ export function Loop({ width = 6, draw = false }: { width?: number; draw?: boole
   );
 }
 export function Logo() {
-  return <span className="relative inline-block px-4 py-2 text-3xl font-black leading-none tracking-tighter">circled<Loop width={4} /></span>;
+  return <span className="relative inline-block px-2.5 py-1.5 text-xl font-black sm:px-4 sm:py-2 sm:text-3xl leading-none tracking-tighter">circled<Loop width={4} /></span>;
 }

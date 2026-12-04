@@ -3,6 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 import { Disclosure } from "@/components/Disclosure";
 import { HeaderList } from "@/components/HeaderList";
+import { NavMenu } from "@/components/NavMenu";
 import { Logo } from "@/components/Loop";
 import { SITE } from "@/lib/catalog";
 import { OG } from "@/lib/meta";
@@ -25,20 +26,21 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <Analytics />
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:bg-white focus:p-2">Skip to content</a>
         <header className="border-b-[3px] border-ink bg-white">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-            <Link href="/" aria-label="Circled Toys home"><Logo /></Link>
-            <nav aria-label="Main" className="flex flex-wrap gap-4 font-extrabold">
+          <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-2 sm:flex-wrap sm:gap-x-6 sm:gap-y-2 sm:px-4 sm:py-3">
+            <Link href="/" aria-label="Circled Toys home" className="flex min-h-11 flex-none items-center"><Logo /></Link>
+            <nav aria-label="Main" className="hidden flex-wrap gap-4 font-extrabold sm:flex">
               <Link href="/browse">Shop by age</Link><Link href="/how-we-choose">How we pick</Link>
             </nav>
-            <form action="/search" role="search" className="order-last w-full sm:order-none sm:ml-auto sm:w-auto"><label className="sr-only" htmlFor="hq">Search toys</label><input id="hq" name="q" type="search" placeholder="Search toys…" className="min-h-11 w-full rounded-md border-2 border-ink/30 px-3" /></form>
+            <form action="/search" role="search" className="min-w-0 flex-1 sm:ml-auto sm:w-auto sm:flex-none"><label className="sr-only" htmlFor="hq">Search toys</label><input id="hq" name="q" type="search" placeholder="Search…" className="min-h-11 w-full min-w-0 rounded-md border-2 border-ink/30 px-3" /></form>
             <HeaderList />
+            <NavMenu />
           </div>
         </header>
         <main id="main" className="mx-auto max-w-7xl px-4 py-6">{children}</main>
         <footer className="mt-12 bg-ink px-4 py-8 text-sm text-white [&_p[role=note]]:text-white">
           <div className="mx-auto max-w-7xl space-y-2">
             <Disclosure />
-            <p>Made by a dad of three who&apos;d rather step on a LEGO than lose another afternoon to a screen. No accounts, no sign-ups. <Link href="/our-story" className="underline">Our story</Link> · <Link href="/how-we-choose" className="underline">How we pick</Link> · <Link href="/browse" className="underline">All pages</Link></p>
+            <p>Made by a dad of three who&apos;d rather step on a LEGO than lose another afternoon to a screen. No accounts, no sign-ups. <Link href="/our-story" className="inline-flex min-h-11 items-center underline">Our story</Link> · <Link href="/how-we-choose" className="inline-flex min-h-11 items-center underline">How we pick</Link> · <Link href="/browse" className="inline-flex min-h-11 items-center underline">All pages</Link></p>
             <p className="text-white/70">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; Circled Toys is not affiliated with them.</p>
           </div>
         </footer>
