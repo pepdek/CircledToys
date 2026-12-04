@@ -118,10 +118,6 @@ Each intro says what the page is for and helps a parent choose. Page headings ca
 
 We pick toys and games from 1986 to 2006 that mattered at the time: the headliners and the supporting cast. We leave out video games, handheld screen games and virtual pets. Our age ranges are a starting point, and the label on the actual product wins.
 
-### Then vs. now intro
-
-You remember it one way. Here's what you can buy today: what changed, what breaks, and whether to buy new, buy used or skip.
-
 ### Footer sign-off
 
 Made by a dad of three who'd rather step on a LEGO than lose another afternoon to a screen. No accounts, no sign-ups.
