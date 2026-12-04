@@ -1,5 +1,5 @@
-import { meta } from "@/lib/meta";
-export const metadata = meta("How We Pick", "How Circled Toys picks toys, what we leave out and what to check before buying used.", "/how-we-choose");
+import { pageMeta } from "@/lib/seo-copy";
+export const metadata = pageMeta("/how-we-choose");
 export default function About() {
   return (
     <article className="max-w-2xl space-y-4 text-[17px] leading-relaxed">

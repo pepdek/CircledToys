@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const g = find((await params).slug);
   if (!g) return {};
   const l = BAND_COPY[g.a].label;
-  return meta(`${g.y} Toys for ${l}: ${g.items.length} Picks`, `${g.items.length} toys from ${g.y} for ${l.toLowerCase()}, led by ${g.items.slice(0, 2).map(t => t.name).join(" and ")}.`, `/guides/${guideSlug(g.y, g.a)}`, false);
+  return meta(`${g.y} Popular Toys for ${l}`, `${g.items.length} toys from ${g.y} for ${l.toLowerCase()}, led by ${g.items.slice(0, 2).map(t => t.name).join(" and ")}.`, `/guides/${guideSlug(g.y, g.a)}`, false);
 }
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const g = find((await params).slug);

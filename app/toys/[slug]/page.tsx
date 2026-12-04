@@ -8,13 +8,16 @@ import { SITE, ageLabel, amazonUrl, bySlug, decadeOf, ebayUrl, guideSlug, guides
 import { BAND_COPY, CAT_COPY, DECADE_COPY } from "@/lib/copy";
 import { ageName, targetAges } from "@/lib/age";
 import { meta } from "@/lib/meta";
+import { toyCopy } from "@/lib/seo-copy";
 import { stories } from "@/lib/stories";
 import { toyIndexable } from "@/lib/seo";
 export const dynamicParams = false;
 export const generateStaticParams = () => toys.map(t => ({ slug: t.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const t = bySlug((await params).slug);
-  return t ? meta(`${t.name} (${yearLabel(t)})`, `${t.blurb} From ${yearLabel(t)}, ages ${ageLabel(t)}.`, `/toys/${t.slug}`, toyIndexable(t.slug)) : {};
+  if (!t) return {};
+  const { title, description } = toyCopy(t, stories.get(t.slug));
+  return meta(title, description, `/toys/${t.slug}`, toyIndexable(t.slug));
 }
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const t = bySlug((await params).slug);

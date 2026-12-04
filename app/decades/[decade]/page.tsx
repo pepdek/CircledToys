@@ -3,11 +3,13 @@ import { Listing } from "@/components/Listing";
 import { DECADES, YEARS, inDecade } from "@/lib/catalog";
 import { DECADE_COPY } from "@/lib/copy";
 import { meta } from "@/lib/meta";
+import { decadeCopy } from "@/lib/seo-copy";
 import { describe } from "@/lib/stats";
 export const generateStaticParams = () => DECADES.map(decade => ({ decade }));
 export async function generateMetadata({ params }: { params: Promise<{ decade: string }> }) {
-  const d = (await params).decade, x = DECADE_COPY[d];
-  return meta(`${x?.label} Toys: ${inDecade(d).length} to Circle`, `${x?.intro.split(". ")[0]}. Browse ${inDecade(d).length} toys, sorted for parents shopping today.`, `/decades/${d}`, false);
+  const d = (await params).decade;
+  const { title, description } = decadeCopy(d, inDecade(d).length);
+  return meta(title, description, `/decades/${d}`, false);
 }
 export default async function Page({ params }: { params: Promise<{ decade: string }> }) {
   const d = (await params).decade, x = DECADE_COPY[d];

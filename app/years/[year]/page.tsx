@@ -3,11 +3,13 @@ import { Listing } from "@/components/Listing";
 import { YEARS, decadeOf, guideSlug, guides, inYear } from "@/lib/catalog";
 import { BAND_COPY, DECADE_COPY, YEAR_COPY } from "@/lib/copy";
 import { meta } from "@/lib/meta";
+import { yearCopy } from "@/lib/seo-copy";
 import { describe } from "@/lib/stats";
 export const generateStaticParams = () => YEARS.map(y => ({ year: String(y) }));
 export async function generateMetadata({ params }: { params: Promise<{ year: string }> }) {
   const y = +(await params).year;
-  return meta(`Toys from ${y}: ${inYear(y).length} to Circle`, `${inYear(y).length} toys from ${y}. ${YEAR_COPY[y]?.split(". ")[0]}.`, `/years/${y}`, false);
+  const { title, description } = yearCopy(y, inYear(y).length);
+  return meta(title, description, `/years/${y}`, false);
 }
 export default async function Page({ params }: { params: Promise<{ year: string }> }) {
   const y = +(await params).year;

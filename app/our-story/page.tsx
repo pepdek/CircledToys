@@ -1,5 +1,5 @@
-import { meta } from "@/lib/meta";
-export const metadata = meta("Why a Dad of Three Built Circled Toys", "Circle what you want. Then go play.", "/our-story");
+import { pageMeta } from "@/lib/seo-copy";
+export const metadata = pageMeta("/our-story");
 export default function Story() {
   return (
     <article className="max-w-2xl space-y-4 text-[17px] leading-relaxed">

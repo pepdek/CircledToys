@@ -7,12 +7,15 @@ import { SHELF, SHELF_BOX } from "@/components/Card";
 import { jsonLd } from "@/components/Listing";
 import { CATS, DECADES, SITE, YEARS, bySlug, inCat, light, toys, topTags, type Toy } from "@/lib/catalog";
 import { CAT_COPY, DECADE_COPY } from "@/lib/copy";
+import { homeMeta } from "@/lib/meta";
+import { mainCopy } from "@/lib/seo-copy";
 // Hand-picked opener. Slugs that leave the catalog are skipped.
 const START = ["bop-it", "operation", "clue", "lite-brite"];
 const PER_AISLE = 4;
 const h2 = "mb-3 text-2xl font-black";
 // A sideways shelf on phones needs to be keyboard reachable: a focusable, labelled scroll region.
 const Shelf = ({ label, children }: { label: string; children: React.ReactNode }) => <div role="region" aria-label={label} tabIndex={0} className={SHELF_BOX}><ul className={SHELF}>{children}</ul></div>;
+export const metadata = homeMeta(mainCopy("/").title, mainCopy("/").description);
 export default function Home() {
   const start = START.map(bySlug).filter((t): t is Toy => !!t);
   const names = topTags(12).map(({ tag }) => [tag, tag.replace(/-/g, " ")] as [string, string]);

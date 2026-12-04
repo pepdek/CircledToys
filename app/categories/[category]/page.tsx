@@ -3,11 +3,13 @@ import { Listing } from "@/components/Listing";
 import { CATS, DECADES, inCat } from "@/lib/catalog";
 import { CAT_COPY, DECADE_COPY } from "@/lib/copy";
 import { meta } from "@/lib/meta";
+import { catCopy } from "@/lib/seo-copy";
 import { describe } from "@/lib/stats";
 export const generateStaticParams = () => CATS.map(category => ({ category }));
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }) {
-  const c = (await params).category, x = CAT_COPY[c];
-  return meta(`${x?.label} from 1986–2006`, `${inCat(c).length} ${x?.label.toLowerCase()} from 1986–2006. ${x?.intro.split(". ")[0]}.`, `/categories/${c}`);
+  const c = (await params).category;
+  const { title, description } = catCopy(c, inCat(c).length);
+  return meta(title, description, `/categories/${c}`);
 }
 export default async function Page({ params }: { params: Promise<{ category: string }> }) {
   const c = (await params).category;

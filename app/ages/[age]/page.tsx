@@ -6,13 +6,14 @@ import { AGE_COPY, CAT_COPY } from "@/lib/copy";
 import { byAge } from "@/lib/age";
 import { meta } from "@/lib/meta";
 import { ageIndexable } from "@/lib/seo";
+import { ageCopy } from "@/lib/seo-copy";
 export const dynamicParams = false;
 export const generateStaticParams = () => AGES.map(age => ({ age }));
 export async function generateMetadata({ params }: { params: Promise<{ age: string }> }) {
   const a = (await params).age;
   if (!AGE_COPY[a]) return {};
-  const { target, also } = byAge(toys, +a);
-  return meta(`Toys for ${AGE_COPY[a].label}`, `${target.length} toys right on target for ${AGE_COPY[a].label}, plus ${also.length} more that work. ${AGE_COPY[a].intro.split(". ")[0]}.`, `/ages/${a}`, ageIndexable(+a));
+  const { title, description } = ageCopy(a);
+  return meta(title, description, `/ages/${a}`, ageIndexable(+a));
 }
 export default async function Page({ params }: { params: Promise<{ age: string }> }) {
   const a = (await params).age;
