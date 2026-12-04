@@ -2,6 +2,7 @@
 
 One per toy. Copy this block, fill it in on your phone, then turn it into `data/verdicts/<slug>.json`.
 Rules: kids' ages only, never names or faces. No prices. If you did not see it, do not write it.
+A tested verdict (`level: "tested"`) replaces the researched one for the same toy: put the finished file in `data/verdicts/<slug>.json` over the researched one. Fields and rules are in the README.
 
 **Toy:** ______________________  **slug:** ______________________  **Date:** ____________
 
@@ -25,7 +26,7 @@ Rules: kids' ages only, never names or faces. No prices. If you did not see it, 
 | | |
 | | |
 
-## 4. If buying used: what to check
+## 4. If buying used: what to check (`used_checks`)
 (Only what you actually found out. Source each one.)
 - ______________________
 - ______________________

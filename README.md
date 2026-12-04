@@ -24,9 +24,12 @@ See `docs/niche-research.md` and `docs/url-matrix.md`.
 `netlify/functions/lists.mts` stores short links and claims in Netlify Blobs. Deploy through Git or `netlify deploy --build`; dragging the `out` folder into Netlify leaves the function behind. Short links only work on Netlify, not under `next dev`.
 
 ## Then vs. now verdicts
-One file per toy: `data/verdicts/<slug>.json`. `npm run catalog` validates them and writes `data/verdicts.json`, published ones only.
-Fields: `status` (draft|published), `verdict` (new|used|skip), `one_line`, `then`, `now`, optional `edition`, `changed[]`, `breaks[]`, `check_used[]` (each `{text, source}`, source is `{"type":"inspection","on":"YYYY-MM-DD"}` or `{"type":"url","url":"https://..."}`), optional `week_test` (`kids`, `ages[]`, `days`, `result`, `note`), `instead[]` (slugs, required for skip), `checked_on`.
-A published verdict with a missing source, unknown slug or bad field fails the build. Drafts never ship. With no published verdicts the site is unchanged and `/verdicts` is not built. Test sheet: `docs/verdict-worksheet.md`.
+One file per toy: `data/verdicts/<slug>.json`, published only. Drafts live in `drafts/verdicts/` (gitignored, never built); a draft inside `data/verdicts/` fails the build. Validate drafts with `node scripts/build-verdicts.mjs --check drafts/verdicts`.
+- `level`: `researched` (desk research, labelled "Researched with AI, checked by us. Not hands-on tested.", no Review markup) or `tested` (has `week_test`, gets Review markup). A tested file replaces a researched one.
+- Fields: `status`, `level`, `verdict` (new|used|skip), `one_line`, `then`, `now`, optional `edition`, `then_sources`, `now_sources` (required when researched), and the claim lists `changed[]`, `breaks[]`, `works[]`, `used_checks[]`, `recalls[]`, `owners_say[]` (+`sentiment` good|bad), plus `instead[]` (required for skip), `checked_on`, `week_test` (tested only).
+- Every claim is `{ text, edition, sources: [{type:"url", url}] }`. `edition` says which version it applies to, so a remake's problem is not pinned on the original. `owners_say` needs 3 sources on different sites, never Amazon; with fewer, leave it out. A recall check that finds nothing is a `recalls` item with `found: false` and a CPSC source.
+- Researched copy is third person, in our own words: no first person, ratings, quotes or test claims. `checked_on` older than six months warns at build and shows "may be out of date".
+- Checks: `node scripts/check-verdicts.mjs` (validator against broken fixtures). Test sheet: `docs/verdict-worksheet.md`.
 
 ## Indexing and analytics
 - Indexable: home, `/how-we-choose`, `/ages/*`, `/categories/*`, the first 50 toys in the catalog, toys with a published verdict, `/verdicts`. Everything else is `noindex,follow` and not in the sitemap. The rule lives in `lib/seo.ts`; pass `false` as the last argument of `meta()` to noindex a page, and keep `app/sitemap.ts` in step.

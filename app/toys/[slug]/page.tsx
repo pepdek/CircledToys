@@ -9,10 +9,10 @@ import { BAND_COPY, CAT_COPY, DECADE_COPY } from "@/lib/copy";
 import { ageName, targetAges } from "@/lib/age";
 import { meta } from "@/lib/meta";
 import { VerdictLabel } from "@/components/Verdict";
-import { Claims, ThenNow, WeekTest, checkedOn } from "@/components/VerdictBody";
+import { Claims, Owners, Provenance, Recalls, ThenNow, WeekTest } from "@/components/VerdictBody";
 import { toyIndexable } from "@/lib/seo";
 import { VERDICT_LABEL, verdictOf, type VerdictData } from "@/lib/verdicts";
-// Product markup only where we publish a verdict: an editorial review with pros and cons, and no rating, because we don't score toys.
+// Product markup only on tested verdicts: an editorial review with pros and cons, and no rating, because we don't score toys. Researched verdicts get none.
 const notes = (c?: { text: string }[]) => c?.length ? { "@type": "ItemList", itemListElement: c.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.text })) } : undefined;
 const reviewLd = (t: NonNullable<ReturnType<typeof bySlug>>, v: VerdictData) => ({
   "@context": "https://schema.org", "@type": "Product", name: t.name, description: t.blurb, category: CAT_COPY[t.cats[0]].label, url: `${SITE}/toys/${t.slug}`,
@@ -38,7 +38,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return (
     <article>
       {jsonLd(crumbsLd(crumbs))}
-      {v && jsonLd(reviewLd(t, v))}
+      {v?.level === "tested" && jsonLd(reviewLd(t, v))}
       <Crumbs c={crumbs} />
       {v && <div className="mb-5 mt-3"><VerdictLabel v={v.verdict} /></div>}
       <h1 className="text-3xl font-extrabold">{t.name}</h1>
@@ -52,7 +52,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <dt className="font-semibold">Brand / line</dt><dd>{t.tags.map(x => <Link key={x} className="mr-2 underline" href={`/search?q=${x}`}>{x.replace(/-/g, " ")}</Link>)}</dd>
       </dl>
       <div className="mt-6"><CircleButton slug={t.slug} name={t.name} /></div>
-      {v && <><ThenNow v={v} year={yearLabel(t)} /><Claims title="What works" items={v.works} /><Claims title="What changed" items={v.changed} /><Claims title="What breaks" items={v.breaks} /><WeekTest v={v} />{checkedOn(v)}</>}
+      {v && <><ThenNow v={v} year={yearLabel(t)} /><Claims title="What works" items={v.works} /><Claims title="What changed" items={v.changed} /><Claims title="What breaks" items={v.breaks} /><Owners items={v.owners_say} /><Recalls items={v.recalls} checked={v.checked_on} /><WeekTest v={v} /><Provenance v={v} /></>}
       {skip ? (
         <>
           <h2 className="mt-8 mb-3 text-xl font-extrabold">Get this instead</h2>
@@ -61,7 +61,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </>
       ) : (
         <>
-          {v?.verdict === "used" && <Claims title="What to check on a used one" items={v.check_used} />}
+          {v?.verdict === "used" && <Claims title="What to check on a used one" items={v.used_checks} />}
           <p className="mt-4 flex flex-wrap gap-3">
             <a href={amazon ? amazonUrl(t) : ebayUrl(t)} data-toy={t.slug} data-place="toy-primary" target="_blank" rel="sponsored nofollow noopener" className="rounded-lg bg-brand px-5 py-3 font-bold text-white">{amazon ? "Check price on Amazon" : "Find a used one on eBay"}</a>
             <a href={amazon ? ebayUrl(t) : amazonUrl(t)} data-toy={t.slug} data-place="toy-secondary" target="_blank" rel="sponsored nofollow noopener" className="rounded-lg border-2 border-ink px-5 py-3 font-bold">{amazon ? "Search used on eBay" : "Look for new editions on Amazon"}</a>

@@ -6,7 +6,7 @@ import { verdicts } from "@/lib/verdicts";
 export const metadata = meta("Then vs. now: buy new, buy used or skip", "Toys we tested against the ones you remember. Each gets a verdict: buy new, buy used or skip.", "/verdicts");
 export default function Page() {
   if (!verdicts.length) notFound(); // no verdicts, no page
-  const items = verdicts.flatMap(v => { const t = bySlug(v.slug); return t ? [{ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), minAge: t.minAge, maxAge: t.maxAge, v: v.verdict, line: v.one_line, checked: v.checked_on }] : []; });
+  const items = verdicts.flatMap(v => { const t = bySlug(v.slug); return t ? [{ slug: t.slug, name: t.name, year: t.year, ages: ageLabel(t), minAge: t.minAge, maxAge: t.maxAge, v: v.verdict, level: v.level, line: v.one_line, checked: v.checked_on }] : []; });
   return (
     <>
       <h1 className="text-3xl font-extrabold">Then vs. now</h1>
