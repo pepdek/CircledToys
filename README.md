@@ -9,7 +9,7 @@ cp .env.example .env.local      # set AMAZON_ASSOCIATES_TAG (and NEXT_PUBLIC_SIT
 npm run dev
 npm run build && npm start
 ```
-`AMAZON_ASSOCIATES_TAG` is read at **build time** (pages are static), so set it in Vercel project env vars and redeploy to change it.
+`AMAZON_ASSOCIATES_TAG` and `EBAY_CAMPAIGN_ID` (eBay Partner Network; unset means plain eBay links) are read at **build time** (pages are static), so set it in Vercel project env vars and redeploy to change it.
 
 ## Catalog
 - Video games, screen handhelds and virtual pets are excluded at build time (`SCREEN` in `scripts/build-catalog.mjs`).

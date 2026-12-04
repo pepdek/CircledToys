@@ -11,7 +11,7 @@ export default function Story() {
       <p>A toy won&apos;t fix that on its own. But &ldquo;put the screen away&rdquo; works better when something good is waiting.</p>
       <p>So this is our contribution. It&apos;s a shelf of toys and games from 1986 to 2006, the years many of today&apos;s parents were doing the circling. We left out video games, handheld screen games and virtual pets.</p>
       <p>Not every old toy was a quiet one. Some talk, some beep, and some were made to be collected. Nostalgia doesn&apos;t get a free pass, so read before you buy.</p>
-      <p>I&apos;m not a child psychologist. I&apos;m a dad trying to put better things within reach. When you buy through our Amazon links we earn a commission, at no extra cost to you.</p>
+      <p>I&apos;m not a child psychologist. I&apos;m a dad trying to put better things within reach. When you buy through our Amazon and eBay links we earn a commission, at no extra cost to you.</p>
       <p>Circle what you want. Then go play.</p>
       <p className="font-marker text-2xl">Pep</p>
     </article>

@@ -34,7 +34,12 @@ export const amazonUrl = (t: Toy) => {
   const base = t.asin ? `https://www.amazon.com/dp/${t.asin}` : `https://www.amazon.com/s?k=${q(t.name)}`;
   return tag() ? `${base}${base.includes("?") ? "&" : "?"}tag=${tag()}` : base;
 };
-export const ebayUrl = (t: Toy) => `https://www.ebay.com/sch/i.html?_nkw=${q(t.name)}`;
+// eBay Partner Network (US): https://developer.ebay.com/api-docs/buy/static/ref-epn-link.html. No campaign ID set: plain link.
+const epn = () => process.env.EBAY_CAMPAIGN_ID;
+export const ebayUrl = (t: Toy) => {
+  const base = `https://www.ebay.com/sch/i.html?_nkw=${q(t.name)}`;
+  return epn() ? `${base}&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=${epn()}&toolid=10001` : base;
+};
 export const toyHref = (t: Toy) => (t.link === "ebay" ? ebayUrl(t) : amazonUrl(t));
 export const source = (t: Toy) => (t.link === "ebay" ? "eBay" : "Amazon");
 export type Light = { slug: string; name: string; year: number; ages: string; minAge: number; maxAge: number; cats: string[]; blurb: string; href: string; source: string; q: string; decade: string };
