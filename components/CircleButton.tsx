@@ -1,10 +1,10 @@
 "use client";
 import { toggle, useCircled } from "@/lib/circled";
 import { useLayoutEffect, useRef, useState } from "react";
-export function CircleButton({ slug, name }: { slug: string; name: string }) {
+export function CircleButton({ slug, name, big = false }: { slug: string; name: string; big?: boolean }) {
   const on = useCircled().includes(slug);
   return (
-    <button type="button" aria-pressed={on} onClick={() => toggle(slug)} className={`relative min-h-11 rounded-md border-2 border-brand px-5 sm:min-h-12 font-extrabold ${on ? "bg-brand text-white" : "bg-white text-[#b01f15]"}`}>
+    <button type="button" aria-pressed={on} onClick={() => toggle(slug)} className={`relative rounded-md border-2 border-brand px-5 font-extrabold ${big ? "min-h-14 w-full text-xl sm:w-auto sm:px-12" : "min-h-11 sm:min-h-12"} ${on === big ? "bg-white text-[#b01f15]" : "bg-brand text-white"}`}>
       {on ? "Circled" : "Circle it"}<span className="sr-only"> {name}</span>
     </button>
   );
