@@ -6,7 +6,7 @@ export function Card({ t, as: H = "h3", shelf = false }: { t: Light; as?: "h3" |
   return (
     <li className={`flex flex-col gap-2 bg-white p-4 sm:gap-3 sm:p-5 ${shelf ? "w-[min(78vw,20rem)] flex-none snap-start sm:w-auto" : ""}`}>
       <p className="flex items-center gap-2 text-sm font-extrabold"><span className="bg-sun px-2 py-1">Ages {t.ages}</span><span className="text-ink/70">{t.year}</span></p>
-      <H className="text-xl font-black leading-tight"><span className="relative inline-block px-1 py-1"><Link href={`/toys/${t.slug}`} className="hover:underline">{t.name}</Link><CircleMark slug={t.slug} /></span></H>
+      <H className="text-xl font-black leading-tight"><span className="relative inline-block"><Link href={`/toys/${t.slug}`} className="hover:underline">{t.name}</Link><CircleMark slug={t.slug} /></span></H>
       <p className="flex-1 text-[15px] leading-snug text-ink/80">{t.blurb}</p>
       <CircleButton slug={t.slug} name={t.name} />
       <a href={t.href} data-toy={t.slug} data-place="grid" target="_blank" rel="sponsored nofollow noopener" className="flex min-h-11 items-center justify-center font-semibold text-accent underline">

@@ -25,7 +25,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <article>
       {jsonLd(crumbsLd(crumbs))}
       <Crumbs c={crumbs} />
-      <h1 className="text-3xl font-extrabold"><span className="relative inline-block px-1 py-1">{t.name}<CircleMark slug={t.slug} /></span></h1>
+      <h1 className="text-3xl font-extrabold"><span className="relative inline-block">{t.name}<CircleMark slug={t.slug} /></span></h1>
       <p className="mt-2 text-ink/70">Ages {ageLabel(t)} · From {yearLabel(t)}</p>
       <p className="mt-4 max-w-2xl text-lg">{t.blurb}</p>
       <dl className="mt-4 grid max-w-xl grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">

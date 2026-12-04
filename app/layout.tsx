@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { Disclosure } from "@/components/Disclosure";
 import { HeaderList } from "@/components/HeaderList";
 import { NavMenu } from "@/components/NavMenu";
+import { CircledBar } from "@/components/CircledBar";
 import { Logo } from "@/components/Loop";
 import { SITE } from "@/lib/catalog";
 import { OG } from "@/lib/meta";
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: "Circled Toys", type: "website", images: [OG] },
   twitter: { card: "summary_large_image", images: [OG.url] },
 };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" }; // cover: lets the bottom bar use the iPhone safe-area inset
 export default function Root({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
@@ -22,7 +24,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Permanent+Marker&display=swap" />
       </head>
-      <body>
+      <body className="flex min-h-dvh flex-col">
         <Analytics />
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:bg-white focus:p-2">Skip to content</a>
         <header className="border-b-[3px] border-ink bg-white">
@@ -36,7 +38,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
             <NavMenu />
           </div>
         </header>
-        <main id="main" className="mx-auto max-w-7xl px-4 py-6">{children}</main>
+        <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 py-6">{children}</main>
         <footer className="mt-12 bg-ink px-4 py-8 text-sm text-white [&_p[role=note]]:text-white">
           <div className="mx-auto max-w-7xl space-y-2">
             <Disclosure />
@@ -44,6 +46,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
             <p className="text-white/70">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. All product names are trademarks of their owners; Circled Toys is not affiliated with them.</p>
           </div>
         </footer>
+        <CircledBar />
       </body>
     </html>
   );
