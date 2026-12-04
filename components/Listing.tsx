@@ -14,7 +14,7 @@ export function Crumbs({ c }: { c: Crumb[] }) {
     </nav>
   );
 }
-export function Listing({ h1, intro, items, crumbs, links = [], also, age }: { h1: string; intro: string[]; items: Toy[]; crumbs: Crumb[]; links?: Crumb[]; also?: Toy[]; age?: number }) {
+export function Listing({ h1, intro, items, crumbs, links = [], also, age, body }: { h1: string; intro: string[]; items: Toy[]; crumbs: Crumb[]; links?: Crumb[]; also?: Toy[]; age?: number; body?: React.ReactNode }) {
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: h1, numberOfItems: items.length, itemListElement: items.slice(0, 50).map((t, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/toys/${t.slug}`, name: t.name })) };
   return (
     <>
@@ -23,6 +23,7 @@ export function Listing({ h1, intro, items, crumbs, links = [], also, age }: { h
       <h1 className="text-3xl font-extrabold">{h1}</h1>
       {intro.map((p, i) => <p key={i} className="mt-3 max-w-3xl">{p}</p>)}
       <div className="my-4"><Disclosure short /></div>
+      {body ?? (<>
       {age !== undefined && <h2 className="mt-6 mb-3 text-2xl font-black">Right on target</h2>}
       <Grid items={light(items)} />
       {also && also.length > 0 && (
@@ -31,6 +32,7 @@ export function Listing({ h1, intro, items, crumbs, links = [], also, age }: { h
           <div className="p-4 pt-0"><Grid items={light(also)} /></div>
         </details>
       )}
+      </>)}
       {links.length > 0 && <nav aria-label="Related pages" className="mt-10"><h2 className="text-xl font-bold">Keep looking</h2><ul className="mt-2 flex flex-wrap gap-2">{links.map(([n, p]) => <li key={p}><Link href={p} className="inline-block rounded-full bg-white px-3 py-1 text-sm underline">{n}</Link></li>)}</ul></nav>}
     </>
   );

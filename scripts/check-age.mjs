@@ -1,5 +1,5 @@
 // Run: node scripts/check-age.mjs  (Node 22+ strips the TypeScript types). Fails on any wrong bucket.
-import { byAge, onTarget, alsoWorks, targetAges, ageList } from '../lib/age.ts';
+import { byAge, onTarget, alsoWorks, targetAges, ageList, firstPicks } from '../lib/age.ts';
 import fs from 'node:fs';
 const t = (minAge, maxAge) => ({ minAge, maxAge });
 const eq = (a, b, m) => { if (a !== b) { console.error(`${m}: got ${a}, want ${b}`); process.exit(1); } };
@@ -24,5 +24,15 @@ for (const a of ageList) {
   const ts = new Set(target.map(x => x.slug));
   eq(also.some(x => ts.has(x.slug)), false, `overlap at ${a}`);
   eq(target.length + also.length, toys.filter(x => x.minAge <= a && a <= x.maxAge).length, `coverage at ${a}`);
+}
+// firstPicks: Amazon first, at most 3 per main category, at most 12, order kept
+const mk = (cat, source, n) => ({ cats: [cat], source, n });
+const sample = [mk('a', 'eBay', 1), mk('a', 'Amazon', 2), mk('a', 'Amazon', 3), mk('a', 'Amazon', 4), mk('a', 'Amazon', 5), mk('b', 'eBay', 6)];
+eq(firstPicks(sample).map(x => x.n).join(), '2,3,4,6', 'amazon first, cap 3 per category');
+eq(firstPicks(sample, 2).length, 2, 'n limit');
+for (const a of ageList) {
+  const f = firstPicks(byAge(toys, a).target.map(x => ({ ...x, source: x.link === 'ebay' ? 'eBay' : 'Amazon' })));
+  const per = {}; f.forEach(x => per[x.cats[0]] = (per[x.cats[0]] || 0) + 1);
+  eq(Math.max(0, ...Object.values(per)) <= 3 && f.length <= 12, true, `firstPicks at ${a}`);
 }
 console.log('age ok');

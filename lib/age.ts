@@ -12,3 +12,13 @@ export const ageList = Array.from({ length: AGE_MAX - AGE_MIN + 1 }, (_, i) => A
 export const ageName = (a: number) => (a >= AGE_MAX ? "13+" : String(a));
 /** The ages a toy is right on target for, e.g. a 4–10 toy: 4, 5, 6. */
 export const targetAges = (t: Aged) => ageList.filter(a => onTarget(t, a));
+/** The few toys an age page shows first: Amazon-linked ahead of eBay-only (list order kept inside each), at most `cap` per main category. */
+export function firstPicks<T extends { cats: string[]; source: string }>(list: T[], n = 12, cap = 3): T[] {
+  const seen: Record<string, number> = {}, out: T[] = [];
+  for (const t of [...list.filter(t => t.source === "Amazon"), ...list.filter(t => t.source !== "Amazon")]) {
+    if (out.length >= n) break;
+    if ((seen[t.cats[0]] = (seen[t.cats[0]] || 0) + 1) > cap) continue;
+    out.push(t);
+  }
+  return out;
+}
