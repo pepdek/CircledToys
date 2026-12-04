@@ -36,3 +36,9 @@
   from = "/ages/13-plus"
   to = "/ages/13"
   status = 301
+
+# Removed page.
+[[redirects]]
+  from = "/toys-to-skip"
+  to = "/"
+  status = 301
